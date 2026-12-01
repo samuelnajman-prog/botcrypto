@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 25378.3,
+ "equity": 24915.99,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -786,6 +786,757 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-11-30": {
+   "selection": {
+    "scanned": 1789,
+    "candidates": 68,
+    "picked": [
+     {
+      "sym": "SLM",
+      "gap": 0.0486,
+      "prev_close": 17.299999237060547,
+      "dvol20": 53618285,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "SHAZ",
+      "gap": 0.0943,
+      "prev_close": 17.280000686645508,
+      "dvol20": 64198090,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "MIRM",
+      "gap": 0.096,
+      "prev_close": 109.48999786376953,
+      "dvol20": 61970279,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "STX",
+      "gap": 0.0708,
+      "prev_close": 509.6600036621094,
+      "dvol20": 2756748272,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-11-30T14:18+00:00",
+        "title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
+        "link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T13:11+00:00",
+        "title": "Markets News, Nov. 30, 2026: Nasdaq, S&P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November",
+        "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "BNTX",
+      "gap": 0.0717,
+      "prev_close": 88.6500015258789,
+      "dvol20": 96311449,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-11-30T11:45+00:00",
+        "title": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
+        "link": "https://finance.yahoo.com/healthcare/articles/biontech-announces-hesham-abdullah-m-114500638.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "SKHY",
+      "gap": 0.0556,
+      "prev_close": 119.5,
+      "dvol20": 3043630839,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-11-30T14:21+00:00",
+        "title": "Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2%",
+        "link": "https://247wallst.com/investing/2026/11/30/anthropic-climbs-4-as-gf-securities-sees-run-rate-nearing-90-billion-sk-hynix-rallies-6-broadcom-gains-2/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-11-30T14:18+00:00",
+        "title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
+        "link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T14:05+00:00",
+        "title": "SK hynix Is About to Become the Largest Shareholder in Kioxia. What That Means for SKHY Stock.",
+        "link": "https://www.barchart.com/story/news/9057418/sk-hynix-is-about-to-become-the-largest-shareholder-in-kioxia-what-that-means-for-skhy-stock?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "WDC",
+      "gap": 0.0549,
+      "prev_close": 292.1099853515625,
+      "dvol20": 2298656273,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-11-30T14:18+00:00",
+        "title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
+        "link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T13:45+00:00",
+        "title": "Micron Craters 30% in Three Months: Price Predicted to Quadruple Within a Year By This Major Covering Firm",
+        "link": "https://247wallst.com/investing/2026/11/30/micron-craters-30-in-three-months-price-predicted-to-quadruple-within-a-year-by-this-major-covering-firm/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-11-30T13:11+00:00",
+        "title": "Markets News, Nov. 30, 2026: Nasdaq, S&P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November",
+        "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "ASX",
+      "gap": 0.0565,
+      "prev_close": 31.34000015258789,
+      "dvol20": 436870371,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "ACMR",
+      "gap": 0.0364,
+      "prev_close": 43.41999816894531,
+      "dvol20": 61716235,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "AXTI",
+      "gap": 0.0418,
+      "prev_close": 36.369998931884766,
+      "dvol20": 507297585,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-11-30T09:27+00:00",
+        "title": "Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-axt-092700498.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "MTSI",
+      "gap": 0.0356,
+      "prev_close": 209.5500030517578,
+      "dvol20": 460174769,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "MCHP",
+      "gap": 0.0344,
+      "prev_close": 60.369998931884766,
+      "dvol20": 1196118500,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-11-30T12:51+00:00",
+        "title": "Premarket movers: Microchip, Circle and Globus Medical gain",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-microchip-circle-globus-125153065.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T12:05+00:00",
+        "title": "Microchip Technology Plans to Separate Data Center Solutions Business, Pursue IPO for Unit",
+        "link": "https://finance.yahoo.com/technology/articles/microchip-technology-plans-separate-data-120541319.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T11:30+00:00",
+        "title": "Microchip Technology Stock Jumps After Unveiling Major Data Center Business Shake-Up",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/microchip-technology-stock-jumps-unveiling-113028627.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "VSAT",
+      "gap": 0.0477,
+      "prev_close": 64.5999984741211,
+      "dvol20": 155526001,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "TRNO",
+      "gap": 0.0514,
+      "prev_close": 66.58000183105469,
+      "dvol20": 55161831,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-11-30T14:15+00:00",
+        "title": "Terreno Realty Corporation Announces Development Completion in Hialeah, FL",
+        "link": "https://finance.yahoo.com/real-estate/articles/terreno-realty-corporation-announces-development-141500410.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "TTMI",
+      "gap": 0.0309,
+      "prev_close": 63.15999984741211,
+      "dvol20": 310981535,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "AEHL",
+      "gap": 0.6279070248835075,
+      "why": "liquidit\u00e9 29 M$/j < 50 M$"
+     },
+     {
+      "sym": "LINE",
+      "gap": 0.15290517187777253,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     },
+     {
+      "sym": "BNAI",
+      "gap": 0.11833687334930731,
+      "why": "liquidit\u00e9 33 M$/j < 50 M$"
+     },
+     {
+      "sym": "YUMC",
+      "gap": 0.0015174274932576726,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "ACN",
+      "gap": 0.000661609595320245,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "SNDK",
+      "gap": -0.045500257384477494,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "NCNO",
+      "gap": 0.054587192870925394,
+      "why": "liquidit\u00e9 31 M$/j < 50 M$"
+     },
+     {
+      "sym": "VCEL",
+      "gap": 0.02033242773069266,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "TXG",
+      "gap": 0.010083163506309445,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     }
+    ],
+    "cands": [
+     [
+      "AEHL",
+      0.5703
+     ],
+     [
+      "SLM",
+      0.16282
+     ],
+     [
+      "LINE",
+      0.15291
+     ],
+     [
+      "BNAI",
+      0.15148
+     ],
+     [
+      "SHAZ",
+      0.09942
+     ],
+     [
+      "YUMC",
+      0.09609
+     ],
+     [
+      "MIRM",
+      0.09599
+     ],
+     [
+      "STX",
+      0.08279
+     ],
+     [
+      "ACN",
+      0.07251
+     ],
+     [
+      "BNTX",
+      0.07235
+     ],
+     [
+      "SKHY",
+      0.06358
+     ],
+     [
+      "WDC",
+      0.06087
+     ],
+     [
+      "ASX",
+      0.06054
+     ],
+     [
+      "SNDK",
+      0.05826
+     ],
+     [
+      "ACMR",
+      0.05559
+     ],
+     [
+      "NCNO",
+      0.05459
+     ],
+     [
+      "AXTI",
+      0.05396
+     ],
+     [
+      "MTSI",
+      0.0535
+     ],
+     [
+      "VCEL",
+      0.0524
+     ],
+     [
+      "MCHP",
+      0.05213
+     ],
+     [
+      "VSAT",
+      0.05191
+     ],
+     [
+      "TRNO",
+      0.05137
+     ],
+     [
+      "TXG",
+      0.0504
+     ],
+     [
+      "TTMI",
+      0.04932
+     ],
+     [
+      "MFG",
+      0.04868
+     ],
+     [
+      "SEI",
+      0.04771
+     ],
+     [
+      "BETA",
+      0.04736
+     ],
+     [
+      "SLS",
+      0.04684
+     ],
+     [
+      "SEZL",
+      0.04616
+     ],
+     [
+      "SGHC",
+      0.04442
+     ],
+     [
+      "ANT",
+      0.04325
+     ],
+     [
+      "IDYA",
+      0.04308
+     ],
+     [
+      "EQPT",
+      0.04304
+     ],
+     [
+      "SMTC",
+      0.04302
+     ],
+     [
+      "BXDC",
+      0.04039
+     ],
+     [
+      "MU",
+      0.04006
+     ],
+     [
+      "VICR",
+      0.03967
+     ],
+     [
+      "FUN",
+      0.03945
+     ],
+     [
+      "CIEN",
+      0.0391
+     ],
+     [
+      "GPK",
+      0.03906
+     ],
+     [
+      "AEIS",
+      0.03879
+     ],
+     [
+      "ULTA",
+      0.03834
+     ],
+     [
+      "DRH",
+      0.03806
+     ],
+     [
+      "CLMT",
+      0.03785
+     ],
+     [
+      "AAOI",
+      0.03744
+     ],
+     [
+      "TSLA",
+      0.03731
+     ],
+     [
+      "TME",
+      0.03689
+     ],
+     [
+      "FLR",
+      0.03657
+     ],
+     [
+      "CRDO",
+      0.03574
+     ],
+     [
+      "UCTT",
+      0.03535
+     ],
+     [
+      "NVT",
+      0.03516
+     ],
+     [
+      "NVMI",
+      0.03507
+     ],
+     [
+      "MXL",
+      0.03448
+     ],
+     [
+      "MRCY",
+      0.03331
+     ],
+     [
+      "AFRM",
+      0.03313
+     ],
+     [
+      "STRL",
+      0.0326
+     ],
+     [
+      "LITE",
+      0.03225
+     ],
+     [
+      "UMC",
+      0.03204
+     ],
+     [
+      "AVT",
+      0.03201
+     ],
+     [
+      "ALAB",
+      0.03171
+     ],
+     [
+      "FCNCA",
+      0.03152
+     ],
+     [
+      "ARM",
+      0.03128
+     ],
+     [
+      "TSM",
+      0.03112
+     ],
+     [
+      "PENG",
+      0.03093
+     ],
+     [
+      "GMED",
+      0.03089
+     ],
+     [
+      "IESC",
+      0.03084
+     ],
+     [
+      "ONTO",
+      0.03015
+     ],
+     [
+      "TRIP",
+      0.03001
+     ]
+    ],
+    "selected_at": "2026-12-01T01:33:04+00:00",
+    "fetched": 1789
+   },
+   "positions": {
+    "SLM": {
+     "shares": 98,
+     "open": 17.190000534057617,
+     "entry": 17.1848,
+     "stop": 19.7626,
+     "gap": 0.0486,
+     "status": "cl\u00f4ture",
+     "exit": 16.3449,
+     "exit_time": "15:55",
+     "last": 16.34000015258789,
+     "fees": 0.98
+    },
+    "SHAZ": {
+     "shares": 88,
+     "open": 19.18000030517578,
+     "entry": 19.1742,
+     "stop": 22.0504,
+     "gap": 0.0943,
+     "status": "stop",
+     "exit": 22.057,
+     "exit_time": "09:45",
+     "last": 21.610000610351562,
+     "fees": 0.88
+    },
+    "MIRM": {
+     "shares": 15,
+     "open": 110.0,
+     "entry": 109.967,
+     "stop": 126.462,
+     "gap": 0.096,
+     "status": "cl\u00f4ture",
+     "exit": 108.0224,
+     "exit_time": "15:55",
+     "last": 107.98999786376953,
+     "fees": 0.7
+    },
+    "STX": {
+     "shares": 3,
+     "open": 543.0,
+     "entry": 542.8371,
+     "stop": 624.2627,
+     "gap": 0.0708,
+     "status": "cl\u00f4ture",
+     "exit": 563.709,
+     "exit_time": "15:55",
+     "last": 563.5399780273438,
+     "fees": 0.7
+    },
+    "BNTX": {
+     "shares": 17,
+     "open": 95.68000030517578,
+     "entry": 95.6513,
+     "stop": 109.999,
+     "gap": 0.0717,
+     "status": "cl\u00f4ture",
+     "exit": 91.7075,
+     "exit_time": "15:55",
+     "last": 91.68000030517578,
+     "fees": 0.7
+    },
+    "SKHY": {
+     "shares": 13,
+     "open": 126.30599975585938,
+     "entry": 126.2681,
+     "stop": 145.2083,
+     "gap": 0.0556,
+     "status": "cl\u00f4ture",
+     "exit": 127.2882,
+     "exit_time": "15:55",
+     "last": 127.25,
+     "fees": 0.7
+    },
+    "WDC": {
+     "shares": 5,
+     "open": 310.79998779296875,
+     "entry": 310.7067,
+     "stop": 357.3128,
+     "gap": 0.0549,
+     "status": "cl\u00f4ture",
+     "exit": 322.0266,
+     "exit_time": "15:55",
+     "last": 321.92999267578125,
+     "fees": 0.7
+    },
+    "ASX": {
+     "shares": 51,
+     "open": 33.16699981689453,
+     "entry": 33.157,
+     "stop": 38.1306,
+     "gap": 0.0565,
+     "status": "cl\u00f4ture",
+     "exit": 33.275,
+     "exit_time": "15:55",
+     "last": 33.26499938964844,
+     "fees": 0.7
+    },
+    "ACMR": {
+     "shares": 36,
+     "open": 45.90999984741211,
+     "entry": 45.8962,
+     "stop": 52.7807,
+     "gap": 0.0364,
+     "status": "cl\u00f4ture",
+     "exit": 45.5637,
+     "exit_time": "15:55",
+     "last": 45.54999923706055,
+     "fees": 0.7
+    },
+    "AXTI": {
+     "shares": 44,
+     "open": 37.939998626708984,
+     "entry": 37.9286,
+     "stop": 43.6179,
+     "gap": 0.0418,
+     "status": "cl\u00f4ture",
+     "exit": 37.9714,
+     "exit_time": "15:55",
+     "last": 37.959999084472656,
+     "fees": 0.7
+    },
+    "MTSI": {
+     "shares": 7,
+     "open": 213.85499572753906,
+     "entry": 213.7908,
+     "stop": 245.8595,
+     "gap": 0.0356,
+     "status": "cl\u00f4ture",
+     "exit": 223.547,
+     "exit_time": "15:55",
+     "last": 223.47999572753906,
+     "fees": 0.7
+    },
+    "MCHP": {
+     "shares": 27,
+     "open": 62.17499923706055,
+     "entry": 62.1563,
+     "stop": 71.4798,
+     "gap": 0.0344,
+     "status": "cl\u00f4ture",
+     "exit": 61.9286,
+     "exit_time": "15:55",
+     "last": 61.90999984741211,
+     "fees": 0.7
+    },
+    "VSAT": {
+     "shares": 24,
+     "open": 68.1500015258789,
+     "entry": 68.1296,
+     "stop": 78.349,
+     "gap": 0.0477,
+     "status": "cl\u00f4ture",
+     "exit": 73.8071,
+     "exit_time": "15:55",
+     "last": 73.78500366210938,
+     "fees": 0.7
+    },
+    "TRNO": {
+     "shares": 25,
+     "open": 66.01000213623047,
+     "entry": 65.9902,
+     "stop": 75.8887,
+     "gap": 0.0514,
+     "status": "cl\u00f4ture",
+     "exit": 65.8597,
+     "exit_time": "15:55",
+     "last": 65.83999633789062,
+     "fees": 0.7
+    },
+    "TTMI": {
+     "shares": 26,
+     "open": 65.05999755859375,
+     "entry": 65.0405,
+     "stop": 74.7966,
+     "gap": 0.0309,
+     "status": "cl\u00f4ture",
+     "exit": 67.0651,
+     "exit_time": "15:55",
+     "last": 67.04499816894531,
+     "fees": 0.7
+    }
+   },
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -796,17 +1547,25 @@
    "ret": 0.01513,
    "equity": 25378.3,
    "stops": 0
+  },
+  {
+   "day": "2026-11-30",
+   "trades": 15,
+   "pnl": -462.31,
+   "ret": -0.01822,
+   "equity": 24915.99,
+   "stops": 1
   }
  ],
- "last_run": "2026-11-28T03:57:34+00:00",
+ "last_run": "2026-12-01T01:33:04+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 1,
+  "since_change": 2,
   "journal": [],
   "last_train": "2026-11-27",
   "trained_at_n": 1,
   "model_rows": 34101,
-  "sessions": 1,
-  "live_rows": 80
+  "sessions": 2,
+  "live_rows": 148
  }
 }
