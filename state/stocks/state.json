@@ -2322,6 +2322,645 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-02": {
+   "selection": {
+    "scanned": 1789,
+    "candidates": 24,
+    "picked": [
+     {
+      "sym": "GTLB",
+      "gap": 0.2407,
+      "prev_close": 47.56999969482422,
+      "dvol20": 137421820,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-02T13:47+00:00",
+        "title": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/gitlab-stock-time-profit-taking-134749045.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-02T13:30+00:00",
+        "title": "Gitlab (GTLB) Reports Q3 Earnings: What Key Metrics Have to Say",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/gitlab-gtlb-reports-q3-earnings-133002739.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-02T13:15+00:00",
+        "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+        "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "ARGX",
+      "gap": 0.149,
+      "prev_close": 986.780029296875,
+      "dvol20": 348029881,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats",
+       "sant\u00e9/FDA"
+      ],
+      "news": [
+       {
+        "t": "2026-12-02T10:40+00:00",
+        "title": "ARGX Stock On Track To Hit Record High \u2013 Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
+        "link": "https://stocktwits.com/news-articles/markets/equity/argx-stock-on-track-to-hit-record-high-argenx-eyes-second-drug-launch/cN5ThWJR9pe?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-02T08:54+00:00",
+        "title": "Argenx hits record high after study meets main goal in neuromuscular disease",
+        "link": "https://finance.yahoo.com/healthcare/articles/argenx-hits-record-high-study-085408947.html?.tsrc=rss",
+        "tags": [
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-02T06:00+00:00",
+        "title": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
+        "link": "https://finance.yahoo.com/healthcare/articles/argenx-announces-positive-topline-results-060000203.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "TTEK",
+      "gap": 0.0809,
+      "prev_close": 36.72999954223633,
+      "dvol20": 118951588,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "DCI",
+      "gap": 0.0688,
+      "prev_close": 85.51000213623047,
+      "dvol20": 58831748,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-02T13:30+00:00",
+        "title": "Compared to Estimates, Donaldson (DCI) Q1 Earnings: A Look at Key Metrics",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-donaldson-dci-q1-133003952.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-02T11:42+00:00",
+        "title": "Donaldson Shares Rise 4% as Company Raises Fiscal 2027 Earnings and Operating Margin Guidance",
+        "link": "https://investorshub.advfn.com/market-news/article/41077/donaldson-shares-rise-4-as-company-raises-fiscal-2027-earnings-and-operating-margin-guidance?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-02T11:10+00:00",
+        "title": "Donaldson (DCI) Q1 Earnings and Revenues Top Estimates",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-q1-earnings-revenues-111001107.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "BKD",
+      "gap": 0.0485,
+      "prev_close": 9.069999694824219,
+      "dvol20": 82711936,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "SBSW",
+      "gap": 0.0339,
+      "prev_close": 8.25,
+      "dvol20": 54857793,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "FNV",
+      "gap": 0.036,
+      "prev_close": 255.47000122070312,
+      "dvol20": 198800454,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "WPM",
+      "gap": 0.034,
+      "prev_close": 129.61000061035156,
+      "dvol20": 268494505,
+      "pre_volume": 0,
+      "themes": [
+       "capital"
+      ],
+      "news": [
+       {
+        "t": "2026-12-02T13:46+00:00",
+        "title": "Generation Mining secures $911m for Marathon project in Ontario",
+        "link": "https://www.mining-technology.com/news/generation-mining-911m-marathon-project-ontario/?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "YPF",
+      "gap": 0.0333,
+      "prev_close": 34.4900016784668,
+      "dvol20": 78241992,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-02T01:00+00:00",
+        "title": "Argentina\u2019s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+        "link": "https://finance.yahoo.com/energy/articles/argentina-51-billion-lng-gamble-010000709.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "EXK",
+      "gap": 0.0334,
+      "prev_close": 6.889999866485596,
+      "dvol20": 64178530,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "CLMT",
+      "gap": 0.0313,
+      "prev_close": 29.09000015258789,
+      "dvol20": 57009325,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-02T13:40+00:00",
+        "title": "Is Equinor (EQNR) Stock Outpacing Its Oils-Energy Peers This Year?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/equinor-eqnr-stock-outpacing-oils-134004218.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-02T13:35+00:00",
+        "title": "After Plunging 38.5% in 4 Weeks, Here's Why the Trend Might Reverse for Calumet, Inc. (CLMT)",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/plunging-38-5-4-weeks-133501891.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-02T12:00+00:00",
+        "title": "Calumet to Host Investor Day on Tuesday, January 26, 2027",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/calumet-host-investor-day-tuesday-120000002.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "DNTH",
+      "gap": 0.0322,
+      "prev_close": 98.33000183105469,
+      "dvol20": 75503888,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "EGO",
+      "gap": 0.0309,
+      "prev_close": 29.739999771118164,
+      "dvol20": 105131982,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-02T01:23+00:00",
+        "title": "Eldorado Gold: 3 Key Takeaways for Long-Term Investors",
+        "link": "https://www.fool.com/earnings/takeaways/2026/12/01/eldorado-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "WING",
+      "gap": 0.0303,
+      "prev_close": 159.19000244140625,
+      "dvol20": 162699810,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-01T22:36+00:00",
+        "title": "Pizza Stocks Get Crushed as Black Friday Spending Disappoints",
+        "link": "https://finance.yahoo.com/m/a6257039-efd4-335c-bc82-61b27fbbba1c/pizza-stocks-get-crushed-as.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "EQX",
+      "gap": 0.0301,
+      "prev_close": 9.619999885559082,
+      "dvol20": 127877831,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "UMAC",
+      "gap": 0.08378875192341706,
+      "why": "liquidit\u00e9 36 M$/j < 50 M$"
+     },
+     {
+      "sym": "NWL",
+      "gap": 0.07849826894282352,
+      "why": "liquidit\u00e9 33 M$/j < 50 M$"
+     },
+     {
+      "sym": "BNAI",
+      "gap": 0.07533658254245057,
+      "why": "liquidit\u00e9 40 M$/j < 50 M$"
+     },
+     {
+      "sym": "RKT",
+      "gap": 0.0687,
+      "prev_close": 15.069999694824219,
+      "dvol20": 535535963,
+      "pre_volume": 0,
+      "themes": [
+       "cotation",
+       "rachat"
+      ],
+      "news": [
+       {
+        "t": "2026-12-02T13:44+00:00",
+        "title": "Is Rocket Lab Stock Increasing Your Market Risk?",
+        "link": "https://www.trefis.com/stock/rklb/articles/630415/is-rocket-lab-stock-increasing-your-market-risk-2/2026-12-02?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-02T11:37+00:00",
+        "title": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-02T05:18+00:00",
+        "title": "S And P 500 Entry Is Altering The Investment Case For Rocket Companies (RKT)?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-entry-altering-investment-051820671.html?.tsrc=rss",
+        "tags": [
+         "rachat",
+         "cotation"
+        ]
+       }
+      ],
+      "why": "annonce de rachat / fusion : pas de reflux attendu"
+     },
+     {
+      "sym": "ASAN",
+      "gap": 0.06334370491276942,
+      "why": "liquidit\u00e9 44 M$/j < 50 M$"
+     },
+     {
+      "sym": "AEHL",
+      "gap": -0.012589917895672986,
+      "why": "liquidit\u00e9 36 M$/j < 50 M$"
+     },
+     {
+      "sym": "TDS",
+      "gap": 0.03649873866094766,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     },
+     {
+      "sym": "BVN",
+      "gap": 0.03499082461656533,
+      "why": "liquidit\u00e9 37 M$/j < 50 M$"
+     },
+     {
+      "sym": "AG",
+      "gap": 0.02847591925029236,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     }
+    ],
+    "cands": [
+     [
+      "GTLB",
+      0.24122
+     ],
+     [
+      "ARGX",
+      0.14914
+     ],
+     [
+      "UMAC",
+      0.08182
+     ],
+     [
+      "TTEK",
+      0.08115
+     ],
+     [
+      "NWL",
+      0.0785
+     ],
+     [
+      "BNAI",
+      0.07468
+     ],
+     [
+      "DCI",
+      0.06839
+     ],
+     [
+      "RKT",
+      0.06797
+     ],
+     [
+      "ASAN",
+      0.0639
+     ],
+     [
+      "BKD",
+      0.04736
+     ],
+     [
+      "AEHL",
+      0.03879
+     ],
+     [
+      "TDS",
+      0.03616
+     ],
+     [
+      "SBSW",
+      0.03582
+     ],
+     [
+      "FNV",
+      0.03567
+     ],
+     [
+      "BVN",
+      0.03428
+     ],
+     [
+      "WPM",
+      0.03397
+     ],
+     [
+      "YPF",
+      0.03304
+     ],
+     [
+      "EXK",
+      0.03188
+     ],
+     [
+      "CLMT",
+      0.03128
+     ],
+     [
+      "DNTH",
+      0.03119
+     ],
+     [
+      "EGO",
+      0.03076
+     ],
+     [
+      "AG",
+      0.03058
+     ],
+     [
+      "WING",
+      0.03015
+     ],
+     [
+      "EQX",
+      0.03015
+     ]
+    ],
+    "selected_at": "2026-12-02T17:31:19+00:00",
+    "fetched": 1789
+   },
+   "positions": {
+    "GTLB": {
+     "shares": 28,
+     "open": 58.349998474121094,
+     "entry": 58.3325,
+     "stop": 67.0824,
+     "gap": 0.2407,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 52.09000015258789,
+     "fees": 0.35
+    },
+    "ARGX": {
+     "shares": 1,
+     "open": 1121.68994140625,
+     "entry": 1121.3534,
+     "stop": 1289.5564,
+     "gap": 0.149,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 1141.844970703125,
+     "fees": 0.35
+    },
+    "TTEK": {
+     "shares": 44,
+     "open": 36.79999923706055,
+     "entry": 36.789,
+     "stop": 42.3073,
+     "gap": 0.0809,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 37.34000015258789,
+     "fees": 0.35
+    },
+    "DCI": {
+     "shares": 17,
+     "open": 93.0999984741211,
+     "entry": 93.0721,
+     "stop": 107.0329,
+     "gap": 0.0688,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 92.625,
+     "fees": 0.35
+    },
+    "BKD": {
+     "shares": 171,
+     "open": 9.609999656677246,
+     "entry": 9.6071,
+     "stop": 11.0482,
+     "gap": 0.0485,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 9.524999618530273,
+     "fees": 0.85
+    },
+    "SBSW": {
+     "shares": 193,
+     "open": 8.520000457763672,
+     "entry": 8.5174,
+     "stop": 9.7951,
+     "gap": 0.0339,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 8.465200424194336,
+     "fees": 0.96
+    },
+    "FNV": {
+     "shares": 6,
+     "open": 260.2300109863281,
+     "entry": 260.1519,
+     "stop": 299.1747,
+     "gap": 0.036,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 256.8699951171875,
+     "fees": 0.35
+    },
+    "WPM": {
+     "shares": 12,
+     "open": 131.9600067138672,
+     "entry": 131.9204,
+     "stop": 151.7085,
+     "gap": 0.034,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 131.17999267578125,
+     "fees": 0.35
+    },
+    "YPF": {
+     "shares": 46,
+     "open": 35.290000915527344,
+     "entry": 35.2794,
+     "stop": 40.5713,
+     "gap": 0.0333,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 34.369998931884766,
+     "fees": 0.35
+    },
+    "EXK": {
+     "shares": 234,
+     "open": 7.039999961853027,
+     "entry": 7.0379,
+     "stop": 8.0936,
+     "gap": 0.0334,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 6.859899997711182,
+     "fees": 1.17
+    },
+    "CLMT": {
+     "shares": 56,
+     "open": 29.43000030517578,
+     "entry": 29.4212,
+     "stop": 33.8343,
+     "gap": 0.0313,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 31.100000381469727,
+     "fees": 0.35
+    },
+    "DNTH": {
+     "shares": 16,
+     "open": 98.0,
+     "entry": 97.9706,
+     "stop": 112.6662,
+     "gap": 0.0322,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 90.51000213623047,
+     "fees": 0.35
+    },
+    "EGO": {
+     "shares": 54,
+     "open": 30.540000915527344,
+     "entry": 30.5308,
+     "stop": 35.1105,
+     "gap": 0.0309,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 30.31999969482422,
+     "fees": 0.35
+    },
+    "WING": {
+     "shares": 10,
+     "open": 158.00999450683594,
+     "entry": 157.9626,
+     "stop": 181.657,
+     "gap": 0.0303,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 163.69000244140625,
+     "fees": 0.35
+    },
+    "EQX": {
+     "shares": 167,
+     "open": 9.84000015258789,
+     "entry": 9.837,
+     "stop": 11.3126,
+     "gap": 0.0301,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 9.574999809265137,
+     "fees": 0.83
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -2350,7 +2989,7 @@
    "stops": 0
   }
  ],
- "last_run": "2026-12-02T10:29:16+00:00",
+ "last_run": "2026-12-02T17:31:19+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 3,
