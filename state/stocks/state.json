@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 24915.99,
+ "equity": 24763.56,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -1537,6 +1537,791 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-01": {
+   "selection": {
+    "scanned": 1789,
+    "candidates": 103,
+    "picked": [
+     {
+      "sym": "VICR",
+      "gap": 0.1829,
+      "prev_close": 138.35000610351562,
+      "dvol20": 111358729,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-11-30T21:00+00:00",
+        "title": "Vicor Announces New VPD License",
+        "link": "https://finance.yahoo.com/technology/articles/vicor-announces-vpd-license-210000683.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "CBRS",
+      "gap": 0.1667,
+      "prev_close": 99.55999755859375,
+      "dvol20": 1263045458,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "INFQ",
+      "gap": 0.1223,
+      "prev_close": 7.28000020980835,
+      "dvol20": 54536156,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-01T14:00+00:00",
+        "title": "Infleqtion gains 14% on expanded Nvidia quantum-GPU research collaboration",
+        "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-gains-14-expanded-nvidia-140043018.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-01T10:00+00:00",
+        "title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quantum Supercomputing",
+        "link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-install-first-neutral-atom-100000340.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "AEHR",
+      "gap": 0.1036,
+      "prev_close": 46.349998474121094,
+      "dvol20": 164529585,
+      "pre_volume": 0,
+      "themes": [
+       "contrat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-01T12:30+00:00",
+        "title": "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
+        "link": "https://finance.yahoo.com/technology/ai/articles/aehr-test-systems-receives-first-123000375.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "contrat"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "HUT",
+      "gap": 0.0862,
+      "prev_close": 56.349998474121094,
+      "dvol20": 376943132,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-01T14:05+00:00",
+        "title": "Hut 8 shares surge after signing 18-year, $7.2 billion frontier AI lease",
+        "link": "https://finance.yahoo.com/technology/ai/articles/hut-8-shares-surge-signing-140525504.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-01T13:39+00:00",
+        "title": "Hut 8 Signs $7.2 Billion, 18-Year AI Data Centre Lease, Increasing Contracted Base-Term Value to $35.4 Billion",
+        "link": "https://investorshub.advfn.com/market-news/article/41007/hut-8-signs-7-2-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-35-4-billion?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "PURR",
+      "gap": 0.0853,
+      "prev_close": 7.739999771118164,
+      "dvol20": 119892531,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "GLXY",
+      "gap": 0.0765,
+      "prev_close": 11.890000343322754,
+      "dvol20": 135740271,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-01T09:29+00:00",
+        "title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning",
+        "link": "https://beincrypto.com/ethereum-whales-buy-options-traders-hedge/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T23:09+00:00",
+        "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/11/30/could-buying-bitcoin-under-60000-set-you-up-for-life-in-10-years/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "ASST",
+      "gap": 0.076,
+      "prev_close": 14.869999885559082,
+      "dvol20": 135815618,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-11-30T19:51+00:00",
+        "title": "Strive CEO Would Rather Sell Bitcoin Than Issue Shares: Why Is He Still Buying?",
+        "link": "https://beincrypto.com/strive-ceo-rather-sell-bitcoin-shares/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "MSTR",
+      "gap": 0.0725,
+      "prev_close": 79.55000305175781,
+      "dvol20": 2230103660,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "COIN",
+      "gap": 0.0716,
+      "prev_close": 103.91000366210938,
+      "dvol20": 1100756426,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "HOOD",
+      "gap": 0.0667,
+      "prev_close": 69.30999755859375,
+      "dvol20": 1421610761,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-01T14:18+00:00",
+        "title": "Sector Update: Financial Stocks Edge Higher Pre-Bell Tuesday",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-141843713.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-01T12:53+00:00",
+        "title": "Robinhood Expands Trading Access: Can It Gain an Edge Over Peers?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-expands-trading-access-gain-125300647.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "BE",
+      "gap": 0.0695,
+      "prev_close": 192.4199981689453,
+      "dvol20": 3311957072,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "RELY",
+      "gap": 0.0607,
+      "prev_close": 22.399999618530273,
+      "dvol20": 84547343,
+      "pre_volume": 0,
+      "themes": [
+       "analyste",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-01T12:43+00:00",
+        "title": "Euronet Teams Up With Upgrade to Expand Digital Lending Capabilities",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/euronet-teams-upgrade-expand-digital-124300285.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "analyste"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "UMC",
+      "gap": 0.0594,
+      "prev_close": 13.800000190734863,
+      "dvol20": 232308238,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "CRCL",
+      "gap": 0.0589,
+      "prev_close": 48.349998474121094,
+      "dvol20": 612610640,
+      "pre_volume": 0,
+      "themes": [
+       "analyste",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-01T13:11+00:00",
+        "title": "Circle (CRCL) Stock Still Looks Expensive After Its 42% Slide",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/circle-crcl-stock-still-looks-131125450.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-01T11:32+00:00",
+        "title": "Ripple\u2019s RLUSD Ranks Third Among Fiat-Backed Dollar Stablecoins as Lending Nears",
+        "link": "https://www.ccn.com/news/crypto/ripples-rlusd-ranks-third-fiat-dollar-stablecoins-lending-nears/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-11-30T19:43+00:00",
+        "title": "Circle given 'hold' rating by Jefferies as stablecoin competition raises execution risks",
+        "link": "https://www.proactiveinvestors.com/companies/news/1102679/circle-given-hold-rating-by-jefferies-as-stablecoin-competition-raises-execution-risks-1102679.html?.tsrc=rss",
+        "tags": [
+         "analyste"
+        ]
+       }
+      ]
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "FCEL",
+      "gap": 0.06937803434710665,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     },
+     {
+      "sym": "VECO",
+      "gap": 0.0654642670196579,
+      "why": "liquidit\u00e9 35 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "VICR",
+      0.18243
+     ],
+     [
+      "CBRS",
+      0.16755
+     ],
+     [
+      "INFQ",
+      0.12148
+     ],
+     [
+      "AEHR",
+      0.10499
+     ],
+     [
+      "HUT",
+      0.08548
+     ],
+     [
+      "PURR",
+      0.08527
+     ],
+     [
+      "GLXY",
+      0.07653
+     ],
+     [
+      "ASST",
+      0.07599
+     ],
+     [
+      "MSTR",
+      0.07214
+     ],
+     [
+      "COIN",
+      0.07119
+     ],
+     [
+      "FCEL",
+      0.07002
+     ],
+     [
+      "HOOD",
+      0.06681
+     ],
+     [
+      "VECO",
+      0.0644
+     ],
+     [
+      "BE",
+      0.06434
+     ],
+     [
+      "RELY",
+      0.06071
+     ],
+     [
+      "UMC",
+      0.05942
+     ],
+     [
+      "CRCL",
+      0.05938
+     ],
+     [
+      "BMNR",
+      0.05799
+     ],
+     [
+      "YPF",
+      0.05767
+     ],
+     [
+      "MARA",
+      0.05729
+     ],
+     [
+      "MXL",
+      0.05644
+     ],
+     [
+      "CIFR",
+      0.05446
+     ],
+     [
+      "FIVN",
+      0.05288
+     ],
+     [
+      "CLSK",
+      0.05211
+     ],
+     [
+      "BLSH",
+      0.05115
+     ],
+     [
+      "SITM",
+      0.05033
+     ],
+     [
+      "AXTI",
+      0.05032
+     ],
+     [
+      "ALGM",
+      0.04667
+     ],
+     [
+      "APLD",
+      0.04542
+     ],
+     [
+      "SMTC",
+      0.04376
+     ],
+     [
+      "WULF",
+      0.04326
+     ],
+     [
+      "TEM",
+      0.04323
+     ],
+     [
+      "UUUU",
+      0.0423
+     ],
+     [
+      "FORM",
+      0.04217
+     ],
+     [
+      "AAOI",
+      0.04151
+     ],
+     [
+      "TS",
+      0.04147
+     ],
+     [
+      "SHAZ",
+      0.04072
+     ],
+     [
+      "FSLR",
+      0.04013
+     ],
+     [
+      "ASX",
+      0.04013
+     ],
+     [
+      "SIMO",
+      0.0397
+     ],
+     [
+      "FPS",
+      0.03932
+     ],
+     [
+      "AMLX",
+      0.03923
+     ],
+     [
+      "NVTS",
+      0.03893
+     ],
+     [
+      "ACMR",
+      0.03842
+     ],
+     [
+      "LBRT",
+      0.03834
+     ],
+     [
+      "KGS",
+      0.03808
+     ],
+     [
+      "UMAC",
+      0.03808
+     ],
+     [
+      "SEDG",
+      0.038
+     ],
+     [
+      "CORZ",
+      0.03758
+     ],
+     [
+      "MFG",
+      0.03756
+     ],
+     [
+      "LITE",
+      0.03747
+     ],
+     [
+      "IREN",
+      0.03701
+     ],
+     [
+      "TTMI",
+      0.03683
+     ],
+     [
+      "AMKR",
+      0.0368
+     ],
+     [
+      "MTSI",
+      0.03665
+     ],
+     [
+      "SHC",
+      0.03662
+     ],
+     [
+      "PPTA",
+      0.03646
+     ],
+     [
+      "REAL",
+      0.03644
+     ],
+     [
+      "SHLS",
+      0.0364
+     ],
+     [
+      "COHU",
+      0.03634
+     ],
+     [
+      "NBIS",
+      0.03633
+     ],
+     [
+      "BELFB",
+      0.03609
+     ],
+     [
+      "UCTT",
+      0.03609
+     ],
+     [
+      "WGS",
+      0.03596
+     ],
+     [
+      "RIOT",
+      0.03588
+     ],
+     [
+      "POWL",
+      0.03588
+     ],
+     [
+      "ENPH",
+      0.03567
+     ],
+     [
+      "NVDA",
+      0.03544
+     ],
+     [
+      "CAMT",
+      0.03528
+     ],
+     [
+      "RGTI",
+      0.03524
+     ],
+     [
+      "QBTS",
+      0.03512
+     ],
+     [
+      "GFS",
+      0.0349
+     ],
+     [
+      "NVMI",
+      0.03482
+     ],
+     [
+      "ALAB",
+      0.03446
+     ],
+     [
+      "MP",
+      0.03434
+     ],
+     [
+      "STRL",
+      0.03431
+     ],
+     [
+      "MRVL",
+      0.0343
+     ],
+     [
+      "ALM",
+      0.0343
+     ],
+     [
+      "SVM",
+      0.03426
+     ],
+     [
+      "FLNC",
+      0.03409
+     ]
+    ],
+    "selected_at": "2026-12-02T10:29:16+00:00",
+    "fetched": 1789
+   },
+   "positions": {
+    "VICR": {
+     "shares": 10,
+     "open": 154.75999450683594,
+     "entry": 154.7136,
+     "stop": 177.9206,
+     "gap": 0.1829,
+     "status": "cl\u00f4ture",
+     "exit": 146.5039,
+     "exit_time": "15:55",
+     "last": 146.4600067138672,
+     "fees": 0.7
+    },
+    "CBRS": {
+     "shares": 14,
+     "open": 115.48500061035156,
+     "entry": 115.4504,
+     "stop": 132.7679,
+     "gap": 0.1667,
+     "status": "cl\u00f4ture",
+     "exit": 116.795,
+     "exit_time": "15:55",
+     "last": 116.76000213623047,
+     "fees": 0.7
+    },
+    "INFQ": {
+     "shares": 204,
+     "open": 8.114999771118164,
+     "entry": 8.1126,
+     "stop": 9.3295,
+     "gap": 0.1223,
+     "status": "cl\u00f4ture",
+     "exit": 8.0634,
+     "exit_time": "15:55",
+     "last": 8.060999870300293,
+     "fees": 2.04
+    },
+    "AEHR": {
+     "shares": 32,
+     "open": 50.56999969482422,
+     "entry": 50.5548,
+     "stop": 58.1381,
+     "gap": 0.1036,
+     "status": "cl\u00f4ture",
+     "exit": 54.0262,
+     "exit_time": "15:55",
+     "last": 54.0099983215332,
+     "fees": 0.7
+    },
+    "HUT": {
+     "shares": 26,
+     "open": 62.099998474121094,
+     "entry": 62.0814,
+     "stop": 71.3936,
+     "gap": 0.0862,
+     "status": "cl\u00f4ture",
+     "exit": 64.9874,
+     "exit_time": "15:55",
+     "last": 64.96790313720703,
+     "fees": 0.7
+    },
+    "PURR": {
+     "shares": 198,
+     "open": 8.359999656677246,
+     "entry": 8.3575,
+     "stop": 9.6111,
+     "gap": 0.0853,
+     "status": "cl\u00f4ture",
+     "exit": 8.2925,
+     "exit_time": "15:55",
+     "last": 8.289999961853027,
+     "fees": 1.98
+    },
+    "GLXY": {
+     "shares": 131,
+     "open": 12.6274995803833,
+     "entry": 12.6237,
+     "stop": 14.5173,
+     "gap": 0.0765,
+     "status": "cl\u00f4ture",
+     "exit": 12.6738,
+     "exit_time": "15:55",
+     "last": 12.670000076293945,
+     "fees": 1.31
+    },
+    "ASST": {
+     "shares": 104,
+     "open": 15.819999694824219,
+     "entry": 15.8153,
+     "stop": 18.1875,
+     "gap": 0.076,
+     "status": "cl\u00f4ture",
+     "exit": 15.4946,
+     "exit_time": "15:55",
+     "last": 15.489999771118164,
+     "fees": 1.04
+    },
+    "MSTR": {
+     "shares": 19,
+     "open": 85.0199966430664,
+     "entry": 84.9945,
+     "stop": 97.7437,
+     "gap": 0.0725,
+     "status": "cl\u00f4ture",
+     "exit": 85.4556,
+     "exit_time": "15:55",
+     "last": 85.43000030517578,
+     "fees": 0.7
+    },
+    "COIN": {
+     "shares": 14,
+     "open": 111.11499786376953,
+     "entry": 111.0817,
+     "stop": 127.7439,
+     "gap": 0.0716,
+     "status": "cl\u00f4ture",
+     "exit": 109.6329,
+     "exit_time": "15:55",
+     "last": 109.5999984741211,
+     "fees": 0.7
+    },
+    "HOOD": {
+     "shares": 22,
+     "open": 73.41999816894531,
+     "entry": 73.398,
+     "stop": 84.4077,
+     "gap": 0.0667,
+     "status": "cl\u00f4ture",
+     "exit": 73.8922,
+     "exit_time": "15:55",
+     "last": 73.87000274658203,
+     "fees": 0.7
+    },
+    "BE": {
+     "shares": 7,
+     "open": 211.0399932861328,
+     "entry": 210.9767,
+     "stop": 242.6232,
+     "gap": 0.0695,
+     "status": "cl\u00f4ture",
+     "exit": 227.2481,
+     "exit_time": "15:55",
+     "last": 227.17999267578125,
+     "fees": 0.7
+    },
+    "RELY": {
+     "shares": 69,
+     "open": 23.8700008392334,
+     "entry": 23.8628,
+     "stop": 27.4423,
+     "gap": 0.0607,
+     "status": "cl\u00f4ture",
+     "exit": 23.347,
+     "exit_time": "15:55",
+     "last": 23.34000015258789,
+     "fees": 0.7
+    },
+    "UMC": {
+     "shares": 114,
+     "open": 14.510000228881836,
+     "entry": 14.5056,
+     "stop": 16.6815,
+     "gap": 0.0594,
+     "status": "cl\u00f4ture",
+     "exit": 14.6294,
+     "exit_time": "15:55",
+     "last": 14.625,
+     "fees": 1.14
+    },
+    "CRCL": {
+     "shares": 32,
+     "open": 50.40999984741211,
+     "entry": 50.3949,
+     "stop": 57.9541,
+     "gap": 0.0589,
+     "status": "cl\u00f4ture",
+     "exit": 49.5349,
+     "exit_time": "15:55",
+     "last": 49.52000045776367,
+     "fees": 0.7
+    }
+   },
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -1555,17 +2340,25 @@
    "ret": -0.01822,
    "equity": 24915.99,
    "stops": 1
+  },
+  {
+   "day": "2026-12-01",
+   "trades": 15,
+   "pnl": -152.43,
+   "ret": -0.00612,
+   "equity": 24763.56,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-01T10:58:17+00:00",
+ "last_run": "2026-12-02T10:29:16+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 2,
+  "since_change": 3,
   "journal": [],
   "last_train": "2026-11-27",
   "trained_at_n": 1,
   "model_rows": 34101,
-  "sessions": 2,
-  "live_rows": 148
+  "sessions": 3,
+  "live_rows": 228
  }
 }

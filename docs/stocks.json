@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T10:58:17+00:00",
+"updated": "2026-12-02T10:29:16+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 24915.99,
-"equity_live": 24915.99,
+"equity": 24763.56,
+"equity_live": 24763.56,
 "history": [
 {
 "day": "2026-11-27",
@@ -36,805 +36,847 @@
 "ret": -0.01822,
 "equity": 24915.99,
 "stops": 1
+},
+{
+"day": "2026-12-01",
+"trades": 15,
+"pnl": -152.43,
+"ret": -0.00612,
+"equity": 24763.56,
+"stops": 0
 }
 ],
 "today": {
-"day": "2026-11-30",
+"day": "2026-12-01",
 "closed": true,
 "positions": [
 {
-"sym": "SLM",
-"shares": 98,
-"open": 17.190000534057617,
-"entry": 17.1848,
-"stop": 19.7626,
-"gap": 0.0486,
+"sym": "VICR",
+"shares": 10,
+"open": 154.75999450683594,
+"entry": 154.7136,
+"stop": 177.9206,
+"gap": 0.1829,
 "status": "cl\u00f4ture",
-"exit": 16.3449,
+"exit": 146.5039,
 "exit_time": "15:55",
-"last": 16.34000015258789,
-"fees": 0.98,
-"pnl": 81.33,
-"ret": 0.04887
-},
-{
-"sym": "SHAZ",
-"shares": 88,
-"open": 19.18000030517578,
-"entry": 19.1742,
-"stop": 22.0504,
-"gap": 0.0943,
-"status": "stop",
-"exit": 22.057,
-"exit_time": "09:45",
-"last": 21.610000610351562,
-"fees": 0.88,
-"pnl": -254.57,
-"ret": -0.15035
-},
-{
-"sym": "MIRM",
-"shares": 15,
-"open": 110.0,
-"entry": 109.967,
-"stop": 126.462,
-"gap": 0.096,
-"status": "cl\u00f4ture",
-"exit": 108.0224,
-"exit_time": "15:55",
-"last": 107.98999786376953,
+"last": 146.4600067138672,
 "fees": 0.7,
-"pnl": 28.47,
-"ret": 0.01768
+"pnl": 81.4,
+"ret": 0.05306
 },
 {
-"sym": "STX",
-"shares": 3,
-"open": 543.0,
-"entry": 542.8371,
-"stop": 624.2627,
-"gap": 0.0708,
+"sym": "CBRS",
+"shares": 14,
+"open": 115.48500061035156,
+"entry": 115.4504,
+"stop": 132.7679,
+"gap": 0.1667,
 "status": "cl\u00f4ture",
-"exit": 563.709,
+"exit": 116.795,
 "exit_time": "15:55",
-"last": 563.5399780273438,
+"last": 116.76000213623047,
 "fees": 0.7,
-"pnl": -63.32,
-"ret": -0.03845
+"pnl": -19.52,
+"ret": -0.01165
 },
 {
-"sym": "BNTX",
-"shares": 17,
-"open": 95.68000030517578,
-"entry": 95.6513,
-"stop": 109.999,
-"gap": 0.0717,
+"sym": "INFQ",
+"shares": 204,
+"open": 8.114999771118164,
+"entry": 8.1126,
+"stop": 9.3295,
+"gap": 0.1223,
 "status": "cl\u00f4ture",
-"exit": 91.7075,
+"exit": 8.0634,
 "exit_time": "15:55",
-"last": 91.68000030517578,
-"fees": 0.7,
-"pnl": 66.34,
-"ret": 0.04123
+"last": 8.060999870300293,
+"fees": 2.04,
+"pnl": 8.0,
+"ret": 0.00606
 },
 {
-"sym": "SKHY",
-"shares": 13,
-"open": 126.30599975585938,
-"entry": 126.2681,
-"stop": 145.2083,
-"gap": 0.0556,
+"sym": "AEHR",
+"shares": 32,
+"open": 50.56999969482422,
+"entry": 50.5548,
+"stop": 58.1381,
+"gap": 0.1036,
 "status": "cl\u00f4ture",
-"exit": 127.2882,
+"exit": 54.0262,
 "exit_time": "15:55",
-"last": 127.25,
+"last": 54.0099983215332,
 "fees": 0.7,
-"pnl": -13.96,
-"ret": -0.00808
+"pnl": -111.78,
+"ret": -0.06867
 },
 {
-"sym": "WDC",
-"shares": 5,
-"open": 310.79998779296875,
-"entry": 310.7067,
-"stop": 357.3128,
-"gap": 0.0549,
-"status": "cl\u00f4ture",
-"exit": 322.0266,
-"exit_time": "15:55",
-"last": 321.92999267578125,
-"fees": 0.7,
-"pnl": -57.3,
-"ret": -0.03643
-},
-{
-"sym": "ASX",
-"shares": 51,
-"open": 33.16699981689453,
-"entry": 33.157,
-"stop": 38.1306,
-"gap": 0.0565,
-"status": "cl\u00f4ture",
-"exit": 33.275,
-"exit_time": "15:55",
-"last": 33.26499938964844,
-"fees": 0.7,
-"pnl": -6.72,
-"ret": -0.00356
-},
-{
-"sym": "ACMR",
-"shares": 36,
-"open": 45.90999984741211,
-"entry": 45.8962,
-"stop": 52.7807,
-"gap": 0.0364,
-"status": "cl\u00f4ture",
-"exit": 45.5637,
-"exit_time": "15:55",
-"last": 45.54999923706055,
-"fees": 0.7,
-"pnl": 11.27,
-"ret": 0.00724
-},
-{
-"sym": "AXTI",
-"shares": 44,
-"open": 37.939998626708984,
-"entry": 37.9286,
-"stop": 43.6179,
-"gap": 0.0418,
-"status": "cl\u00f4ture",
-"exit": 37.9714,
-"exit_time": "15:55",
-"last": 37.959999084472656,
-"fees": 0.7,
-"pnl": -2.58,
-"ret": -0.00113
-},
-{
-"sym": "MTSI",
-"shares": 7,
-"open": 213.85499572753906,
-"entry": 213.7908,
-"stop": 245.8595,
-"gap": 0.0356,
-"status": "cl\u00f4ture",
-"exit": 223.547,
-"exit_time": "15:55",
-"last": 223.47999572753906,
-"fees": 0.7,
-"pnl": -68.99,
-"ret": -0.04563
-},
-{
-"sym": "MCHP",
-"shares": 27,
-"open": 62.17499923706055,
-"entry": 62.1563,
-"stop": 71.4798,
-"gap": 0.0344,
-"status": "cl\u00f4ture",
-"exit": 61.9286,
-"exit_time": "15:55",
-"last": 61.90999984741211,
-"fees": 0.7,
-"pnl": 5.45,
-"ret": 0.00366
-},
-{
-"sym": "VSAT",
-"shares": 24,
-"open": 68.1500015258789,
-"entry": 68.1296,
-"stop": 78.349,
-"gap": 0.0477,
-"status": "cl\u00f4ture",
-"exit": 73.8071,
-"exit_time": "15:55",
-"last": 73.78500366210938,
-"fees": 0.7,
-"pnl": -136.96,
-"ret": -0.08333
-},
-{
-"sym": "TRNO",
-"shares": 25,
-"open": 66.01000213623047,
-"entry": 65.9902,
-"stop": 75.8887,
-"gap": 0.0514,
-"status": "cl\u00f4ture",
-"exit": 65.8597,
-"exit_time": "15:55",
-"last": 65.83999633789062,
-"fees": 0.7,
-"pnl": 2.56,
-"ret": 0.00198
-},
-{
-"sym": "TTMI",
+"sym": "HUT",
 "shares": 26,
-"open": 65.05999755859375,
-"entry": 65.0405,
-"stop": 74.7966,
-"gap": 0.0309,
+"open": 62.099998474121094,
+"entry": 62.0814,
+"stop": 71.3936,
+"gap": 0.0862,
 "status": "cl\u00f4ture",
-"exit": 67.0651,
+"exit": 64.9874,
 "exit_time": "15:55",
-"last": 67.04499816894531,
+"last": 64.96790313720703,
 "fees": 0.7,
-"pnl": -53.34,
-"ret": -0.03113
+"pnl": -76.26,
+"ret": -0.04681
+},
+{
+"sym": "PURR",
+"shares": 198,
+"open": 8.359999656677246,
+"entry": 8.3575,
+"stop": 9.6111,
+"gap": 0.0853,
+"status": "cl\u00f4ture",
+"exit": 8.2925,
+"exit_time": "15:55",
+"last": 8.289999961853027,
+"fees": 1.98,
+"pnl": 10.89,
+"ret": 0.00778
+},
+{
+"sym": "GLXY",
+"shares": 131,
+"open": 12.6274995803833,
+"entry": 12.6237,
+"stop": 14.5173,
+"gap": 0.0765,
+"status": "cl\u00f4ture",
+"exit": 12.6738,
+"exit_time": "15:55",
+"last": 12.670000076293945,
+"fees": 1.31,
+"pnl": -7.87,
+"ret": -0.00397
+},
+{
+"sym": "ASST",
+"shares": 104,
+"open": 15.819999694824219,
+"entry": 15.8153,
+"stop": 18.1875,
+"gap": 0.076,
+"status": "cl\u00f4ture",
+"exit": 15.4946,
+"exit_time": "15:55",
+"last": 15.489999771118164,
+"fees": 1.04,
+"pnl": 32.31,
+"ret": 0.02028
+},
+{
+"sym": "MSTR",
+"shares": 19,
+"open": 85.0199966430664,
+"entry": 84.9945,
+"stop": 97.7437,
+"gap": 0.0725,
+"status": "cl\u00f4ture",
+"exit": 85.4556,
+"exit_time": "15:55",
+"last": 85.43000030517578,
+"fees": 0.7,
+"pnl": -9.46,
+"ret": -0.00543
+},
+{
+"sym": "COIN",
+"shares": 14,
+"open": 111.11499786376953,
+"entry": 111.0817,
+"stop": 127.7439,
+"gap": 0.0716,
+"status": "cl\u00f4ture",
+"exit": 109.6329,
+"exit_time": "15:55",
+"last": 109.5999984741211,
+"fees": 0.7,
+"pnl": 19.58,
+"ret": 0.01304
+},
+{
+"sym": "HOOD",
+"shares": 22,
+"open": 73.41999816894531,
+"entry": 73.398,
+"stop": 84.4077,
+"gap": 0.0667,
+"status": "cl\u00f4ture",
+"exit": 73.8922,
+"exit_time": "15:55",
+"last": 73.87000274658203,
+"fees": 0.7,
+"pnl": -11.57,
+"ret": -0.00673
+},
+{
+"sym": "BE",
+"shares": 7,
+"open": 211.0399932861328,
+"entry": 210.9767,
+"stop": 242.6232,
+"gap": 0.0695,
+"status": "cl\u00f4ture",
+"exit": 227.2481,
+"exit_time": "15:55",
+"last": 227.17999267578125,
+"fees": 0.7,
+"pnl": -114.6,
+"ret": -0.07712
+},
+{
+"sym": "RELY",
+"shares": 69,
+"open": 23.8700008392334,
+"entry": 23.8628,
+"stop": 27.4423,
+"gap": 0.0607,
+"status": "cl\u00f4ture",
+"exit": 23.347,
+"exit_time": "15:55",
+"last": 23.34000015258789,
+"fees": 0.7,
+"pnl": 34.89,
+"ret": 0.02162
+},
+{
+"sym": "UMC",
+"shares": 114,
+"open": 14.510000228881836,
+"entry": 14.5056,
+"stop": 16.6815,
+"gap": 0.0594,
+"status": "cl\u00f4ture",
+"exit": 14.6294,
+"exit_time": "15:55",
+"last": 14.625,
+"fees": 1.14,
+"pnl": -15.25,
+"ret": -0.00853
+},
+{
+"sym": "CRCL",
+"shares": 32,
+"open": 50.40999984741211,
+"entry": 50.3949,
+"stop": 57.9541,
+"gap": 0.0589,
+"status": "cl\u00f4ture",
+"exit": 49.5349,
+"exit_time": "15:55",
+"last": 49.52000045776367,
+"fees": 0.7,
+"pnl": 26.82,
+"ret": 0.01707
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1789,
-"candidates": 68,
+"candidates": 103,
 "picked": [
 {
-"sym": "SLM",
-"gap": 0.0486,
-"prev_close": 17.299999237060547,
-"dvol20": 53618285,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "SHAZ",
-"gap": 0.0943,
-"prev_close": 17.280000686645508,
-"dvol20": 64198090,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "MIRM",
-"gap": 0.096,
-"prev_close": 109.48999786376953,
-"dvol20": 61970279,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "STX",
-"gap": 0.0708,
-"prev_close": 509.6600036621094,
-"dvol20": 2756748272,
+"sym": "VICR",
+"gap": 0.1829,
+"prev_close": 138.35000610351562,
+"dvol20": 111358729,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-11-30T14:18+00:00",
-"title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
-"link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-11-30T13:11+00:00",
-"title": "Markets News, Nov. 30, 2026: Nasdaq, S&P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November",
-"link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712?.tsrc=rss",
+"t": "2026-11-30T21:00+00:00",
+"title": "Vicor Announces New VPD License",
+"link": "https://finance.yahoo.com/technology/articles/vicor-announces-vpd-license-210000683.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "BNTX",
-"gap": 0.0717,
-"prev_close": 88.6500015258789,
-"dvol20": 96311449,
+"sym": "CBRS",
+"gap": 0.1667,
+"prev_close": 99.55999755859375,
+"dvol20": 1263045458,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "INFQ",
+"gap": 0.1223,
+"prev_close": 7.28000020980835,
+"dvol20": 54536156,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-11-30T11:45+00:00",
-"title": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
-"link": "https://finance.yahoo.com/healthcare/articles/biontech-announces-hesham-abdullah-m-114500638.html?.tsrc=rss",
+"t": "2026-12-01T14:00+00:00",
+"title": "Infleqtion gains 14% on expanded Nvidia quantum-GPU research collaboration",
+"link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-gains-14-expanded-nvidia-140043018.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-01T10:00+00:00",
+"title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quantum Supercomputing",
+"link": "https://finance.yahoo.com/technology/ai/articles/infleqtion-install-first-neutral-atom-100000340.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "SKHY",
-"gap": 0.0556,
-"prev_close": 119.5,
-"dvol20": 3043630839,
+"sym": "AEHR",
+"gap": 0.1036,
+"prev_close": 46.349998474121094,
+"dvol20": 164529585,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-01T12:30+00:00",
+"title": "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
+"link": "https://finance.yahoo.com/technology/ai/articles/aehr-test-systems-receives-first-123000375.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"contrat"
+]
+}
+]
+},
+{
+"sym": "HUT",
+"gap": 0.0862,
+"prev_close": 56.349998474121094,
+"dvol20": 376943132,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-01T14:05+00:00",
+"title": "Hut 8 shares surge after signing 18-year, $7.2 billion frontier AI lease",
+"link": "https://finance.yahoo.com/technology/ai/articles/hut-8-shares-surge-signing-140525504.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-01T13:39+00:00",
+"title": "Hut 8 Signs $7.2 Billion, 18-Year AI Data Centre Lease, Increasing Contracted Base-Term Value to $35.4 Billion",
+"link": "https://investorshub.advfn.com/market-news/article/41007/hut-8-signs-7-2-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-35-4-billion?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "PURR",
+"gap": 0.0853,
+"prev_close": 7.739999771118164,
+"dvol20": 119892531,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "GLXY",
+"gap": 0.0765,
+"prev_close": 11.890000343322754,
+"dvol20": 135740271,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-01T09:29+00:00",
+"title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning",
+"link": "https://beincrypto.com/ethereum-whales-buy-options-traders-hedge/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-11-30T23:09+00:00",
+"title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?",
+"link": "https://247wallst.com/investing/cryptocurrency/2026/11/30/could-buying-bitcoin-under-60000-set-you-up-for-life-in-10-years/?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "ASST",
+"gap": 0.076,
+"prev_close": 14.869999885559082,
+"dvol20": 135815618,
 "pre_volume": 0,
 "themes": [
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-11-30T14:21+00:00",
-"title": "Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2%",
-"link": "https://247wallst.com/investing/2026/11/30/anthropic-climbs-4-as-gf-securities-sees-run-rate-nearing-90-billion-sk-hynix-rallies-6-broadcom-gains-2/?.tsrc=rss",
+"t": "2026-11-30T19:51+00:00",
+"title": "Strive CEO Would Rather Sell Bitcoin Than Issue Shares: Why Is He Still Buying?",
+"link": "https://beincrypto.com/strive-ceo-rather-sell-bitcoin-shares/?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "MSTR",
+"gap": 0.0725,
+"prev_close": 79.55000305175781,
+"dvol20": 2230103660,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "COIN",
+"gap": 0.0716,
+"prev_close": 103.91000366210938,
+"dvol20": 1100756426,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "HOOD",
+"gap": 0.0667,
+"prev_close": 69.30999755859375,
+"dvol20": 1421610761,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-01T14:18+00:00",
+"title": "Sector Update: Financial Stocks Edge Higher Pre-Bell Tuesday",
+"link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-141843713.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-01T12:53+00:00",
+"title": "Robinhood Expands Trading Access: Can It Gain an Edge Over Peers?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-expands-trading-access-gain-125300647.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "BE",
+"gap": 0.0695,
+"prev_close": 192.4199981689453,
+"dvol20": 3311957072,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "RELY",
+"gap": 0.0607,
+"prev_close": 22.399999618530273,
+"dvol20": 84547343,
+"pre_volume": 0,
+"themes": [
+"analyste",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-01T12:43+00:00",
+"title": "Euronet Teams Up With Upgrade to Expand Digital Lending Capabilities",
+"link": "https://finance.yahoo.com/markets/stocks/articles/euronet-teams-upgrade-expand-digital-124300285.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"analyste"
+]
+}
+]
+},
+{
+"sym": "UMC",
+"gap": 0.0594,
+"prev_close": 13.800000190734863,
+"dvol20": 232308238,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "CRCL",
+"gap": 0.0589,
+"prev_close": 48.349998474121094,
+"dvol20": 612610640,
+"pre_volume": 0,
+"themes": [
+"analyste",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-01T13:11+00:00",
+"title": "Circle (CRCL) Stock Still Looks Expensive After Its 42% Slide",
+"link": "https://finance.yahoo.com/markets/stocks/articles/circle-crcl-stock-still-looks-131125450.html?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
 },
 {
-"t": "2026-11-30T14:18+00:00",
-"title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
-"link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
+"t": "2026-12-01T11:32+00:00",
+"title": "Ripple\u2019s RLUSD Ranks Third Among Fiat-Backed Dollar Stablecoins as Lending Nears",
+"link": "https://www.ccn.com/news/crypto/ripples-rlusd-ranks-third-fiat-dollar-stablecoins-lending-nears/?.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-11-30T14:05+00:00",
-"title": "SK hynix Is About to Become the Largest Shareholder in Kioxia. What That Means for SKHY Stock.",
-"link": "https://www.barchart.com/story/news/9057418/sk-hynix-is-about-to-become-the-largest-shareholder-in-kioxia-what-that-means-for-skhy-stock?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "WDC",
-"gap": 0.0549,
-"prev_close": 292.1099853515625,
-"dvol20": 2298656273,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-11-30T14:18+00:00",
-"title": "SanDisk Rallies 5% as KB Says AI Memory Demand Is Still Underestimated; Seagate Jumps 6%, Western Digital Gains 5%",
-"link": "https://247wallst.com/investing/2026/11/30/sandisk-rallies-5-as-kb-says-ai-memory-demand-is-still-underestimated-seagate-jumps-6-western-digital-gains-5/?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-11-30T13:45+00:00",
-"title": "Micron Craters 30% in Three Months: Price Predicted to Quadruple Within a Year By This Major Covering Firm",
-"link": "https://247wallst.com/investing/2026/11/30/micron-craters-30-in-three-months-price-predicted-to-quadruple-within-a-year-by-this-major-covering-firm/?.tsrc=rss",
+"t": "2026-11-30T19:43+00:00",
+"title": "Circle given 'hold' rating by Jefferies as stablecoin competition raises execution risks",
+"link": "https://www.proactiveinvestors.com/companies/news/1102679/circle-given-hold-rating-by-jefferies-as-stablecoin-competition-raises-execution-risks-1102679.html?.tsrc=rss",
 "tags": [
-"r\u00e9sultats"
+"analyste"
 ]
-},
-{
-"t": "2026-11-30T13:11+00:00",
-"title": "Markets News, Nov. 30, 2026: Nasdaq, S&P 500 Surge to Start Week as Market Extends AI Rally; Major Indexes Post Losses for November",
-"link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712?.tsrc=rss",
-"tags": []
 }
 ]
-},
-{
-"sym": "ASX",
-"gap": 0.0565,
-"prev_close": 31.34000015258789,
-"dvol20": 436870371,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "ACMR",
-"gap": 0.0364,
-"prev_close": 43.41999816894531,
-"dvol20": 61716235,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "AXTI",
-"gap": 0.0418,
-"prev_close": 36.369998931884766,
-"dvol20": 507297585,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-11-30T09:27+00:00",
-"title": "Zacks.com featured highlights include AXT, Arrow Electronics and Viavi Solutions",
-"link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-axt-092700498.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "MTSI",
-"gap": 0.0356,
-"prev_close": 209.5500030517578,
-"dvol20": 460174769,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "MCHP",
-"gap": 0.0344,
-"prev_close": 60.369998931884766,
-"dvol20": 1196118500,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-11-30T12:51+00:00",
-"title": "Premarket movers: Microchip, Circle and Globus Medical gain",
-"link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-microchip-circle-globus-125153065.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-11-30T12:05+00:00",
-"title": "Microchip Technology Plans to Separate Data Center Solutions Business, Pursue IPO for Unit",
-"link": "https://finance.yahoo.com/technology/articles/microchip-technology-plans-separate-data-120541319.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-11-30T11:30+00:00",
-"title": "Microchip Technology Stock Jumps After Unveiling Major Data Center Business Shake-Up",
-"link": "https://finance.yahoo.com/markets/stocks/articles/microchip-technology-stock-jumps-unveiling-113028627.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "VSAT",
-"gap": 0.0477,
-"prev_close": 64.5999984741211,
-"dvol20": 155526001,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "TRNO",
-"gap": 0.0514,
-"prev_close": 66.58000183105469,
-"dvol20": 55161831,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-11-30T14:15+00:00",
-"title": "Terreno Realty Corporation Announces Development Completion in Hialeah, FL",
-"link": "https://finance.yahoo.com/real-estate/articles/terreno-realty-corporation-announces-development-141500410.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "TTMI",
-"gap": 0.0309,
-"prev_close": 63.15999984741211,
-"dvol20": 310981535,
-"pre_volume": 0,
-"themes": [],
-"news": []
 }
 ],
 "rejected": [
 {
-"sym": "AEHL",
-"gap": 0.6279070248835075,
-"why": "liquidit\u00e9 29 M$/j < 50 M$"
-},
-{
-"sym": "LINE",
-"gap": 0.15290517187777253,
+"sym": "FCEL",
+"gap": 0.06937803434710665,
 "why": "liquidit\u00e9 46 M$/j < 50 M$"
 },
 {
-"sym": "BNAI",
-"gap": 0.11833687334930731,
-"why": "liquidit\u00e9 33 M$/j < 50 M$"
-},
-{
-"sym": "YUMC",
-"gap": 0.0015174274932576726,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
-},
-{
-"sym": "ACN",
-"gap": 0.000661609595320245,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
-},
-{
-"sym": "SNDK",
-"gap": -0.045500257384477494,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
-},
-{
-"sym": "NCNO",
-"gap": 0.054587192870925394,
-"why": "liquidit\u00e9 31 M$/j < 50 M$"
-},
-{
-"sym": "VCEL",
-"gap": 0.02033242773069266,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
-},
-{
-"sym": "TXG",
-"gap": 0.010083163506309445,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
+"sym": "VECO",
+"gap": 0.0654642670196579,
+"why": "liquidit\u00e9 35 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"AEHL",
-0.5703
-],
-[
-"SLM",
-0.16282
-],
-[
-"LINE",
-0.15291
-],
-[
-"BNAI",
-0.15148
-],
-[
-"SHAZ",
-0.09942
-],
-[
-"YUMC",
-0.09609
-],
-[
-"MIRM",
-0.09599
-],
-[
-"STX",
-0.08279
-],
-[
-"ACN",
-0.07251
-],
-[
-"BNTX",
-0.07235
-],
-[
-"SKHY",
-0.06358
-],
-[
-"WDC",
-0.06087
-],
-[
-"ASX",
-0.06054
-],
-[
-"SNDK",
-0.05826
-],
-[
-"ACMR",
-0.05559
-],
-[
-"NCNO",
-0.05459
-],
-[
-"AXTI",
-0.05396
-],
-[
-"MTSI",
-0.0535
-],
-[
-"VCEL",
-0.0524
-],
-[
-"MCHP",
-0.05213
-],
-[
-"VSAT",
-0.05191
-],
-[
-"TRNO",
-0.05137
-],
-[
-"TXG",
-0.0504
-],
-[
-"TTMI",
-0.04932
-],
-[
-"MFG",
-0.04868
-],
-[
-"SEI",
-0.04771
-],
-[
-"BETA",
-0.04736
-],
-[
-"SLS",
-0.04684
-],
-[
-"SEZL",
-0.04616
-],
-[
-"SGHC",
-0.04442
-],
-[
-"ANT",
-0.04325
-],
-[
-"IDYA",
-0.04308
-],
-[
-"EQPT",
-0.04304
-],
-[
-"SMTC",
-0.04302
-],
-[
-"BXDC",
-0.04039
-],
-[
-"MU",
-0.04006
-],
-[
 "VICR",
-0.03967
+0.18243
 ],
 [
-"FUN",
-0.03945
+"CBRS",
+0.16755
 ],
 [
-"CIEN",
-0.0391
+"INFQ",
+0.12148
 ],
 [
-"GPK",
-0.03906
+"AEHR",
+0.10499
 ],
 [
-"AEIS",
-0.03879
+"HUT",
+0.08548
 ],
 [
-"ULTA",
-0.03834
+"PURR",
+0.08527
 ],
 [
-"DRH",
-0.03806
+"GLXY",
+0.07653
 ],
 [
-"CLMT",
-0.03785
+"ASST",
+0.07599
 ],
 [
-"AAOI",
-0.03744
+"MSTR",
+0.07214
 ],
 [
-"TSLA",
-0.03731
+"COIN",
+0.07119
 ],
 [
-"TME",
-0.03689
+"FCEL",
+0.07002
 ],
 [
-"FLR",
-0.03657
+"HOOD",
+0.06681
 ],
 [
-"CRDO",
-0.03574
+"VECO",
+0.0644
 ],
 [
-"UCTT",
-0.03535
+"BE",
+0.06434
 ],
 [
-"NVT",
-0.03516
-],
-[
-"NVMI",
-0.03507
-],
-[
-"MXL",
-0.03448
-],
-[
-"MRCY",
-0.03331
-],
-[
-"AFRM",
-0.03313
-],
-[
-"STRL",
-0.0326
-],
-[
-"LITE",
-0.03225
+"RELY",
+0.06071
 ],
 [
 "UMC",
-0.03204
+0.05942
 ],
 [
-"AVT",
-0.03201
+"CRCL",
+0.05938
+],
+[
+"BMNR",
+0.05799
+],
+[
+"YPF",
+0.05767
+],
+[
+"MARA",
+0.05729
+],
+[
+"MXL",
+0.05644
+],
+[
+"CIFR",
+0.05446
+],
+[
+"FIVN",
+0.05288
+],
+[
+"CLSK",
+0.05211
+],
+[
+"BLSH",
+0.05115
+],
+[
+"SITM",
+0.05033
+],
+[
+"AXTI",
+0.05032
+],
+[
+"ALGM",
+0.04667
+],
+[
+"APLD",
+0.04542
+],
+[
+"SMTC",
+0.04376
+],
+[
+"WULF",
+0.04326
+],
+[
+"TEM",
+0.04323
+],
+[
+"UUUU",
+0.0423
+],
+[
+"FORM",
+0.04217
+],
+[
+"AAOI",
+0.04151
+],
+[
+"TS",
+0.04147
+],
+[
+"SHAZ",
+0.04072
+],
+[
+"FSLR",
+0.04013
+],
+[
+"ASX",
+0.04013
+],
+[
+"SIMO",
+0.0397
+],
+[
+"FPS",
+0.03932
+],
+[
+"AMLX",
+0.03923
+],
+[
+"NVTS",
+0.03893
+],
+[
+"ACMR",
+0.03842
+],
+[
+"LBRT",
+0.03834
+],
+[
+"KGS",
+0.03808
+],
+[
+"UMAC",
+0.03808
+],
+[
+"SEDG",
+0.038
+],
+[
+"CORZ",
+0.03758
+],
+[
+"MFG",
+0.03756
+],
+[
+"LITE",
+0.03747
+],
+[
+"IREN",
+0.03701
+],
+[
+"TTMI",
+0.03683
+],
+[
+"AMKR",
+0.0368
+],
+[
+"MTSI",
+0.03665
+],
+[
+"SHC",
+0.03662
+],
+[
+"PPTA",
+0.03646
+],
+[
+"REAL",
+0.03644
+],
+[
+"SHLS",
+0.0364
+],
+[
+"COHU",
+0.03634
+],
+[
+"NBIS",
+0.03633
+],
+[
+"BELFB",
+0.03609
+],
+[
+"UCTT",
+0.03609
+],
+[
+"WGS",
+0.03596
+],
+[
+"RIOT",
+0.03588
+],
+[
+"POWL",
+0.03588
+],
+[
+"ENPH",
+0.03567
+],
+[
+"NVDA",
+0.03544
+],
+[
+"CAMT",
+0.03528
+],
+[
+"RGTI",
+0.03524
+],
+[
+"QBTS",
+0.03512
+],
+[
+"GFS",
+0.0349
+],
+[
+"NVMI",
+0.03482
 ],
 [
 "ALAB",
-0.03171
+0.03446
 ],
 [
-"FCNCA",
-0.03152
+"MP",
+0.03434
 ],
 [
-"ARM",
-0.03128
+"STRL",
+0.03431
 ],
 [
-"TSM",
-0.03112
+"MRVL",
+0.0343
 ],
 [
-"PENG",
-0.03093
+"ALM",
+0.0343
 ],
 [
-"GMED",
-0.03089
+"SVM",
+0.03426
 ],
 [
-"IESC",
-0.03084
-],
-[
-"ONTO",
-0.03015
-],
-[
-"TRIP",
-0.03001
+"FLNC",
+0.03409
 ]
 ],
-"selected_at": "2026-12-01T01:33:04+00:00",
+"selected_at": "2026-12-02T10:29:16+00:00",
 "fetched": 1789
 },
-"pnl": -462.32
+"pnl": -152.42
 },
 "backtest": {
 "samples": {
@@ -3764,11 +3806,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 2,
-"live_rows": 148,
+"sessions": 3,
+"live_rows": 228,
 "model_rows": 34101,
 "last_train": "2026-11-27",
-"since_change": 2,
+"since_change": 3,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3779,49 +3821,49 @@
 "board": [
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": 0.007919043210169008,
+"live_ret": 0.0025676770667180104,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N10_stop15_gap5_liq100",
-"live_ret": 0.007919043210169008,
+"live_ret": 0.0025676770667180104,
 "hist_cagr": 0.4611222142200806,
 "hist_sharpe": 1.2676576120277616
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": 0.007919043210169008,
+"live_ret": 0.0025676770667180104,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
 "name": "N10_stop25_gap5_liq100",
-"live_ret": 0.007919043210169008,
+"live_ret": 0.0025676770667180104,
 "hist_cagr": 0.5190060939319454,
 "hist_sharpe": 1.3344865789722
 },
 {
 "name": "N15_stop25_gap3_liq50",
-"live_ret": 0.007543571560047813,
+"live_ret": 0.0010947806833367935,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N15_stop25_gap5_liq50",
-"live_ret": 0.007543571560047813,
+"live_ret": 0.0010947806833367935,
 "hist_cagr": 0.5738027612699375,
 "hist_sharpe": 1.5731418585555441
 },
 {
 "name": "N15_stop15_gap3_liq50",
-"live_ret": 0.005988130444659401,
+"live_ret": -0.00045070481846098964,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
 "name": "N15_stop15_gap5_liq50",
-"live_ret": 0.005988130444659401,
+"live_ret": -0.00045070481846098964,
 "hist_cagr": 0.521749954114499,
 "hist_sharpe": 1.5187123673031278
 }
