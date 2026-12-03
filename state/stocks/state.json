@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 24933.2,
+ "equity": 23424.94,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -3682,11 +3682,11 @@
      "entry": 31.5005,
      "stop": 36.2256,
      "gap": 0.1506,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 35.8650016784668,
-     "fees": 0.35
+     "status": "stop",
+     "exit": 36.2365,
+     "exit_time": "09:50",
+     "last": 37.029998779296875,
+     "fees": 0.7
     },
     "LSCC": {
      "shares": 12,
@@ -3694,11 +3694,11 @@
      "entry": 138.2885,
      "stop": 159.0318,
      "gap": 0.1319,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 144.35000610351562,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 144.0332,
+     "exit_time": "15:55",
+     "last": 143.99000549316406,
+     "fees": 0.7
     },
     "RMBS": {
      "shares": 19,
@@ -3706,11 +3706,11 @@
      "entry": 85.9042,
      "stop": 98.7899,
      "gap": 0.1065,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 85.16999816894531,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 84.0852,
+     "exit_time": "15:55",
+     "last": 84.05999755859375,
+     "fees": 0.7
     },
     "PANW": {
      "shares": 3,
@@ -3718,11 +3718,11 @@
      "entry": 446.0761,
      "stop": 512.9875,
      "gap": 0.1024,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 456.6601867675781,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 462.1036,
+     "exit_time": "15:55",
+     "last": 461.9649963378906,
+     "fees": 0.7
     },
     "NET": {
      "shares": 4,
@@ -3730,11 +3730,11 @@
      "entry": 367.8896,
      "stop": 423.073,
      "gap": 0.1013,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 366.3299865722656,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 373.6621,
+     "exit_time": "15:55",
+     "last": 373.54998779296875,
+     "fees": 0.7
     },
     "QNT": {
      "shares": 34,
@@ -3742,11 +3742,11 @@
      "entry": 48.2055,
      "stop": 55.4364,
      "gap": 0.099,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 47.994998931884766,
-     "fees": 0.35
+     "status": "stop",
+     "exit": 55.453,
+     "exit_time": "13:20",
+     "last": 56.119998931884766,
+     "fees": 0.7
     },
     "OKTA": {
      "shares": 7,
@@ -3754,11 +3754,11 @@
      "entry": 229.5011,
      "stop": 263.9263,
      "gap": 0.0939,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 234.52499389648438,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 232.1596,
+     "exit_time": "15:55",
+     "last": 232.08999633789062,
+     "fees": 0.7
     },
     "ZS": {
      "shares": 5,
@@ -3766,11 +3766,11 @@
      "entry": 289.2132,
      "stop": 332.5952,
      "gap": 0.0907,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 294.9800109863281,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 303.0009,
+     "exit_time": "15:55",
+     "last": 302.9100036621094,
+     "fees": 0.7
     },
     "CRWD": {
      "shares": 6,
@@ -3778,11 +3778,11 @@
      "entry": 260.3669,
      "stop": 299.4219,
      "gap": 0.0868,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 265.70001220703125,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 271.6615,
+     "exit_time": "15:55",
+     "last": 271.5799865722656,
+     "fees": 0.7
     },
     "FFIV": {
      "shares": 4,
@@ -3790,11 +3790,11 @@
      "entry": 355.9032,
      "stop": 409.2887,
      "gap": 0.0748,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 379.2200012207031,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 392.1076,
+     "exit_time": "15:55",
+     "last": 391.989990234375,
+     "fees": 0.7
     },
     "QLYS": {
      "shares": 7,
@@ -3802,11 +3802,11 @@
      "entry": 222.3433,
      "stop": 255.6948,
      "gap": 0.0746,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 227.5200958251953,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 244.0532,
+     "exit_time": "15:55",
+     "last": 243.97999572753906,
+     "fees": 0.7
     },
     "IONQ": {
      "shares": 53,
@@ -3814,11 +3814,11 @@
      "entry": 30.8857,
      "stop": 35.5186,
      "gap": 0.0728,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 30.850000381469727,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 34.6554,
+     "exit_time": "15:55",
+     "last": 34.64500045776367,
+     "fees": 0.7
     },
     "FTNT": {
      "shares": 10,
@@ -3826,11 +3826,11 @@
      "entry": 158.9773,
      "stop": 182.8239,
      "gap": 0.0696,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 163.156005859375,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 164.5093,
+     "exit_time": "15:55",
+     "last": 164.4600067138672,
+     "fees": 0.7
     },
     "RBRK": {
      "shares": 15,
@@ -3838,11 +3838,11 @@
      "entry": 106.508,
      "stop": 122.4842,
      "gap": 0.0617,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 110.12999725341797,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 118.9457,
+     "exit_time": "15:55",
+     "last": 118.91000366210938,
+     "fees": 0.7
     },
     "INCY": {
      "shares": 14,
@@ -3850,14 +3850,15 @@
      "entry": 116.9649,
      "stop": 134.5096,
      "gap": 0.0592,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 116.51499938964844,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 117.3752,
+     "exit_time": "15:55",
+     "last": 117.33999633789062,
+     "fees": 0.7
     }
    },
-   "skipped": []
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -3892,17 +3893,25 @@
    "ret": 0.00685,
    "equity": 24933.2,
    "stops": 0
+  },
+  {
+   "day": "2026-12-03",
+   "trades": 15,
+   "pnl": -1508.26,
+   "ret": -0.06049,
+   "equity": 23424.94,
+   "stops": 2
   }
  ],
- "last_run": "2026-12-03T14:48:38+00:00",
+ "last_run": "2026-12-03T21:35:56+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 4,
+  "since_change": 5,
   "journal": [],
   "last_train": "2026-11-27",
   "trained_at_n": 1,
   "model_rows": 34101,
-  "sessions": 4,
-  "live_rows": 252
+  "sessions": 5,
+  "live_rows": 324
  }
 }
