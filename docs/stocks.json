@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T17:31:19+00:00",
+"updated": "2026-12-03T14:48:38+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 24763.56,
-"equity_live": 25052.94,
+"equity": 24933.2,
+"equity_live": 24310.42,
 "history": [
 {
 "day": "2026-11-27",
@@ -44,273 +44,279 @@
 "ret": -0.00612,
 "equity": 24763.56,
 "stops": 0
+},
+{
+"day": "2026-12-02",
+"trades": 15,
+"pnl": 169.64,
+"ret": 0.00685,
+"equity": 24933.2,
+"stops": 0
 }
 ],
 "today": {
-"day": "2026-12-02",
+"day": "2026-12-03",
 "closed": false,
 "positions": [
 {
-"sym": "GTLB",
-"shares": 28,
-"open": 58.349998474121094,
-"entry": 58.3325,
-"stop": 67.0824,
-"gap": 0.2407,
+"sym": "NTSK",
+"shares": 52,
+"open": 31.510000228881836,
+"entry": 31.5005,
+"stop": 36.2256,
+"gap": 0.1506,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 52.09000015258789,
+"last": 35.8650016784668,
 "fees": 0.35,
-"pnl": 174.44,
-"ret": 0.10702
+"pnl": -227.3,
+"ret": -0.13855
 },
 {
-"sym": "ARGX",
-"shares": 1,
-"open": 1121.68994140625,
-"entry": 1121.3534,
-"stop": 1289.5564,
-"gap": 0.149,
+"sym": "LSCC",
+"shares": 12,
+"open": 138.3300018310547,
+"entry": 138.2885,
+"stop": 159.0318,
+"gap": 0.1319,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 1141.844970703125,
+"last": 144.35000610351562,
 "fees": 0.35,
-"pnl": -20.84,
-"ret": -0.01827
+"pnl": -73.09,
+"ret": -0.04383
 },
 {
-"sym": "TTEK",
-"shares": 44,
-"open": 36.79999923706055,
-"entry": 36.789,
-"stop": 42.3073,
-"gap": 0.0809,
+"sym": "RMBS",
+"shares": 19,
+"open": 85.93000030517578,
+"entry": 85.9042,
+"stop": 98.7899,
+"gap": 0.1065,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 37.34000015258789,
+"last": 85.16999816894531,
 "fees": 0.35,
-"pnl": -24.59,
-"ret": -0.01498
-},
-{
-"sym": "DCI",
-"shares": 17,
-"open": 93.0999984741211,
-"entry": 93.0721,
-"stop": 107.0329,
-"gap": 0.0688,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 92.625,
-"fees": 0.35,
-"pnl": 7.25,
-"ret": 0.0048
-},
-{
-"sym": "BKD",
-"shares": 171,
-"open": 9.609999656677246,
-"entry": 9.6071,
-"stop": 11.0482,
-"gap": 0.0485,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 9.524999618530273,
-"fees": 0.85,
-"pnl": 13.19,
+"pnl": 13.6,
 "ret": 0.00855
 },
 {
-"sym": "SBSW",
-"shares": 193,
-"open": 8.520000457763672,
-"entry": 8.5174,
-"stop": 9.7951,
-"gap": 0.0339,
+"sym": "PANW",
+"shares": 3,
+"open": 446.2099914550781,
+"entry": 446.0761,
+"stop": 512.9875,
+"gap": 0.1024,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 8.465200424194336,
-"fees": 0.96,
-"pnl": 9.11,
-"ret": 0.00613
+"last": 456.6601867675781,
+"fees": 0.35,
+"pnl": -32.1,
+"ret": -0.02373
 },
 {
-"sym": "FNV",
+"sym": "NET",
+"shares": 4,
+"open": 368.0,
+"entry": 367.8896,
+"stop": 423.073,
+"gap": 0.1013,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 366.3299865722656,
+"fees": 0.35,
+"pnl": 5.89,
+"ret": 0.00424
+},
+{
+"sym": "QNT",
+"shares": 34,
+"open": 48.220001220703125,
+"entry": 48.2055,
+"stop": 55.4364,
+"gap": 0.099,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 47.994998931884766,
+"fees": 0.35,
+"pnl": 6.81,
+"ret": 0.00437
+},
+{
+"sym": "OKTA",
+"shares": 7,
+"open": 229.57000732421875,
+"entry": 229.5011,
+"stop": 263.9263,
+"gap": 0.0939,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 234.52499389648438,
+"fees": 0.35,
+"pnl": -35.52,
+"ret": -0.02189
+},
+{
+"sym": "ZS",
+"shares": 5,
+"open": 289.29998779296875,
+"entry": 289.2132,
+"stop": 332.5952,
+"gap": 0.0907,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 294.9800109863281,
+"fees": 0.35,
+"pnl": -29.18,
+"ret": -0.01994
+},
+{
+"sym": "CRWD",
 "shares": 6,
-"open": 260.2300109863281,
-"entry": 260.1519,
-"stop": 299.1747,
-"gap": 0.036,
+"open": 260.44500732421875,
+"entry": 260.3669,
+"stop": 299.4219,
+"gap": 0.0868,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 256.8699951171875,
+"last": 265.70001220703125,
 "fees": 0.35,
-"pnl": 19.34,
-"ret": 0.01262
+"pnl": -32.35,
+"ret": -0.02048
 },
 {
-"sym": "WPM",
-"shares": 12,
-"open": 131.9600067138672,
-"entry": 131.9204,
-"stop": 151.7085,
-"gap": 0.034,
+"sym": "FFIV",
+"shares": 4,
+"open": 356.010009765625,
+"entry": 355.9032,
+"stop": 409.2887,
+"gap": 0.0748,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 131.17999267578125,
+"last": 379.2200012207031,
 "fees": 0.35,
-"pnl": 8.53,
-"ret": 0.00561
+"pnl": -93.62,
+"ret": -0.06551
 },
 {
-"sym": "YPF",
-"shares": 46,
-"open": 35.290000915527344,
-"entry": 35.2794,
-"stop": 40.5713,
-"gap": 0.0333,
+"sym": "QLYS",
+"shares": 7,
+"open": 222.41000366210938,
+"entry": 222.3433,
+"stop": 255.6948,
+"gap": 0.0746,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 34.369998931884766,
+"last": 227.5200958251953,
 "fees": 0.35,
-"pnl": 41.48,
-"ret": 0.02578
+"pnl": -36.59,
+"ret": -0.02328
 },
 {
-"sym": "EXK",
-"shares": 234,
-"open": 7.039999961853027,
-"entry": 7.0379,
-"stop": 8.0936,
-"gap": 0.0334,
+"sym": "IONQ",
+"shares": 53,
+"open": 30.895000457763672,
+"entry": 30.8857,
+"stop": 35.5186,
+"gap": 0.0728,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 6.859899997711182,
-"fees": 1.17,
-"pnl": 40.48,
-"ret": 0.02529
-},
-{
-"sym": "CLMT",
-"shares": 56,
-"open": 29.43000030517578,
-"entry": 29.4212,
-"stop": 33.8343,
-"gap": 0.0313,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 31.100000381469727,
+"last": 30.850000381469727,
 "fees": 0.35,
-"pnl": -94.36,
-"ret": -0.05706
+"pnl": 1.54,
+"ret": 0.00116
 },
 {
-"sym": "DNTH",
-"shares": 16,
-"open": 98.0,
-"entry": 97.9706,
-"stop": 112.6662,
-"gap": 0.0322,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 90.51000213623047,
-"fees": 0.35,
-"pnl": 119.02,
-"ret": 0.07615
-},
-{
-"sym": "EGO",
-"shares": 54,
-"open": 30.540000915527344,
-"entry": 30.5308,
-"stop": 35.1105,
-"gap": 0.0309,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 30.31999969482422,
-"fees": 0.35,
-"pnl": 11.03,
-"ret": 0.0069
-},
-{
-"sym": "WING",
+"sym": "FTNT",
 "shares": 10,
-"open": 158.00999450683594,
-"entry": 157.9626,
-"stop": 181.657,
-"gap": 0.0303,
+"open": 159.02499389648438,
+"entry": 158.9773,
+"stop": 182.8239,
+"gap": 0.0696,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 163.69000244140625,
+"last": 163.156005859375,
 "fees": 0.35,
-"pnl": -57.62,
-"ret": -0.03626
+"pnl": -42.14,
+"ret": -0.02628
 },
 {
-"sym": "EQX",
-"shares": 167,
-"open": 9.84000015258789,
-"entry": 9.837,
-"stop": 11.3126,
-"gap": 0.0301,
+"sym": "RBRK",
+"shares": 15,
+"open": 106.54000091552734,
+"entry": 106.508,
+"stop": 122.4842,
+"gap": 0.0617,
 "status": "ouverte",
 "exit": null,
 "exit_time": null,
-"last": 9.574999809265137,
-"fees": 0.83,
-"pnl": 42.92,
-"ret": 0.02663
+"last": 110.12999725341797,
+"fees": 0.35,
+"pnl": -54.68,
+"ret": -0.03401
+},
+{
+"sym": "INCY",
+"shares": 14,
+"open": 117.0,
+"entry": 116.9649,
+"stop": 134.5096,
+"gap": 0.0592,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 116.51499938964844,
+"fees": 0.35,
+"pnl": 5.95,
+"ret": 0.00385
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1789,
-"candidates": 24,
+"candidates": 72,
 "picked": [
 {
-"sym": "GTLB",
-"gap": 0.2407,
-"prev_close": 47.56999969482422,
-"dvol20": 137421820,
+"sym": "NTSK",
+"gap": 0.1506,
+"prev_close": 28.31999969482422,
+"dvol20": 173910386,
 "pre_volume": 0,
 "themes": [
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-02T13:47+00:00",
-"title": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/gitlab-stock-time-profit-taking-134749045.html?.tsrc=rss",
+"t": "2026-12-03T13:19+00:00",
+"title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+"link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
 },
 {
-"t": "2026-12-02T13:30+00:00",
-"title": "Gitlab (GTLB) Reports Q3 Earnings: What Key Metrics Have to Say",
-"link": "https://finance.yahoo.com/markets/stocks/articles/gitlab-gtlb-reports-q3-earnings-133002739.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
+"t": "2026-12-03T13:15+00:00",
+"title": "What Is Netskope (NTSK) Really Adding With Its New Cloud And AI Security Launch?",
+"link": "https://finance.yahoo.com/technology/ai/articles/netskope-ntsk-really-adding-cloud-131554402.html?.tsrc=rss",
+"tags": []
 },
 {
-"t": "2026-12-02T13:15+00:00",
-"title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-"link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+"t": "2026-12-03T12:13+00:00",
+"title": "Netskope (NTSK) Shares Jumped, What Is Behind The Latest Attention?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-shares-jumped-behind-121312887.html?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
@@ -318,10 +324,355 @@
 ]
 },
 {
-"sym": "ARGX",
-"gap": 0.149,
-"prev_close": 986.780029296875,
-"dvol20": 348029881,
+"sym": "LSCC",
+"gap": 0.1319,
+"prev_close": 121.91999816894531,
+"dvol20": 295568908,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "RMBS",
+"gap": 0.1065,
+"prev_close": 78.30999755859375,
+"dvol20": 103912155,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-03T11:08+00:00",
+"title": "Rambus (RMBS) Stock Looks Reasonable After A $93 Target Price Lift",
+"link": "https://finance.yahoo.com/markets/stocks/articles/rambus-rmbs-stock-looks-reasonable-110852068.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "PANW",
+"gap": 0.1024,
+"prev_close": 404.5799865722656,
+"dvol20": 2920697621,
+"pre_volume": 0,
+"themes": [
+"analyste"
+],
+"news": [
+{
+"t": "2026-12-03T13:39+00:00",
+"title": "Will CRWD's Expanded NVIDIA Collaboration Drive AI Security Growth?",
+"link": "https://finance.yahoo.com/technology/ai/articles/crwds-expanded-nvidia-collaboration-drive-133900294.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T12:51+00:00",
+"title": "The Stock Market Has a New AI Threat It Can\u2019t Ignore",
+"link": "https://finance.yahoo.com/m/291ed6d8-c5db-35ef-b4b4-065c8b006587/the-stock-market-has-a-new-ai.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T12:41+00:00",
+"title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today\u2019s Market",
+"link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/strategy%2C-coinbase%2C-nvidia%2C.html?.tsrc=rss",
+"tags": [
+"analyste"
+]
+}
+]
+},
+{
+"sym": "NET",
+"gap": 0.1013,
+"prev_close": 329.9800109863281,
+"dvol20": 1271898993,
+"pre_volume": 0,
+"themes": [
+"analyste",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-03T14:05+00:00",
+"title": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+"link": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cryptocurrency.html?.tsrc=rss",
+"tags": [
+"analyste"
+]
+},
+{
+"t": "2026-12-03T13:46+00:00",
+"title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+"link": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T13:07+00:00",
+"title": "Bitcoin Falls to 28-Month Low as Cryptography Fears Rattle Crypto Markets",
+"link": "https://www.cryptoprowl.com/releases/bitcoin-falls-to-28-month-low-as-cryptography-fears-rattle-crypto-markets-8191?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "QNT",
+"gap": 0.099,
+"prev_close": 43.9900016784668,
+"dvol20": 103702334,
+"pre_volume": 0,
+"themes": [
+"analyste"
+],
+"news": [
+{
+"t": "2026-12-03T14:22+00:00",
+"title": "Encryption Panic Proves Quantum Is No Longer Theory\u2014and Lights a Fire Under the Stocks",
+"link": "https://finance.yahoo.com/m/45804982-52f3-39db-abe4-72f9f25b495d/encryption-panic-proves.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T13:30+00:00",
+"title": "Quantum stocks surge as encryption risk fears grip crypto market",
+"link": "https://finance.yahoo.com/news/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T13:00+00:00",
+"title": "IonQ Expands Superion 256's Commercial Reach With Global Deals",
+"link": "https://finance.yahoo.com/technology/ai/articles/ionq-expands-superion-256s-commercial-130000991.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "OKTA",
+"gap": 0.0939,
+"prev_close": 210.33999633789062,
+"dvol20": 757491571,
+"pre_volume": 0,
+"themes": [
+"analyste",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-03T13:19+00:00",
+"title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+"link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-03T12:52+00:00",
+"title": "AI Agents Move to the Center of Software Security and Operations",
+"link": "https://finance.yahoo.com/technology/ai/articles/ai-agents-move-center-software-125200210.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T12:41+00:00",
+"title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today\u2019s Market",
+"link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/strategy%2C-coinbase%2C-nvidia%2C.html?.tsrc=rss",
+"tags": [
+"analyste"
+]
+}
+]
+},
+{
+"sym": "ZS",
+"gap": 0.0907,
+"prev_close": 264.94000244140625,
+"dvol20": 839316841,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-03T12:31+00:00",
+"title": "Almost Half of the Cyberattacks CrowdStrike Tracks Are Now AI-Assisted, Says Its CEO",
+"link": "https://247wallst.com/investing/2026/12/03/almost-half-of-the-cyberattacks-crowdstrike-tracks-are-now-ai-assisted-says-its-ceo/?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-03T11:53+00:00",
+"title": "Why Is CrowdStrike Stock Surging Today?",
+"link": "https://investorshub.advfn.com/market-news/article/41177/why-is-crowdstrike-stock-surging-today?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T11:39+00:00",
+"title": "CrowdStrike Stocks Slip 1.98% as Mizuho Cuts Target to $200",
+"link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stocks-slip-1-98-113903889.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"contrat"
+]
+}
+]
+},
+{
+"sym": "CRWD",
+"gap": 0.0868,
+"prev_close": 239.25,
+"dvol20": 2747542673,
+"pre_volume": 0,
+"themes": [
+"analyste"
+],
+"news": [
+{
+"t": "2026-12-03T14:05+00:00",
+"title": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+"link": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cryptocurrency.html?.tsrc=rss",
+"tags": [
+"analyste"
+]
+},
+{
+"t": "2026-12-03T13:39+00:00",
+"title": "Will CRWD's Expanded NVIDIA Collaboration Drive AI Security Growth?",
+"link": "https://finance.yahoo.com/technology/ai/articles/crwds-expanded-nvidia-collaboration-drive-133900294.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T13:27+00:00",
+"title": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/crwd-stock-rises-32-6-132700740.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "FFIV",
+"gap": 0.0748,
+"prev_close": 331.7200012207031,
+"dvol20": 259696657,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-03T13:27+00:00",
+"title": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/crwd-stock-rises-32-6-132700740.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T12:15+00:00",
+"title": "Quantum Computing Risk Is Putting Cloudflare Stock And Cybersecurity Shares On The Radar",
+"link": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-risk-putting-cloudflare-121539069.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "QLYS",
+"gap": 0.0746,
+"prev_close": 211.24000549316406,
+"dvol20": 170502625,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "IONQ",
+"gap": 0.0728,
+"prev_close": 28.790000915527344,
+"dvol20": 671428821,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-03T14:22+00:00",
+"title": "Encryption Panic Proves Quantum Is No Longer Theory\u2014and Lights a Fire Under the Stocks",
+"link": "https://finance.yahoo.com/m/45804982-52f3-39db-abe4-72f9f25b495d/encryption-panic-proves.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T14:08+00:00",
+"title": "Gix Internet: Quantum X Labs Aligns with U.S. Government's Push for Quantum-Resistant Cybersecurity, Demonstrating Encryption Breakthrough Using IBM and IonQ Te",
+"link": "https://finance.yahoo.com/technology/ai/articles/gix-internet-quantum-x-labs-140800169.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T13:57+00:00",
+"title": "IonQ and D-Wave Both Bounced Off Their Lows. Which Rebound Has More Behind It?",
+"link": "https://247wallst.com/investing/2026/12/03/ionq-and-d-wave-both-bounced-off-their-lows-which-rebound-has-more-behind-it/?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "FTNT",
+"gap": 0.0696,
+"prev_close": 147.83999633789062,
+"dvol20": 675373891,
+"pre_volume": 0,
+"themes": [
+"analyste",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-03T13:39+00:00",
+"title": "Will CRWD's Expanded NVIDIA Collaboration Drive AI Security Growth?",
+"link": "https://finance.yahoo.com/technology/ai/articles/crwds-expanded-nvidia-collaboration-drive-133900294.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T13:27+00:00",
+"title": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/crwd-stock-rises-32-6-132700740.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-03T12:41+00:00",
+"title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today\u2019s Market",
+"link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/strategy%2C-coinbase%2C-nvidia%2C.html?.tsrc=rss",
+"tags": [
+"analyste"
+]
+}
+]
+},
+{
+"sym": "RBRK",
+"gap": 0.0617,
+"prev_close": 102.01000213623047,
+"dvol20": 408265422,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-03T04:31+00:00",
+"title": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
+"link": "https://finance.yahoo.com/markets/stocks/articles/ai-cyberattacks-put-okta-stock-043147156.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-02T22:37+00:00",
+"title": "Earnings Calendar and Analysis for This Week",
+"link": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "INCY",
+"gap": 0.0592,
+"prev_close": 116.41000366210938,
+"dvol20": 182077688,
 "pre_volume": 0,
 "themes": [
 "r\u00e9sultats",
@@ -329,409 +680,323 @@
 ],
 "news": [
 {
-"t": "2026-12-02T10:40+00:00",
-"title": "ARGX Stock On Track To Hit Record High \u2013 Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
-"link": "https://stocktwits.com/news-articles/markets/equity/argx-stock-on-track-to-hit-record-high-argenx-eyes-second-drug-launch/cN5ThWJR9pe?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-02T08:54+00:00",
-"title": "Argenx hits record high after study meets main goal in neuromuscular disease",
-"link": "https://finance.yahoo.com/healthcare/articles/argenx-hits-record-high-study-085408947.html?.tsrc=rss",
-"tags": [
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-02T06:00+00:00",
-"title": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
-"link": "https://finance.yahoo.com/healthcare/articles/argenx-announces-positive-topline-results-060000203.html?.tsrc=rss",
+"t": "2026-12-03T13:30+00:00",
+"title": "Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis",
+"link": "https://finance.yahoo.com/healthcare/articles/incyte-announces-positive-topline-results-133000059.html?.tsrc=rss",
 "tags": [
 "r\u00e9sultats",
 "sant\u00e9/FDA"
 ]
 }
 ]
-},
-{
-"sym": "TTEK",
-"gap": 0.0809,
-"prev_close": 36.72999954223633,
-"dvol20": 118951588,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "DCI",
-"gap": 0.0688,
-"prev_close": 85.51000213623047,
-"dvol20": 58831748,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-02T13:30+00:00",
-"title": "Compared to Estimates, Donaldson (DCI) Q1 Earnings: A Look at Key Metrics",
-"link": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-donaldson-dci-q1-133003952.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-02T11:42+00:00",
-"title": "Donaldson Shares Rise 4% as Company Raises Fiscal 2027 Earnings and Operating Margin Guidance",
-"link": "https://investorshub.advfn.com/market-news/article/41077/donaldson-shares-rise-4-as-company-raises-fiscal-2027-earnings-and-operating-margin-guidance?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-02T11:10+00:00",
-"title": "Donaldson (DCI) Q1 Earnings and Revenues Top Estimates",
-"link": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-q1-earnings-revenues-111001107.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-}
-]
-},
-{
-"sym": "BKD",
-"gap": 0.0485,
-"prev_close": 9.069999694824219,
-"dvol20": 82711936,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "SBSW",
-"gap": 0.0339,
-"prev_close": 8.25,
-"dvol20": 54857793,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "FNV",
-"gap": 0.036,
-"prev_close": 255.47000122070312,
-"dvol20": 198800454,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "WPM",
-"gap": 0.034,
-"prev_close": 129.61000061035156,
-"dvol20": 268494505,
-"pre_volume": 0,
-"themes": [
-"capital"
-],
-"news": [
-{
-"t": "2026-12-02T13:46+00:00",
-"title": "Generation Mining secures $911m for Marathon project in Ontario",
-"link": "https://www.mining-technology.com/news/generation-mining-911m-marathon-project-ontario/?.tsrc=rss",
-"tags": [
-"capital"
-]
-}
-]
-},
-{
-"sym": "YPF",
-"gap": 0.0333,
-"prev_close": 34.4900016784668,
-"dvol20": 78241992,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-02T01:00+00:00",
-"title": "Argentina\u2019s $51 Billion LNG Gamble Is a Bet on Asian Demand",
-"link": "https://finance.yahoo.com/energy/articles/argentina-51-billion-lng-gamble-010000709.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "EXK",
-"gap": 0.0334,
-"prev_close": 6.889999866485596,
-"dvol20": 64178530,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CLMT",
-"gap": 0.0313,
-"prev_close": 29.09000015258789,
-"dvol20": 57009325,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-02T13:40+00:00",
-"title": "Is Equinor (EQNR) Stock Outpacing Its Oils-Energy Peers This Year?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/equinor-eqnr-stock-outpacing-oils-134004218.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-02T13:35+00:00",
-"title": "After Plunging 38.5% in 4 Weeks, Here's Why the Trend Might Reverse for Calumet, Inc. (CLMT)",
-"link": "https://finance.yahoo.com/markets/stocks/articles/plunging-38-5-4-weeks-133501891.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-02T12:00+00:00",
-"title": "Calumet to Host Investor Day on Tuesday, January 26, 2027",
-"link": "https://finance.yahoo.com/markets/stocks/articles/calumet-host-investor-day-tuesday-120000002.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "DNTH",
-"gap": 0.0322,
-"prev_close": 98.33000183105469,
-"dvol20": 75503888,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "EGO",
-"gap": 0.0309,
-"prev_close": 29.739999771118164,
-"dvol20": 105131982,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-02T01:23+00:00",
-"title": "Eldorado Gold: 3 Key Takeaways for Long-Term Investors",
-"link": "https://www.fool.com/earnings/takeaways/2026/12/01/eldorado-gold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "WING",
-"gap": 0.0303,
-"prev_close": 159.19000244140625,
-"dvol20": 162699810,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-01T22:36+00:00",
-"title": "Pizza Stocks Get Crushed as Black Friday Spending Disappoints",
-"link": "https://finance.yahoo.com/m/a6257039-efd4-335c-bc82-61b27fbbba1c/pizza-stocks-get-crushed-as.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "EQX",
-"gap": 0.0301,
-"prev_close": 9.619999885559082,
-"dvol20": 127877831,
-"pre_volume": 0,
-"themes": [],
-"news": []
 }
 ],
 "rejected": [
 {
-"sym": "UMAC",
-"gap": 0.08378875192341706,
+"sym": "SGHC",
+"gap": 0.0778727718730372,
+"why": "liquidit\u00e9 30 M$/j < 50 M$"
+},
+{
+"sym": "RSI",
+"gap": 0.07105024696681483,
 "why": "liquidit\u00e9 36 M$/j < 50 M$"
-},
-{
-"sym": "NWL",
-"gap": 0.07849826894282352,
-"why": "liquidit\u00e9 33 M$/j < 50 M$"
-},
-{
-"sym": "BNAI",
-"gap": 0.07533658254245057,
-"why": "liquidit\u00e9 40 M$/j < 50 M$"
-},
-{
-"sym": "RKT",
-"gap": 0.0687,
-"prev_close": 15.069999694824219,
-"dvol20": 535535963,
-"pre_volume": 0,
-"themes": [
-"cotation",
-"rachat"
-],
-"news": [
-{
-"t": "2026-12-02T13:44+00:00",
-"title": "Is Rocket Lab Stock Increasing Your Market Risk?",
-"link": "https://www.trefis.com/stock/rklb/articles/630415/is-rocket-lab-stock-increasing-your-market-risk-2/2026-12-02?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-02T11:37+00:00",
-"title": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
-"link": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-02T05:18+00:00",
-"title": "S And P 500 Entry Is Altering The Investment Case For Rocket Companies (RKT)?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/p-500-entry-altering-investment-051820671.html?.tsrc=rss",
-"tags": [
-"rachat",
-"cotation"
-]
-}
-],
-"why": "annonce de rachat / fusion : pas de reflux attendu"
-},
-{
-"sym": "ASAN",
-"gap": 0.06334370491276942,
-"why": "liquidit\u00e9 44 M$/j < 50 M$"
-},
-{
-"sym": "AEHL",
-"gap": -0.012589917895672986,
-"why": "liquidit\u00e9 36 M$/j < 50 M$"
-},
-{
-"sym": "TDS",
-"gap": 0.03649873866094766,
-"why": "liquidit\u00e9 46 M$/j < 50 M$"
-},
-{
-"sym": "BVN",
-"gap": 0.03499082461656533,
-"why": "liquidit\u00e9 37 M$/j < 50 M$"
-},
-{
-"sym": "AG",
-"gap": 0.02847591925029236,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
 }
 ],
 "cands": [
 [
-"GTLB",
-0.24122
+"NTSK",
+0.15177
 ],
 [
-"ARGX",
-0.14914
+"LSCC",
+0.13217
 ],
 [
-"UMAC",
-0.08182
+"RMBS",
+0.10707
 ],
 [
-"TTEK",
-0.08115
+"PANW",
+0.10238
 ],
 [
-"NWL",
-0.0785
+"NET",
+0.10191
 ],
 [
-"BNAI",
-0.07468
+"QNT",
+0.09895
 ],
 [
-"DCI",
-0.06839
+"OKTA",
+0.09417
 ],
 [
-"RKT",
-0.06797
+"ZS",
+0.08952
 ],
 [
-"ASAN",
-0.0639
+"CRWD",
+0.0869
 ],
 [
-"BKD",
-0.04736
+"SGHC",
+0.07787
 ],
 [
-"AEHL",
-0.03879
+"FFIV",
+0.07538
 ],
 [
-"TDS",
-0.03616
+"QLYS",
+0.07461
 ],
 [
-"SBSW",
-0.03582
+"IONQ",
+0.07313
 ],
 [
-"FNV",
-0.03567
+"RSI",
+0.07007
 ],
 [
-"BVN",
-0.03428
+"FTNT",
+0.06946
 ],
 [
-"WPM",
-0.03397
+"RBRK",
+0.06176
 ],
 [
-"YPF",
-0.03304
+"INCY",
+0.05946
 ],
 [
-"EXK",
-0.03188
+"FIVE",
+0.05935
 ],
 [
-"CLMT",
-0.03128
+"SAIL",
+0.05875
 ],
 [
-"DNTH",
-0.03119
+"QBTS",
+0.05863
+],
+[
+"FROG",
+0.05797
+],
+[
+"FSLY",
+0.05769
+],
+[
+"SNOW",
+0.05408
+],
+[
+"IBM",
+0.05319
+],
+[
+"RGTI",
+0.05161
+],
+[
+"S",
+0.05054
+],
+[
+"CSCO",
+0.05016
 ],
 [
 "EGO",
-0.03076
+0.04827
+],
+[
+"VSAT",
+0.04761
+],
+[
+"HYMC",
+0.04758
+],
+[
+"REZI",
+0.04757
+],
+[
+"BIIB",
+0.04742
+],
+[
+"QUBT",
+0.04673
+],
+[
+"LDOS",
+0.04646
+],
+[
+"NG",
+0.04554
+],
+[
+"PPTA",
+0.04495
+],
+[
+"ANT",
+0.04459
+],
+[
+"AUGO",
+0.0433
+],
+[
+"SSRM",
+0.04276
+],
+[
+"GFI",
+0.04222
+],
+[
+"CDE",
+0.04189
+],
+[
+"EXK",
+0.03988
+],
+[
+"AU",
+0.03966
 ],
 [
 "AG",
-0.03058
+0.03896
 ],
 [
-"WING",
-0.03015
+"BB",
+0.03868
+],
+[
+"SA",
+0.03846
+],
+[
+"SVM",
+0.03723
+],
+[
+"SBSW",
+0.03699
+],
+[
+"TENB",
+0.03649
+],
+[
+"OR",
+0.03592
+],
+[
+"HL",
+0.03583
+],
+[
+"MKSI",
+0.03583
+],
+[
+"IAG",
+0.03574
 ],
 [
 "EQX",
-0.03015
+0.03505
+],
+[
+"PAAS",
+0.0349
+],
+[
+"FSM",
+0.03426
+],
+[
+"SNDK",
+0.03422
+],
+[
+"NEOG",
+0.03407
+],
+[
+"BVN",
+0.03391
+],
+[
+"RGLD",
+0.03384
+],
+[
+"TAK",
+0.03375
+],
+[
+"HMY",
+0.03336
+],
+[
+"INFQ",
+0.03261
+],
+[
+"AKAM",
+0.03245
+],
+[
+"CHKP",
+0.03238
+],
+[
+"WPM",
+0.03209
+],
+[
+"AEM",
+0.03193
+],
+[
+"NEM",
+0.03187
+],
+[
+"KGC",
+0.03094
+],
+[
+"WMB",
+0.03084
+],
+[
+"AGI",
+0.03068
+],
+[
+"SKHY",
+0.03016
 ]
 ],
-"selected_at": "2026-12-02T17:31:19+00:00",
+"selected_at": "2026-12-03T14:48:38+00:00",
 "fetched": 1789
 },
-"pnl": 289.38
+"pnl": -622.78
 },
 "backtest": {
 "samples": {
@@ -3661,11 +3926,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 3,
-"live_rows": 228,
+"sessions": 4,
+"live_rows": 252,
 "model_rows": 34101,
 "last_train": "2026-11-27",
-"since_change": 3,
+"since_change": 4,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3675,52 +3940,52 @@
 "journal": [],
 "board": [
 {
-"name": "N10_stop15_gap3_liq100",
-"live_ret": 0.0025676770667180104,
-"hist_cagr": 0.47516891438350584,
-"hist_sharpe": 1.200692701086956
-},
-{
-"name": "N10_stop15_gap5_liq100",
-"live_ret": 0.0025676770667180104,
-"hist_cagr": 0.4611222142200806,
-"hist_sharpe": 1.2676576120277616
-},
-{
-"name": "N10_stop25_gap3_liq100",
-"live_ret": 0.0025676770667180104,
-"hist_cagr": 0.5170037116117652,
-"hist_sharpe": 1.2432539596334542
-},
-{
-"name": "N10_stop25_gap5_liq100",
-"live_ret": 0.0025676770667180104,
-"hist_cagr": 0.5190060939319454,
-"hist_sharpe": 1.3344865789722
-},
-{
 "name": "N15_stop25_gap3_liq50",
-"live_ret": 0.0010947806833367935,
+"live_ret": 0.013224105322210855,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
-"name": "N15_stop25_gap5_liq50",
-"live_ret": 0.0010947806833367935,
-"hist_cagr": 0.5738027612699375,
-"hist_sharpe": 1.5731418585555441
-},
-{
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.00045070481846098964,
+"live_ret": 0.011659894625019263,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
-"name": "N15_stop15_gap5_liq50",
-"live_ret": -0.00045070481846098964,
-"hist_cagr": 0.521749954114499,
-"hist_sharpe": 1.5187123673031278
+"name": "N10_stop15_gap5_liq100",
+"live_ret": 0.008629164278415535,
+"hist_cagr": 0.4611222142200806,
+"hist_sharpe": 1.2676576120277616
+},
+{
+"name": "N10_stop25_gap5_liq100",
+"live_ret": 0.008629164278415535,
+"hist_cagr": 0.5190060939319454,
+"hist_sharpe": 1.3344865789722
+},
+{
+"name": "N10_stop25_gap3_liq50",
+"live_ret": 0.008046587133988092,
+"hist_cagr": 0.6654737114512672,
+"hist_sharpe": 1.4096240298101983
+},
+{
+"name": "N10_stop15_gap3_liq100",
+"live_ret": 0.006768986681830569,
+"hist_cagr": 0.47516891438350584,
+"hist_sharpe": 1.200692701086956
+},
+{
+"name": "N10_stop25_gap3_liq100",
+"live_ret": 0.006768986681830569,
+"hist_cagr": 0.5170037116117652,
+"hist_sharpe": 1.2432539596334542
+},
+{
+"name": "N15_stop25_gap5_liq50",
+"live_ret": 0.006605258595092867,
+"hist_cagr": 0.5738027612699375,
+"hist_sharpe": 1.5731418585555441
 }
 ],
 "model_top": [
