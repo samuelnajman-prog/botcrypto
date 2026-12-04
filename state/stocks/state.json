@@ -3859,6 +3859,419 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-04": {
+   "selection": {
+    "scanned": 1762,
+    "candidates": 14,
+    "picked": [
+     {
+      "sym": "TTD",
+      "gap": 0.1238,
+      "prev_close": 14.779999732971191,
+      "dvol20": 351479401,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-04T14:18+00:00",
+        "title": "Market Chatter: YouTube Considers Allowing Yahoo, Trade Desk Sell Its Ads",
+        "link": "https://finance.yahoo.com/media-advertising/articles/market-chatter-youtube-considers-allowing-141824241.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-04T13:42+00:00",
+        "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
+        "link": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-04T13:18+00:00",
+        "title": "Trade Desk Expects More Than $100 Million Of Savings",
+        "link": "https://www.trefis.com/stock/ttd/articles/631410/trade-desk-expects-more-than-100-million-of-savings/2026-12-04?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "DOCU",
+      "gap": 0.1142,
+      "prev_close": 76.72000122070312,
+      "dvol20": 200257787,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-04T14:19+00:00",
+        "title": "Has DocuSign (DOCU) Already Priced In Its Raised Outlook?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/docusign-docu-already-priced-raised-141923471.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-04T14:00+00:00",
+        "title": "Docusign to Present at the Wells Fargo Technology Conference on December 7, 2026",
+        "link": "https://finance.yahoo.com/technology/articles/docusign-present-wells-fargo-technology-140000114.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "S",
+      "gap": 0.0816,
+      "prev_close": 26.579999923706055,
+      "dvol20": 271202399,
+      "pre_volume": 0,
+      "themes": [
+       "capital",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-04T14:25+00:00",
+        "title": "Five Security and Software Reports, Five Raised Outlooks This Week",
+        "link": "https://finance.yahoo.com/technology/ai/articles/five-security-software-reports-five-142500950.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-04T13:53+00:00",
+        "title": "SentinelOne Stock Has More Than Doubled Since April. Time to Take Profits?",
+        "link": "https://247wallst.com/investing/2026/12/04/sentinelone-stock-has-more-than-doubled-since-april-time-to-take-profits/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "capital"
+        ]
+       },
+       {
+        "t": "2026-12-04T13:40+00:00",
+        "title": "5 Things You Need to Know About Friday\u2019s Markets",
+        "link": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "VSXY",
+      "gap": 0.0549,
+      "prev_close": 69.26000213623047,
+      "dvol20": 192172960,
+      "pre_volume": 0,
+      "themes": [
+       "analyste",
+       "contrat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-04T13:35+00:00",
+        "title": "Victoria's Secret (VSXY) Loses 34.9% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/victorias-secret-vsxy-loses-34-133501166.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-04T11:44+00:00",
+        "title": "Victoria\u2019s Secret raises FY26 outlook on strong Q3, plans Adore Me exit",
+        "link": "https://www.just-style.com/news/victorias-secret-q3-fy26/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-04T11:39+00:00",
+        "title": "VSXY Stock Edges Higher Premarket As UBS Turns Bullish On Victoria\u2019s Secret \u2014 Here\u2019s What Investors Need To Know",
+        "link": "https://stocktwits.com/news-articles/markets/equity/vsxy-stock-edges-higher-premarket-as-ubs-turns-bullish-on-victoria-s-secret-here-s-what-investors-need-to-know/cN54HJaR9ru?.tsrc=rss",
+        "tags": [
+         "analyste"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "CGON",
+      "gap": 0.0474,
+      "prev_close": 85.69000244140625,
+      "dvol20": 203528191,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "RELX",
+      "gap": 0.0402,
+      "prev_close": 40.31999969482422,
+      "dvol20": 72764069,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "AVTR",
+      "gap": 0.0384,
+      "prev_close": 14.640000343322754,
+      "dvol20": 103995653,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "JBS",
+      "gap": 0.0364,
+      "prev_close": 12.640000343322754,
+      "dvol20": 159228721,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "CPRT",
+      "gap": 0.036,
+      "prev_close": 27.770000457763672,
+      "dvol20": 362060220,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-03T21:04+00:00",
+        "title": "Copart: 3 Key Takeaways for Long-Term Investors",
+        "link": "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "ECHO",
+      "gap": 0.0344,
+      "prev_close": 93.52999877929688,
+      "dvol20": 389464946,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-03T22:00+00:00",
+        "title": "5 Crowded Hedge Fund Stocks Targeted by Short Sellers",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/5-crowded-hedge-fund-stocks-220058025.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "EZGO",
+      "gap": 0.07224329935037743,
+      "why": "liquidit\u00e9 32 M$/j < 50 M$"
+     },
+     {
+      "sym": "FUN",
+      "gap": 0.05673154585756124,
+      "why": "liquidit\u00e9 48 M$/j < 50 M$"
+     },
+     {
+      "sym": "BNAI",
+      "gap": 0.03764482203157127,
+      "why": "liquidit\u00e9 45 M$/j < 50 M$"
+     },
+     {
+      "sym": "ATAT",
+      "gap": 0.03629534942101098,
+      "why": "liquidit\u00e9 49 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "TTD",
+      0.12458
+     ],
+     [
+      "DOCU",
+      0.11479
+     ],
+     [
+      "S",
+      0.08286
+     ],
+     [
+      "EZGO",
+      0.07224
+     ],
+     [
+      "FUN",
+      0.05673
+     ],
+     [
+      "VSXY",
+      0.05303
+     ],
+     [
+      "CGON",
+      0.04665
+     ],
+     [
+      "RELX",
+      0.04057
+     ],
+     [
+      "AVTR",
+      0.03872
+     ],
+     [
+      "BNAI",
+      0.03764
+     ],
+     [
+      "JBS",
+      0.03639
+     ],
+     [
+      "ATAT",
+      0.03578
+     ],
+     [
+      "CPRT",
+      0.03564
+     ],
+     [
+      "ECHO",
+      0.03542
+     ]
+    ],
+    "selected_at": "2026-12-04T20:32:35+00:00",
+    "fetched": 1762
+   },
+   "positions": {
+    "TTD": {
+     "shares": 96,
+     "open": 16.235000610351562,
+     "entry": 16.2301,
+     "stop": 18.6646,
+     "gap": 0.1238,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 14.845000267028809,
+     "fees": 0.48
+    },
+    "DOCU": {
+     "shares": 18,
+     "open": 86.20999908447266,
+     "entry": 86.1841,
+     "stop": 99.1118,
+     "gap": 0.1142,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 87.91999816894531,
+     "fees": 0.35
+    },
+    "S": {
+     "shares": 53,
+     "open": 29.209999084472656,
+     "entry": 29.2012,
+     "stop": 33.5814,
+     "gap": 0.0816,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 31.975000381469727,
+     "fees": 0.35
+    },
+    "VSXY": {
+     "shares": 21,
+     "open": 72.7699966430664,
+     "entry": 72.7482,
+     "stop": 83.6604,
+     "gap": 0.0549,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 75.91999816894531,
+     "fees": 0.35
+    },
+    "CGON": {
+     "shares": 17,
+     "open": 89.26000213623047,
+     "entry": 89.2332,
+     "stop": 102.6182,
+     "gap": 0.0474,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 84.75,
+     "fees": 0.35
+    },
+    "RELX": {
+     "shares": 37,
+     "open": 41.91999816894531,
+     "entry": 41.9074,
+     "stop": 48.1935,
+     "gap": 0.0402,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 41.8849983215332,
+     "fees": 0.35
+    },
+    "AVTR": {
+     "shares": 107,
+     "open": 14.579999923706055,
+     "entry": 14.5756,
+     "stop": 16.762,
+     "gap": 0.0384,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 14.755000114440918,
+     "fees": 0.54
+    },
+    "JBS": {
+     "shares": 118,
+     "open": 13.170000076293945,
+     "entry": 13.166,
+     "stop": 15.141,
+     "gap": 0.0364,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 13.135000228881836,
+     "fees": 0.59
+    },
+    "CPRT": {
+     "shares": 54,
+     "open": 28.63610076904297,
+     "entry": 28.6275,
+     "stop": 32.9216,
+     "gap": 0.036,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 28.30500030517578,
+     "fees": 0.35
+    },
+    "ECHO": {
+     "shares": 16,
+     "open": 92.05000305175781,
+     "entry": 92.0224,
+     "stop": 105.8257,
+     "gap": 0.0344,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 90.23999786376953,
+     "fees": 0.35
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -3903,7 +4316,7 @@
    "stops": 2
   }
  ],
- "last_run": "2026-12-04T11:05:47+00:00",
+ "last_run": "2026-12-04T20:32:35+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 5,
