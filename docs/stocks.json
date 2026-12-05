@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T20:32:35+00:00",
+"updated": "2026-12-05T02:39:53+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 23424.94,
-"equity_live": 23416.41,
+"equity": 23373.32,
+"equity_live": 23373.32,
 "history": [
 {
 "day": "2026-11-27",
@@ -60,11 +60,19 @@
 "ret": -0.06049,
 "equity": 23424.94,
 "stops": 2
+},
+{
+"day": "2026-12-04",
+"trades": 10,
+"pnl": -51.62,
+"ret": -0.0022,
+"equity": 23373.32,
+"stops": 0
 }
 ],
 "today": {
 "day": "2026-12-04",
-"closed": false,
+"closed": true,
 "positions": [
 {
 "sym": "TTD",
@@ -73,13 +81,13 @@
 "entry": 16.2301,
 "stop": 18.6646,
 "gap": 0.1238,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 14.845000267028809,
-"fees": 0.48,
-"pnl": 132.49,
-"ret": 0.08534
+"status": "cl\u00f4ture",
+"exit": 14.9745,
+"exit_time": "15:55",
+"last": 14.970000267028809,
+"fees": 0.96,
+"pnl": 119.58,
+"ret": 0.07736
 },
 {
 "sym": "DOCU",
@@ -88,13 +96,13 @@
 "entry": 86.1841,
 "stop": 99.1118,
 "gap": 0.1142,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 87.91999816894531,
-"fees": 0.35,
-"pnl": -31.6,
-"ret": -0.02014
+"status": "cl\u00f4ture",
+"exit": 88.2965,
+"exit_time": "15:55",
+"last": 88.2699966430664,
+"fees": 0.7,
+"pnl": -38.72,
+"ret": -0.02451
 },
 {
 "sym": "S",
@@ -103,13 +111,13 @@
 "entry": 29.2012,
 "stop": 33.5814,
 "gap": 0.0816,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 31.975000381469727,
-"fees": 0.35,
-"pnl": -147.36,
-"ret": -0.09499
+"status": "cl\u00f4ture",
+"exit": 31.8996,
+"exit_time": "15:55",
+"last": 31.889999389648438,
+"fees": 0.7,
+"pnl": -143.72,
+"ret": -0.09241
 },
 {
 "sym": "VSXY",
@@ -118,13 +126,13 @@
 "entry": 72.7482,
 "stop": 83.6604,
 "gap": 0.0549,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 75.9428,
+"exit_time": "15:55",
 "last": 75.91999816894531,
-"fees": 0.35,
-"pnl": -66.96,
-"ret": -0.0436
+"fees": 0.7,
+"pnl": -67.79,
+"ret": -0.04391
 },
 {
 "sym": "CGON",
@@ -133,13 +141,13 @@
 "entry": 89.2332,
 "stop": 102.6182,
 "gap": 0.0474,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 84.75,
-"fees": 0.35,
-"pnl": 75.86,
-"ret": 0.05024
+"status": "cl\u00f4ture",
+"exit": 84.7854,
+"exit_time": "15:55",
+"last": 84.76000213623047,
+"fees": 0.7,
+"pnl": 74.91,
+"ret": 0.04984
 },
 {
 "sym": "RELX",
@@ -148,13 +156,13 @@
 "entry": 41.9074,
 "stop": 48.1935,
 "gap": 0.0402,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 41.8849983215332,
-"fees": 0.35,
-"pnl": 0.48,
-"ret": 0.00053
+"status": "cl\u00f4ture",
+"exit": 41.9826,
+"exit_time": "15:55",
+"last": 41.970001220703125,
+"fees": 0.7,
+"pnl": -3.48,
+"ret": -0.00179
 },
 {
 "sym": "AVTR",
@@ -163,13 +171,13 @@
 "entry": 14.5756,
 "stop": 16.762,
 "gap": 0.0384,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 14.755000114440918,
-"fees": 0.54,
-"pnl": -19.74,
-"ret": -0.01231
+"status": "cl\u00f4ture",
+"exit": 14.7844,
+"exit_time": "15:55",
+"last": 14.779999732971191,
+"fees": 1.07,
+"pnl": -23.41,
+"ret": -0.01433
 },
 {
 "sym": "JBS",
@@ -178,13 +186,13 @@
 "entry": 13.166,
 "stop": 15.141,
 "gap": 0.0364,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 13.135000228881836,
-"fees": 0.59,
-"pnl": 3.07,
-"ret": 0.00235
+"status": "cl\u00f4ture",
+"exit": 13.184,
+"exit_time": "15:55",
+"last": 13.180000305175781,
+"fees": 1.18,
+"pnl": -3.3,
+"ret": -0.00137
 },
 {
 "sym": "CPRT",
@@ -193,13 +201,13 @@
 "entry": 28.6275,
 "stop": 32.9216,
 "gap": 0.036,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 28.30500030517578,
-"fees": 0.35,
-"pnl": 17.06,
-"ret": 0.01127
+"status": "cl\u00f4ture",
+"exit": 28.3885,
+"exit_time": "15:55",
+"last": 28.3799991607666,
+"fees": 0.7,
+"pnl": 12.21,
+"ret": 0.00835
 },
 {
 "sym": "ECHO",
@@ -208,13 +216,13 @@
 "entry": 92.0224,
 "stop": 105.8257,
 "gap": 0.0344,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 90.23999786376953,
-"fees": 0.35,
-"pnl": 28.17,
-"ret": 0.01937
+"status": "cl\u00f4ture",
+"exit": 90.5972,
+"exit_time": "15:55",
+"last": 90.56999969482422,
+"fees": 0.7,
+"pnl": 22.1,
+"ret": 0.01549
 }
 ],
 "skipped": [],
@@ -506,7 +514,7 @@
 "selected_at": "2026-12-04T20:32:35+00:00",
 "fetched": 1762
 },
-"pnl": -8.53
+"pnl": -51.62
 },
 "backtest": {
 "samples": {
@@ -3436,11 +3444,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 5,
-"live_rows": 324,
-"model_rows": 34101,
-"last_train": "2026-11-27",
-"since_change": 5,
+"sessions": 6,
+"live_rows": 338,
+"model_rows": 34359,
+"last_train": "2026-12-04",
+"since_change": 6,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3450,12 +3458,6 @@
 "journal": [],
 "board": [
 {
-"name": "N10_stop15_gap5_liq100",
-"live_ret": -0.04997611176185279,
-"hist_cagr": 0.4611222142200806,
-"hist_sharpe": 1.2676576120277616
-},
-{
 "name": "N15_stop15_gap3_liq50+mod\u00e8le",
 "live_ret": -0.05020938645563067,
 "hist_cagr": 0.4173768673508005,
@@ -3463,61 +3465,67 @@
 },
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.05172820580762172,
+"live_ret": -0.05398194785694077,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
-"name": "N10_stop15_gap3_liq50",
-"live_ret": -0.05272758415625878,
-"hist_cagr": 0.5535713975835819,
-"hist_sharpe": 1.2834311040113835
-},
-{
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.05293892992558724,
+"live_ret": -0.05457801187828182,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
-"name": "N10_stop25_gap5_liq100",
-"live_ret": -0.05398325902207057,
-"hist_cagr": 0.5190060939319454,
-"hist_sharpe": 1.3344865789722
+"name": "N10_stop15_gap3_liq50",
+"live_ret": -0.055186755750609384,
+"hist_cagr": 0.5535713975835819,
+"hist_sharpe": 1.2834311040113835
 },
 {
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.05415820235197644,
+"live_ret": -0.055795174105558565,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N10_stop25_gap3_liq50",
-"live_ret": -0.05452967166911493,
+"live_ret": -0.05698416494459124,
 "hist_cagr": 0.6654737114512672,
 "hist_sharpe": 1.4096240298101983
+},
+{
+"name": "N10_stop25_gap3_liq100",
+"live_ret": -0.05797219872609727,
+"hist_cagr": 0.5170037116117652,
+"hist_sharpe": 1.2432539596334542
+},
+{
+"name": "N10_stop15_gap5_liq100",
+"live_ret": -0.05805728706172819,
+"hist_cagr": 0.4611222142200806,
+"hist_sharpe": 1.2676576120277616
 }
 ],
 "model_top": [
 [
 "gap",
-0.00314
+0.00311
 ],
 [
 "spyg",
-0.00244
+0.00268
 ],
 [
 "ncand",
-0.00215
-],
-[
-"gapatr",
--0.00184
+0.00196
 ],
 [
 "gap2",
--0.00174
+-0.00188
+],
+[
+"gapatr",
+-0.00165
 ]
 ]
 }
