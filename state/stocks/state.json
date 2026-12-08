@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 23721.65,
+ "equity": 23708.49,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -4786,6 +4786,547 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-08": {
+   "selection": {
+    "scanned": 1730,
+    "candidates": 22,
+    "picked": [
+     {
+      "sym": "SAIL",
+      "gap": 0.0645,
+      "prev_close": 23.56999969482422,
+      "dvol20": 132459836,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T13:45+00:00",
+        "title": "SailPoint beats revenue forecasts as AI-driven ARR tops $120 million",
+        "link": "https://www.proactiveinvestors.com/companies/news/1103150/sailpoint-beats-revenue-forecasts-as-ai-driven-arr-tops-120-million-1103150.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-08T13:30+00:00",
+        "title": "Here's What Key Metrics Tell Us About SailPoint, Inc.  (SAIL) Q3 Earnings",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/heres-key-metrics-tell-us-133003262.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-08T13:16+00:00",
+        "title": "SailPoint Earnings In Line But Stock Jumps On Key AI Metric",
+        "link": "https://finance.yahoo.com/m/d94cea8f-cb1e-3546-995e-46215bb1d48d/sailpoint-earnings-in-line.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "SMDS",
+      "gap": 0.0526,
+      "prev_close": 8.739999771118164,
+      "dvol20": 186899651,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T07:30+00:00",
+        "title": "DS Smith returns to LSE Main Market as independent company",
+        "link": "https://www.packaging-gateway.com/news/ds-smith-lse-main-market/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "TAL",
+      "gap": 0.0489,
+      "prev_close": 9.399999618530273,
+      "dvol20": 51453091,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "ENTG",
+      "gap": 0.0475,
+      "prev_close": 152.72999572753906,
+      "dvol20": 482319957,
+      "pre_volume": 0,
+      "themes": [
+       "capital"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T14:13+00:00",
+        "title": "Semiconductor Parts Cleaning and PM Services Market Forecast to Grow from $4.07 Billion (2026) to $7.21 Billion by 2032, Profiling Applied Materials, Entegris, ",
+        "link": "https://finance.yahoo.com/technology/articles/semiconductor-parts-cleaning-pm-services-141300023.html?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "GLXY",
+      "gap": 0.0424,
+      "prev_close": 9.90999984741211,
+      "dvol20": 119104027,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-07T23:20+00:00",
+        "title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
+        "link": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-07T19:17+00:00",
+        "title": "Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/07/bitcoin-rebounded-7-8-after-a-three-day-crash-is-it-a-bull-trap/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "SUNB",
+      "gap": 0.041,
+      "prev_close": 80.63999938964844,
+      "dvol20": 253083524,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T12:19+00:00",
+        "title": "Sunbelt Rentals: Fiscal Q2 Earnings Snapshot",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sunbelt-rentals-fiscal-q2-earnings-121916623.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-08T12:00+00:00",
+        "title": "Sunbelt Rentals Reports Record Second Quarter Results and Raises Full-Year Fiscal 2027 Guidance",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sunbelt-rentals-reports-record-second-120000124.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-08T07:00+00:00",
+        "title": "Transaction in Own Shares",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/transaction-own-shares-070000256.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "DOCN",
+      "gap": 0.039,
+      "prev_close": 75.95999908447266,
+      "dvol20": 219971574,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "UEC",
+      "gap": 0.0372,
+      "prev_close": 5.909999847412109,
+      "dvol20": 60470270,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T11:30+00:00",
+        "title": "Uranium Energy Corp Intersects 18.34% U3O8 Over 24.2 Meters at Roughrider",
+        "link": "https://finance.yahoo.com/news/uranium-energy-corp-intersects-18-113000452.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "CMCSA",
+      "gap": 0.0364,
+      "prev_close": 25.15999984741211,
+      "dvol20": 678500781,
+      "pre_volume": 0,
+      "themes": [
+       "capital"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T13:20+00:00",
+        "title": "Why Is Comcast Stock So Cheap For Its Cash?",
+        "link": "https://www.trefis.com/stock/cmcsa/articles/632101/why-is-comcast-stock-so-cheap-for-its-cash/2026-12-08?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-07T22:42+00:00",
+        "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "FORM",
+      "gap": 0.0327,
+      "prev_close": 76.47000122070312,
+      "dvol20": 107266283,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "ARWR",
+      "gap": 0.0323,
+      "prev_close": 49.25,
+      "dvol20": 126695495,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "PIPR",
+      "gap": 0.05871558285678247,
+      "why": "liquidit\u00e9 36 M$/j < 50 M$"
+     },
+     {
+      "sym": "KNF",
+      "gap": 0.05867642332865741,
+      "why": "liquidit\u00e9 33 M$/j < 50 M$"
+     },
+     {
+      "sym": "CHTR",
+      "gap": 0.0406,
+      "prev_close": 160.02000427246094,
+      "dvol20": 472489953,
+      "pre_volume": 0,
+      "themes": [
+       "capital",
+       "rachat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-08T09:12+00:00",
+        "title": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
+        "link": "https://www.marketbeat.com/instant-alerts/event-charter-communications-targets-2-billion-in-cuts-to-revive-internet-growth-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-08T04:22+00:00",
+        "title": "CHTR Stock Jumps 6% At Close: Charter CEO Sees No \u2018Material Impact\u2019 From SpaceX\u2019s Starlink Yet, Touts $3B In Cox Merger Savings",
+        "link": "https://stocktwits.com/news-articles/markets/equity/chtr-stock-jumps-6-at-close-charter-ceo-sees-no-material-impact-from-space-x-s-starlink-yet-touts-3-b-in-cox-merger-savings/cN50f4iR9ui?.tsrc=rss",
+        "tags": [
+         "rachat"
+        ]
+       },
+       {
+        "t": "2026-12-07T22:42+00:00",
+        "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       }
+      ],
+      "why": "annonce de rachat / fusion : pas de reflux attendu"
+     },
+     {
+      "sym": "AMPX",
+      "gap": 0.03947291246756124,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     },
+     {
+      "sym": "PGNY",
+      "gap": 0.03770049242231854,
+      "why": "liquidit\u00e9 39 M$/j < 50 M$"
+     },
+     {
+      "sym": "EXTR",
+      "gap": 0.03756705575667829,
+      "why": "liquidit\u00e9 39 M$/j < 50 M$"
+     },
+     {
+      "sym": "UCTT",
+      "gap": 0.033551375959314456,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     },
+     {
+      "sym": "DIOD",
+      "gap": 0.03310933262832183,
+      "why": "liquidit\u00e9 42 M$/j < 50 M$"
+     },
+     {
+      "sym": "HP",
+      "gap": 0.030913265183031502,
+      "why": "liquidit\u00e9 38 M$/j < 50 M$"
+     },
+     {
+      "sym": "SHAZ",
+      "gap": 0.029670853696365684,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "ESLT",
+      "gap": 0.029254571598834156,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     }
+    ],
+    "cands": [
+     [
+      "SAIL",
+      0.06426
+     ],
+     [
+      "PIPR",
+      0.05889
+     ],
+     [
+      "KNF",
+      0.05817
+     ],
+     [
+      "SMDS",
+      0.05143
+     ],
+     [
+      "TAL",
+      0.04894
+     ],
+     [
+      "ENTG",
+      0.0474
+     ],
+     [
+      "GLXY",
+      0.04343
+     ],
+     [
+      "SUNB",
+      0.0413
+     ],
+     [
+      "CHTR",
+      0.04042
+     ],
+     [
+      "AMPX",
+      0.04026
+     ],
+     [
+      "DOCN",
+      0.03957
+     ],
+     [
+      "UEC",
+      0.03723
+     ],
+     [
+      "PGNY",
+      0.03701
+     ],
+     [
+      "EXTR",
+      0.03683
+     ],
+     [
+      "CMCSA",
+      0.03555
+     ],
+     [
+      "UCTT",
+      0.03414
+     ],
+     [
+      "FORM",
+      0.03337
+     ],
+     [
+      "DIOD",
+      0.0326
+     ],
+     [
+      "ARWR",
+      0.03166
+     ],
+     [
+      "HP",
+      0.0315
+     ],
+     [
+      "SHAZ",
+      0.03012
+     ],
+     [
+      "ESLT",
+      0.03001
+     ]
+    ],
+    "selected_at": "2026-12-08T23:21:00+00:00",
+    "fetched": 1730
+   },
+   "positions": {
+    "SAIL": {
+     "shares": 62,
+     "open": 25.350000381469727,
+     "entry": 25.3424,
+     "stop": 29.1438,
+     "gap": 0.0645,
+     "status": "cl\u00f4ture",
+     "exit": 26.1779,
+     "exit_time": "15:55",
+     "last": 26.170000076293945,
+     "fees": 0.7
+    },
+    "SMDS": {
+     "shares": 173,
+     "open": 9.09000015258789,
+     "entry": 9.0873,
+     "stop": 10.4504,
+     "gap": 0.0526,
+     "status": "cl\u00f4ture",
+     "exit": 9.2528,
+     "exit_time": "15:55",
+     "last": 9.25,
+     "fees": 1.73
+    },
+    "TAL": {
+     "shares": 165,
+     "open": 9.539999961853027,
+     "entry": 9.5371,
+     "stop": 10.9677,
+     "gap": 0.0489,
+     "status": "cl\u00f4ture",
+     "exit": 9.7579,
+     "exit_time": "15:55",
+     "last": 9.755000114440918,
+     "fees": 1.65
+    },
+    "ENTG": {
+     "shares": 10,
+     "open": 153.4499969482422,
+     "entry": 153.404,
+     "stop": 176.4146,
+     "gap": 0.0475,
+     "status": "cl\u00f4ture",
+     "exit": 147.4542,
+     "exit_time": "15:55",
+     "last": 147.41000366210938,
+     "fees": 0.7
+    },
+    "GLXY": {
+     "shares": 153,
+     "open": 10.3100004196167,
+     "entry": 10.3069,
+     "stop": 11.8529,
+     "gap": 0.0424,
+     "status": "cl\u00f4ture",
+     "exit": 9.893,
+     "exit_time": "15:55",
+     "last": 9.890000343322754,
+     "fees": 1.53
+    },
+    "SUNB": {
+     "shares": 18,
+     "open": 84.5999984741211,
+     "entry": 84.5746,
+     "stop": 97.2608,
+     "gap": 0.041,
+     "status": "cl\u00f4ture",
+     "exit": 83.8351,
+     "exit_time": "15:55",
+     "last": 83.80999755859375,
+     "fees": 0.7
+    },
+    "DOCN": {
+     "shares": 20,
+     "open": 77.47000122070312,
+     "entry": 77.4468,
+     "stop": 89.0638,
+     "gap": 0.039,
+     "status": "cl\u00f4ture",
+     "exit": 78.8537,
+     "exit_time": "15:55",
+     "last": 78.83000183105469,
+     "fees": 0.7
+    },
+    "UEC": {
+     "shares": 259,
+     "open": 6.090000152587891,
+     "entry": 6.0882,
+     "stop": 7.0014,
+     "gap": 0.0372,
+     "status": "cl\u00f4ture",
+     "exit": 6.0268,
+     "exit_time": "15:55",
+     "last": 6.025000095367432,
+     "fees": 2.59
+    },
+    "CMCSA": {
+     "shares": 60,
+     "open": 26.225000381469727,
+     "entry": 26.2171,
+     "stop": 30.1497,
+     "gap": 0.0364,
+     "status": "cl\u00f4ture",
+     "exit": 27.3282,
+     "exit_time": "15:55",
+     "last": 27.31999969482422,
+     "fees": 0.7
+    },
+    "FORM": {
+     "shares": 20,
+     "open": 77.5,
+     "entry": 77.4767,
+     "stop": 89.0983,
+     "gap": 0.0327,
+     "status": "cl\u00f4ture",
+     "exit": 76.583,
+     "exit_time": "15:55",
+     "last": 76.55999755859375,
+     "fees": 0.7
+    },
+    "ARWR": {
+     "shares": 32,
+     "open": 49.0099983215332,
+     "entry": 48.9953,
+     "stop": 56.3446,
+     "gap": 0.0323,
+     "status": "cl\u00f4ture",
+     "exit": 47.7143,
+     "exit_time": "15:55",
+     "last": 47.70000076293945,
+     "fees": 0.7
+    }
+   },
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -4844,17 +5385,25 @@
    "ret": 0.0149,
    "equity": 23721.65,
    "stops": 0
+  },
+  {
+   "day": "2026-12-08",
+   "trades": 11,
+   "pnl": -13.16,
+   "ret": -0.00055,
+   "equity": 23708.49,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-08T07:45:21+00:00",
+ "last_run": "2026-12-08T23:21:00+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 7,
+  "since_change": 8,
   "journal": [],
   "last_train": "2026-12-04",
   "trained_at_n": 6,
   "model_rows": 34359,
-  "sessions": 7,
-  "live_rows": 359
+  "sessions": 8,
+  "live_rows": 380
  }
 }

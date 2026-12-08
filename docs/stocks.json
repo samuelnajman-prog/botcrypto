@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T07:45:21+00:00",
+"updated": "2026-12-08T23:21:00+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 23721.65,
-"equity_live": 23721.65,
+"equity": 23708.49,
+"equity_live": 23708.49,
 "history": [
 {
 "day": "2026-11-27",
@@ -76,393 +76,401 @@
 "ret": 0.0149,
 "equity": 23721.65,
 "stops": 0
+},
+{
+"day": "2026-12-08",
+"trades": 11,
+"pnl": -13.16,
+"ret": -0.00055,
+"equity": 23708.49,
+"stops": 0
 }
 ],
 "today": {
-"day": "2026-12-07",
+"day": "2026-12-08",
 "closed": true,
 "positions": [
 {
-"sym": "RBLX",
-"shares": 23,
-"open": 66.01000213623047,
-"entry": 65.9902,
-"stop": 75.8887,
-"gap": 0.069,
+"sym": "SAIL",
+"shares": 62,
+"open": 25.350000381469727,
+"entry": 25.3424,
+"stop": 29.1438,
+"gap": 0.0645,
 "status": "cl\u00f4ture",
-"exit": 64.5594,
+"exit": 26.1779,
 "exit_time": "15:55",
-"last": 64.54000091552734,
+"last": 26.170000076293945,
 "fees": 0.7,
-"pnl": 32.21,
-"ret": 0.02168
+"pnl": -52.5,
+"ret": -0.03297
 },
 {
-"sym": "WGS",
-"shares": 24,
-"open": 63.45000076293945,
-"entry": 63.431,
-"stop": 72.9456,
-"gap": 0.0533,
+"sym": "SMDS",
+"shares": 173,
+"open": 9.09000015258789,
+"entry": 9.0873,
+"stop": 10.4504,
+"gap": 0.0526,
 "status": "cl\u00f4ture",
-"exit": 65.0095,
+"exit": 9.2528,
 "exit_time": "15:55",
-"last": 64.98999786376953,
-"fees": 0.7,
-"pnl": -38.58,
-"ret": -0.02489
+"last": 9.25,
+"fees": 1.73,
+"pnl": -30.36,
+"ret": -0.01821
 },
 {
-"sym": "LEU",
-"shares": 18,
-"open": 86.0,
-"entry": 85.9742,
-"stop": 98.8703,
-"gap": 0.0509,
+"sym": "TAL",
+"shares": 165,
+"open": 9.539999961853027,
+"entry": 9.5371,
+"stop": 10.9677,
+"gap": 0.0489,
 "status": "cl\u00f4ture",
-"exit": 74.6024,
+"exit": 9.7579,
 "exit_time": "15:55",
-"last": 74.58000183105469,
-"fees": 0.7,
-"pnl": 203.99,
-"ret": 0.13227
+"last": 9.755000114440918,
+"fees": 1.65,
+"pnl": -38.08,
+"ret": -0.02315
 },
 {
-"sym": "TCOM",
-"shares": 37,
-"open": 41.5,
-"entry": 41.4875,
-"stop": 47.7107,
-"gap": 0.0433,
-"status": "cl\u00f4ture",
-"exit": 42.2077,
-"exit_time": "15:55",
-"last": 42.19499969482422,
-"fees": 0.7,
-"pnl": -27.35,
-"ret": -0.01736
-},
-{
-"sym": "FFIV",
-"shares": 3,
-"open": 420.0,
-"entry": 419.874,
-"stop": 482.8551,
-"gap": 0.0429,
-"status": "cl\u00f4ture",
-"exit": 396.0388,
-"exit_time": "15:55",
-"last": 395.9200134277344,
-"fees": 0.7,
-"pnl": 70.81,
-"ret": 0.05677
-},
-{
-"sym": "SHOP",
+"sym": "ENTG",
 "shares": 10,
-"open": 149.0,
-"entry": 148.9553,
-"stop": 171.2986,
-"gap": 0.0404,
+"open": 153.4499969482422,
+"entry": 153.404,
+"stop": 176.4146,
+"gap": 0.0475,
 "status": "cl\u00f4ture",
-"exit": 147.1141,
+"exit": 147.4542,
 "exit_time": "15:55",
-"last": 147.07000732421875,
+"last": 147.41000366210938,
 "fees": 0.7,
-"pnl": 17.71,
-"ret": 0.01236
+"pnl": 58.8,
+"ret": 0.03879
 },
 {
-"sym": "GTX",
-"shares": 69,
-"open": 22.579999923706055,
-"entry": 22.5732,
-"stop": 25.9592,
-"gap": 0.0388,
+"sym": "GLXY",
+"shares": 153,
+"open": 10.3100004196167,
+"entry": 10.3069,
+"stop": 11.8529,
+"gap": 0.0424,
 "status": "cl\u00f4ture",
-"exit": 22.2267,
+"exit": 9.893,
 "exit_time": "15:55",
-"last": 22.219999313354492,
-"fees": 0.7,
-"pnl": 23.21,
-"ret": 0.01535
+"last": 9.890000343322754,
+"fees": 1.53,
+"pnl": 61.8,
+"ret": 0.04016
 },
 {
-"sym": "SYRE",
-"shares": 15,
-"open": 102.69999694824219,
-"entry": 102.6692,
-"stop": 118.0696,
-"gap": 0.0361,
+"sym": "SUNB",
+"shares": 18,
+"open": 84.5999984741211,
+"entry": 84.5746,
+"stop": 97.2608,
+"gap": 0.041,
 "status": "cl\u00f4ture",
-"exit": 102.0406,
+"exit": 83.8351,
 "exit_time": "15:55",
-"last": 102.01000213623047,
+"last": 83.80999755859375,
 "fees": 0.7,
-"pnl": 8.73,
-"ret": 0.00612
+"pnl": 12.61,
+"ret": 0.00874
 },
 {
-"sym": "LNG",
-"shares": 4,
-"open": 326.3999938964844,
-"entry": 326.3021,
-"stop": 375.2474,
-"gap": 0.0362,
+"sym": "DOCN",
+"shares": 20,
+"open": 77.47000122070312,
+"entry": 77.4468,
+"stop": 89.0638,
+"gap": 0.039,
 "status": "cl\u00f4ture",
-"exit": 320.6762,
+"exit": 78.8537,
 "exit_time": "15:55",
-"last": 320.5799865722656,
+"last": 78.83000183105469,
 "fees": 0.7,
-"pnl": 21.8,
-"ret": 0.01724
+"pnl": -28.84,
+"ret": -0.01817
 },
 {
-"sym": "INFY",
-"shares": 115,
-"open": 13.4399995803833,
-"entry": 13.436,
-"stop": 15.4514,
-"gap": 0.0332,
+"sym": "UEC",
+"shares": 259,
+"open": 6.090000152587891,
+"entry": 6.0882,
+"stop": 7.0014,
+"gap": 0.0372,
 "status": "cl\u00f4ture",
-"exit": 13.194,
+"exit": 6.0268,
 "exit_time": "15:55",
-"last": 13.1899995803833,
-"fees": 1.15,
-"pnl": 26.68,
-"ret": 0.01801
+"last": 6.025000095367432,
+"fees": 2.59,
+"pnl": 13.31,
+"ret": 0.01009
 },
 {
-"sym": "CRH",
-"shares": 16,
-"open": 95.66999816894531,
-"entry": 95.6413,
-"stop": 109.9875,
-"gap": 0.0321,
+"sym": "CMCSA",
+"shares": 60,
+"open": 26.225000381469727,
+"entry": 26.2171,
+"stop": 30.1497,
+"gap": 0.0364,
 "status": "cl\u00f4ture",
-"exit": 93.6781,
+"exit": 27.3282,
 "exit_time": "15:55",
-"last": 93.6500015258789,
+"last": 27.31999969482422,
 "fees": 0.7,
-"pnl": 30.71,
-"ret": 0.02053
+"pnl": -67.37,
+"ret": -0.04238
 },
 {
-"sym": "FIGR",
-"shares": 56,
-"open": 27.479999542236328,
-"entry": 27.4718,
-"stop": 31.5925,
-"gap": 0.0315,
+"sym": "FORM",
+"shares": 20,
+"open": 77.5,
+"entry": 77.4767,
+"stop": 89.0983,
+"gap": 0.0327,
 "status": "cl\u00f4ture",
-"exit": 27.3882,
+"exit": 76.583,
 "exit_time": "15:55",
-"last": 27.3799991607666,
+"last": 76.55999755859375,
 "fees": 0.7,
-"pnl": 3.98,
-"ret": 0.00304
+"pnl": 17.17,
+"ret": 0.01154
 },
 {
-"sym": "LFTO",
-"shares": 63,
-"open": 24.350000381469727,
-"entry": 24.3427,
-"stop": 27.9941,
-"gap": 0.0301,
+"sym": "ARWR",
+"shares": 32,
+"open": 49.0099983215332,
+"entry": 48.9953,
+"stop": 56.3446,
+"gap": 0.0323,
 "status": "cl\u00f4ture",
-"exit": 24.7374,
+"exit": 47.7143,
 "exit_time": "15:55",
-"last": 24.729999542236328,
+"last": 47.70000076293945,
 "fees": 0.7,
-"pnl": -25.57,
-"ret": -0.01621
+"pnl": 40.29,
+"ret": 0.02615
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1730,
-"candidates": 21,
+"candidates": 22,
 "picked": [
 {
-"sym": "RBLX",
-"gap": 0.069,
-"prev_close": 59.7400016784668,
-"dvol20": 474701368,
+"sym": "SAIL",
+"gap": 0.0645,
+"prev_close": 23.56999969482422,
+"dvol20": 132459836,
 "pre_volume": 0,
 "themes": [
-"analyste"
-],
-"news": [
-{
-"t": "2026-12-07T13:39+00:00",
-"title": "Roblox On Verge Of \u2018Major Supply-Side Boom,\u2019 Says BofA \u2013 Analyst Raises RBLX Price Target By 67%",
-"link": "https://stocktwits.com/news-articles/markets/equity/roblox-on-verge-of-major-supply-side-boom-says-bof-a-analyst-raises-rblx-price-target-by-67/cN5WSDXR9Mh?.tsrc=rss",
-"tags": [
-"analyste"
-]
-},
-{
-"t": "2026-12-07T12:01+00:00",
-"title": "Roblox Shares Rise 6.11% as Bank of America Upgrades Stock to Buy, Citing AI Game Development Tools",
-"link": "https://investorshub.advfn.com/market-news/article/41339/roblox-shares-rise-6-11-as-bank-of-america-upgrades-stock-to-buy-citing-ai-game-development-tools?.tsrc=rss",
-"tags": [
-"analyste"
-]
-},
-{
-"t": "2026-12-07T11:48+00:00",
-"title": "Roblox stock jumps on BofA upgrade to Buy",
-"link": "https://finance.yahoo.com/technology/ai/articles/roblox-stock-jumps-bofa-upgrade-114831654.html?.tsrc=rss",
-"tags": [
-"analyste"
-]
-}
-]
-},
-{
-"sym": "WGS",
-"gap": 0.0533,
-"prev_close": 60.16999816894531,
-"dvol20": 62719334,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "LEU",
-"gap": 0.0509,
-"prev_close": 83.5,
-"dvol20": 68545157,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-07T12:45+00:00",
-"title": "Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule",
-"link": "https://finance.yahoo.com/energy/articles/centrus-accelerates-uranium-enrichment-buildout-124500064.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "TCOM",
-"gap": 0.0433,
-"prev_close": 39.7599983215332,
-"dvol20": 126232907,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-07T03:00+00:00",
-"title": "Trip.com Group Named Among HR Asia \"Best Companies to Work for in Asia 2026\" for Third Consecutive Year in Malaysia",
-"link": "https://finance.yahoo.com/small-business/articles/trip-com-group-named-among-030000858.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "FFIV",
-"gap": 0.0429,
-"prev_close": 395.8999938964844,
-"dvol20": 320747786,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "SHOP",
-"gap": 0.0404,
-"prev_close": 141.6699981689453,
-"dvol20": 968391855,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-07T14:05+00:00",
-"title": "U.S. Shoppers Spent a Record $15.6 Billion Online on Cyber Monday",
-"link": "https://finance.yahoo.com/markets/stocks/articles/u-shoppers-spent-record-15-140500845.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-06T23:05+00:00",
-"title": "Walmart Says Instant Checkout Converted at \u201cRoughly a Third\u201d the Rate of Its Site. Amazon Was Right to Block Bots",
-"link": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "GTX",
-"gap": 0.0388,
-"prev_close": 21.729999542236328,
-"dvol20": 60396186,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "SYRE",
-"gap": 0.0361,
-"prev_close": 103.44999694824219,
-"dvol20": 104586548,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "LNG",
-"gap": 0.0362,
-"prev_close": 324.6099853515625,
-"dvol20": 570582348,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "INFY",
-"gap": 0.0332,
-"prev_close": 12.949999809265137,
-"dvol20": 164909584,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CRH",
-"gap": 0.0321,
-"prev_close": 96.06999969482422,
-"dvol20": 440308696,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "FIGR",
-"gap": 0.0315,
-"prev_close": 26.34000015258789,
-"dvol20": 111281949,
-"pre_volume": 0,
-"themes": [
-"analyste",
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-07T13:55+00:00",
-"title": "Wall Street Analysts Think Figure Technology (FIGR) Could Surge 69.4%: Read This Before Placing a Bet",
-"link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-figure-135503489.html?.tsrc=rss",
+"t": "2026-12-08T13:45+00:00",
+"title": "SailPoint beats revenue forecasts as AI-driven ARR tops $120 million",
+"link": "https://www.proactiveinvestors.com/companies/news/1103150/sailpoint-beats-revenue-forecasts-as-ai-driven-arr-tops-120-million-1103150.html?.tsrc=rss",
 "tags": [
-"r\u00e9sultats",
-"analyste"
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-08T13:30+00:00",
+"title": "Here's What Key Metrics Tell Us About SailPoint, Inc.  (SAIL) Q3 Earnings",
+"link": "https://finance.yahoo.com/markets/stocks/articles/heres-key-metrics-tell-us-133003262.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-08T13:16+00:00",
+"title": "SailPoint Earnings In Line But Stock Jumps On Key AI Metric",
+"link": "https://finance.yahoo.com/m/d94cea8f-cb1e-3546-995e-46215bb1d48d/sailpoint-earnings-in-line.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
 ]
 }
 ]
 },
 {
-"sym": "LFTO",
-"gap": 0.0301,
-"prev_close": 24.270000457763672,
-"dvol20": 62515339,
+"sym": "SMDS",
+"gap": 0.0526,
+"prev_close": 8.739999771118164,
+"dvol20": 186899651,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-08T07:30+00:00",
+"title": "DS Smith returns to LSE Main Market as independent company",
+"link": "https://www.packaging-gateway.com/news/ds-smith-lse-main-market/?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "TAL",
+"gap": 0.0489,
+"prev_close": 9.399999618530273,
+"dvol20": 51453091,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "ENTG",
+"gap": 0.0475,
+"prev_close": 152.72999572753906,
+"dvol20": 482319957,
+"pre_volume": 0,
+"themes": [
+"capital"
+],
+"news": [
+{
+"t": "2026-12-08T14:13+00:00",
+"title": "Semiconductor Parts Cleaning and PM Services Market Forecast to Grow from $4.07 Billion (2026) to $7.21 Billion by 2032, Profiling Applied Materials, Entegris, ",
+"link": "https://finance.yahoo.com/technology/articles/semiconductor-parts-cleaning-pm-services-141300023.html?.tsrc=rss",
+"tags": [
+"capital"
+]
+}
+]
+},
+{
+"sym": "GLXY",
+"gap": 0.0424,
+"prev_close": 9.90999984741211,
+"dvol20": 119104027,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-07T23:20+00:00",
+"title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
+"link": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-07T19:17+00:00",
+"title": "Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap?",
+"link": "https://247wallst.com/investing/cryptocurrency/2026/12/07/bitcoin-rebounded-7-8-after-a-three-day-crash-is-it-a-bull-trap/?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "SUNB",
+"gap": 0.041,
+"prev_close": 80.63999938964844,
+"dvol20": 253083524,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-08T12:19+00:00",
+"title": "Sunbelt Rentals: Fiscal Q2 Earnings Snapshot",
+"link": "https://finance.yahoo.com/markets/stocks/articles/sunbelt-rentals-fiscal-q2-earnings-121916623.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-08T12:00+00:00",
+"title": "Sunbelt Rentals Reports Record Second Quarter Results and Raises Full-Year Fiscal 2027 Guidance",
+"link": "https://finance.yahoo.com/markets/stocks/articles/sunbelt-rentals-reports-record-second-120000124.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-08T07:00+00:00",
+"title": "Transaction in Own Shares",
+"link": "https://finance.yahoo.com/markets/stocks/articles/transaction-own-shares-070000256.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "DOCN",
+"gap": 0.039,
+"prev_close": 75.95999908447266,
+"dvol20": 219971574,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "UEC",
+"gap": 0.0372,
+"prev_close": 5.909999847412109,
+"dvol20": 60470270,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-08T11:30+00:00",
+"title": "Uranium Energy Corp Intersects 18.34% U3O8 Over 24.2 Meters at Roughrider",
+"link": "https://finance.yahoo.com/news/uranium-energy-corp-intersects-18-113000452.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "CMCSA",
+"gap": 0.0364,
+"prev_close": 25.15999984741211,
+"dvol20": 678500781,
+"pre_volume": 0,
+"themes": [
+"capital"
+],
+"news": [
+{
+"t": "2026-12-08T13:20+00:00",
+"title": "Why Is Comcast Stock So Cheap For Its Cash?",
+"link": "https://www.trefis.com/stock/cmcsa/articles/632101/why-is-comcast-stock-so-cheap-for-its-cash/2026-12-08?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-07T22:42+00:00",
+"title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+"link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+"tags": [
+"capital"
+]
+}
+]
+},
+{
+"sym": "FORM",
+"gap": 0.0327,
+"prev_close": 76.47000122070312,
+"dvol20": 107266283,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "ARWR",
+"gap": 0.0323,
+"prev_close": 49.25,
+"dvol20": 126695495,
 "pre_volume": 0,
 "themes": [],
 "news": []
@@ -470,167 +478,189 @@
 ],
 "rejected": [
 {
-"sym": "MOD",
-"gap": 0.4657,
-"prev_close": 142.58999633789062,
-"dvol20": 305908389,
+"sym": "PIPR",
+"gap": 0.05871558285678247,
+"why": "liquidit\u00e9 36 M$/j < 50 M$"
+},
+{
+"sym": "KNF",
+"gap": 0.05867642332865741,
+"why": "liquidit\u00e9 33 M$/j < 50 M$"
+},
+{
+"sym": "CHTR",
+"gap": 0.0406,
+"prev_close": 160.02000427246094,
+"dvol20": 472489953,
 "pre_volume": 0,
 "themes": [
+"capital",
 "rachat",
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-07T13:30+00:00",
-"title": "Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/modexus-earnings-linearity-beats-industry-133000679.html?.tsrc=rss",
+"t": "2026-12-08T09:12+00:00",
+"title": "Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth",
+"link": "https://www.marketbeat.com/instant-alerts/event-charter-communications-targets-2-billion-in-cuts-to-revive-internet-growth-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
 },
 {
-"t": "2026-12-07T08:03+00:00",
-"title": "Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal",
-"link": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html?.tsrc=rss",
+"t": "2026-12-08T04:22+00:00",
+"title": "CHTR Stock Jumps 6% At Close: Charter CEO Sees No \u2018Material Impact\u2019 From SpaceX\u2019s Starlink Yet, Touts $3B In Cox Merger Savings",
+"link": "https://stocktwits.com/news-articles/markets/equity/chtr-stock-jumps-6-at-close-charter-ceo-sees-no-material-impact-from-space-x-s-starlink-yet-touts-3-b-in-cox-merger-savings/cN50f4iR9ui?.tsrc=rss",
 "tags": [
 "rachat"
 ]
 },
 {
-"t": "2026-12-07T07:51+00:00",
-"title": "Modexus shares surge on report of Samsung in talks to buy it",
-"link": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html?.tsrc=rss",
-"tags": []
+"t": "2026-12-07T22:42+00:00",
+"title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+"link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+"tags": [
+"capital"
+]
 }
 ],
 "why": "annonce de rachat / fusion : pas de reflux attendu"
 },
 {
-"sym": "TDS",
-"gap": 0.0719465822881189,
-"why": "liquidit\u00e9 40 M$/j < 50 M$"
+"sym": "AMPX",
+"gap": 0.03947291246756124,
+"why": "liquidit\u00e9 46 M$/j < 50 M$"
 },
 {
-"sym": "CON",
-"gap": 0.05440648567151496,
-"why": "liquidit\u00e9 36 M$/j < 50 M$"
+"sym": "PGNY",
+"gap": 0.03770049242231854,
+"why": "liquidit\u00e9 39 M$/j < 50 M$"
 },
 {
-"sym": "SNDX",
-"gap": 0.052228036269050815,
-"why": "liquidit\u00e9 36 M$/j < 50 M$"
+"sym": "EXTR",
+"gap": 0.03756705575667829,
+"why": "liquidit\u00e9 39 M$/j < 50 M$"
 },
 {
-"sym": "PRVA",
-"gap": 0.047512176562402475,
+"sym": "UCTT",
+"gap": 0.033551375959314456,
+"why": "liquidit\u00e9 46 M$/j < 50 M$"
+},
+{
+"sym": "DIOD",
+"gap": 0.03310933262832183,
+"why": "liquidit\u00e9 42 M$/j < 50 M$"
+},
+{
+"sym": "HP",
+"gap": 0.030913265183031502,
 "why": "liquidit\u00e9 38 M$/j < 50 M$"
 },
 {
-"sym": "ATEN",
-"gap": 0.042317550533093495,
-"why": "liquidit\u00e9 47 M$/j < 50 M$"
+"sym": "SHAZ",
+"gap": 0.029670853696365684,
+"why": "gap hors bornes avec la cl\u00f4ture officielle"
 },
 {
-"sym": "TNDM",
-"gap": 0.03793724255909514,
-"why": "liquidit\u00e9 49 M$/j < 50 M$"
-},
-{
-"sym": "NWL",
-"gap": 0.03391038901437904,
-"why": "liquidit\u00e9 41 M$/j < 50 M$"
+"sym": "ESLT",
+"gap": 0.029254571598834156,
+"why": "gap hors bornes avec la cl\u00f4ture officielle"
 }
 ],
 "cands": [
 [
-"MOD",
-0.46471
+"SAIL",
+0.06426
 ],
 [
-"TDS",
-0.0707
+"PIPR",
+0.05889
 ],
 [
-"RBLX",
-0.06862
+"KNF",
+0.05817
 ],
 [
-"CON",
-0.05417
+"SMDS",
+0.05143
 ],
 [
-"WGS",
-0.05247
+"TAL",
+0.04894
 ],
 [
-"LEU",
-0.05191
+"ENTG",
+0.0474
 ],
 [
-"SNDX",
-0.05172
+"GLXY",
+0.04343
 ],
 [
-"PRVA",
-0.04751
+"SUNB",
+0.0413
 ],
 [
-"TCOM",
-0.04326
+"CHTR",
+0.04042
 ],
 [
-"FFIV",
-0.04233
+"AMPX",
+0.04026
 ],
 [
-"ATEN",
-0.04202
+"DOCN",
+0.03957
 ],
 [
-"SHOP",
-0.04052
+"UEC",
+0.03723
 ],
 [
-"GTX",
-0.03828
+"PGNY",
+0.03701
 ],
 [
-"TNDM",
-0.03794
+"EXTR",
+0.03683
 ],
 [
-"SYRE",
-0.03626
+"CMCSA",
+0.03555
 ],
 [
-"LNG",
-0.03607
+"UCTT",
+0.03414
 ],
 [
-"NWL",
-0.03551
+"FORM",
+0.03337
 ],
 [
-"INFY",
-0.03323
+"DIOD",
+0.0326
 ],
 [
-"CRH",
-0.03227
+"ARWR",
+0.03166
 ],
 [
-"FIGR",
-0.03073
+"HP",
+0.0315
 ],
 [
-"LFTO",
-0.0305
+"SHAZ",
+0.03012
+],
+[
+"ESLT",
+0.03001
 ]
 ],
-"selected_at": "2026-12-08T01:38:56+00:00",
+"selected_at": "2026-12-08T23:21:00+00:00",
 "fetched": 1730
 },
-"pnl": 348.33
+"pnl": -13.17
 },
 "backtest": {
 "samples": {
@@ -3560,11 +3590,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 7,
-"live_rows": 359,
+"sessions": 8,
+"live_rows": 380,
 "model_rows": 34359,
 "last_train": "2026-12-04",
-"since_change": 7,
+"since_change": 8,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3575,49 +3605,49 @@
 "board": [
 {
 "name": "N10_stop15_gap3_liq50",
-"live_ret": -0.028329790076384587,
+"live_ret": -0.03586335220047465,
 "hist_cagr": 0.5535713975835819,
 "hist_sharpe": 1.2834311040113835
 },
 {
 "name": "N10_stop25_gap3_liq50",
-"live_ret": -0.030178291861753248,
+"live_ret": -0.03769752216534039,
 "hist_cagr": 0.6654737114512672,
 "hist_sharpe": 1.4096240298101983
 },
 {
-"name": "N10_stop15_gap3_liq100",
-"live_ret": -0.034768355615401814,
-"hist_cagr": 0.47516891438350584,
-"hist_sharpe": 1.200692701086956
-},
-{
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.03516399082292565,
+"live_ret": -0.03834531158762777,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
+"name": "N10_stop15_gap3_liq100",
+"live_ret": -0.038428137246946714,
+"hist_cagr": 0.47516891438350584,
+"hist_sharpe": 1.200692701086956
+},
+{
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.03640614719398694,
+"live_ret": -0.03958337223898267,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.038839648334624166,
+"live_ret": -0.04248399321334695,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
 "name": "N10_stop15_gap5_liq50",
-"live_ret": -0.04586281349922339,
+"live_ret": -0.0490464564928198,
 "hist_cagr": 0.6459529334978327,
 "hist_sharpe": 1.4838407004340015
 },
 {
 "name": "N10_stop25_gap5_liq50",
-"live_ret": -0.04767796052618822,
+"live_ret": -0.0508555469692209,
 "hist_cagr": 0.7652971622064615,
 "hist_sharpe": 1.604297482135435
 }
