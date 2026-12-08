@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T03:40:24+00:00",
+"updated": "2026-12-08T01:38:56+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 23373.32,
-"equity_live": 23373.32,
+"equity": 23721.65,
+"equity_live": 23721.65,
 "history": [
 {
 "day": "2026-11-27",
@@ -68,294 +68,251 @@
 "ret": -0.0022,
 "equity": 23373.32,
 "stops": 0
+},
+{
+"day": "2026-12-07",
+"trades": 13,
+"pnl": 348.33,
+"ret": 0.0149,
+"equity": 23721.65,
+"stops": 0
 }
 ],
 "today": {
-"day": "2026-12-04",
+"day": "2026-12-07",
 "closed": true,
 "positions": [
 {
-"sym": "TTD",
-"shares": 96,
-"open": 16.235000610351562,
-"entry": 16.2301,
-"stop": 18.6646,
-"gap": 0.1238,
+"sym": "RBLX",
+"shares": 23,
+"open": 66.01000213623047,
+"entry": 65.9902,
+"stop": 75.8887,
+"gap": 0.069,
 "status": "cl\u00f4ture",
-"exit": 14.9745,
+"exit": 64.5594,
 "exit_time": "15:55",
-"last": 14.970000267028809,
-"fees": 0.96,
-"pnl": 119.58,
-"ret": 0.07736
+"last": 64.54000091552734,
+"fees": 0.7,
+"pnl": 32.21,
+"ret": 0.02168
 },
 {
-"sym": "DOCU",
+"sym": "WGS",
+"shares": 24,
+"open": 63.45000076293945,
+"entry": 63.431,
+"stop": 72.9456,
+"gap": 0.0533,
+"status": "cl\u00f4ture",
+"exit": 65.0095,
+"exit_time": "15:55",
+"last": 64.98999786376953,
+"fees": 0.7,
+"pnl": -38.58,
+"ret": -0.02489
+},
+{
+"sym": "LEU",
 "shares": 18,
-"open": 86.20999908447266,
-"entry": 86.1841,
-"stop": 99.1118,
-"gap": 0.1142,
+"open": 86.0,
+"entry": 85.9742,
+"stop": 98.8703,
+"gap": 0.0509,
 "status": "cl\u00f4ture",
-"exit": 88.2965,
+"exit": 74.6024,
 "exit_time": "15:55",
-"last": 88.2699966430664,
+"last": 74.58000183105469,
 "fees": 0.7,
-"pnl": -38.72,
-"ret": -0.02451
+"pnl": 203.99,
+"ret": 0.13227
 },
 {
-"sym": "S",
-"shares": 53,
-"open": 29.209999084472656,
-"entry": 29.2012,
-"stop": 33.5814,
-"gap": 0.0816,
-"status": "cl\u00f4ture",
-"exit": 31.8996,
-"exit_time": "15:55",
-"last": 31.889999389648438,
-"fees": 0.7,
-"pnl": -143.72,
-"ret": -0.09241
-},
-{
-"sym": "VSXY",
-"shares": 21,
-"open": 72.7699966430664,
-"entry": 72.7482,
-"stop": 83.6604,
-"gap": 0.0549,
-"status": "cl\u00f4ture",
-"exit": 75.9428,
-"exit_time": "15:55",
-"last": 75.91999816894531,
-"fees": 0.7,
-"pnl": -67.79,
-"ret": -0.04391
-},
-{
-"sym": "CGON",
-"shares": 17,
-"open": 89.26000213623047,
-"entry": 89.2332,
-"stop": 102.6182,
-"gap": 0.0474,
-"status": "cl\u00f4ture",
-"exit": 84.7854,
-"exit_time": "15:55",
-"last": 84.76000213623047,
-"fees": 0.7,
-"pnl": 74.91,
-"ret": 0.04984
-},
-{
-"sym": "RELX",
+"sym": "TCOM",
 "shares": 37,
-"open": 41.91999816894531,
-"entry": 41.9074,
-"stop": 48.1935,
-"gap": 0.0402,
+"open": 41.5,
+"entry": 41.4875,
+"stop": 47.7107,
+"gap": 0.0433,
 "status": "cl\u00f4ture",
-"exit": 41.9826,
+"exit": 42.2077,
 "exit_time": "15:55",
-"last": 41.970001220703125,
+"last": 42.19499969482422,
 "fees": 0.7,
-"pnl": -3.48,
-"ret": -0.00179
+"pnl": -27.35,
+"ret": -0.01736
 },
 {
-"sym": "AVTR",
-"shares": 107,
-"open": 14.579999923706055,
-"entry": 14.5756,
-"stop": 16.762,
-"gap": 0.0384,
+"sym": "FFIV",
+"shares": 3,
+"open": 420.0,
+"entry": 419.874,
+"stop": 482.8551,
+"gap": 0.0429,
 "status": "cl\u00f4ture",
-"exit": 14.7844,
+"exit": 396.0388,
 "exit_time": "15:55",
-"last": 14.779999732971191,
-"fees": 1.07,
-"pnl": -23.41,
-"ret": -0.01433
-},
-{
-"sym": "JBS",
-"shares": 118,
-"open": 13.170000076293945,
-"entry": 13.166,
-"stop": 15.141,
-"gap": 0.0364,
-"status": "cl\u00f4ture",
-"exit": 13.184,
-"exit_time": "15:55",
-"last": 13.180000305175781,
-"fees": 1.18,
-"pnl": -3.3,
-"ret": -0.00137
-},
-{
-"sym": "CPRT",
-"shares": 54,
-"open": 28.63610076904297,
-"entry": 28.6275,
-"stop": 32.9216,
-"gap": 0.036,
-"status": "cl\u00f4ture",
-"exit": 28.3885,
-"exit_time": "15:55",
-"last": 28.3799991607666,
+"last": 395.9200134277344,
 "fees": 0.7,
-"pnl": 12.21,
-"ret": 0.00835
+"pnl": 70.81,
+"ret": 0.05677
 },
 {
-"sym": "ECHO",
+"sym": "SHOP",
+"shares": 10,
+"open": 149.0,
+"entry": 148.9553,
+"stop": 171.2986,
+"gap": 0.0404,
+"status": "cl\u00f4ture",
+"exit": 147.1141,
+"exit_time": "15:55",
+"last": 147.07000732421875,
+"fees": 0.7,
+"pnl": 17.71,
+"ret": 0.01236
+},
+{
+"sym": "GTX",
+"shares": 69,
+"open": 22.579999923706055,
+"entry": 22.5732,
+"stop": 25.9592,
+"gap": 0.0388,
+"status": "cl\u00f4ture",
+"exit": 22.2267,
+"exit_time": "15:55",
+"last": 22.219999313354492,
+"fees": 0.7,
+"pnl": 23.21,
+"ret": 0.01535
+},
+{
+"sym": "SYRE",
+"shares": 15,
+"open": 102.69999694824219,
+"entry": 102.6692,
+"stop": 118.0696,
+"gap": 0.0361,
+"status": "cl\u00f4ture",
+"exit": 102.0406,
+"exit_time": "15:55",
+"last": 102.01000213623047,
+"fees": 0.7,
+"pnl": 8.73,
+"ret": 0.00612
+},
+{
+"sym": "LNG",
+"shares": 4,
+"open": 326.3999938964844,
+"entry": 326.3021,
+"stop": 375.2474,
+"gap": 0.0362,
+"status": "cl\u00f4ture",
+"exit": 320.6762,
+"exit_time": "15:55",
+"last": 320.5799865722656,
+"fees": 0.7,
+"pnl": 21.8,
+"ret": 0.01724
+},
+{
+"sym": "INFY",
+"shares": 115,
+"open": 13.4399995803833,
+"entry": 13.436,
+"stop": 15.4514,
+"gap": 0.0332,
+"status": "cl\u00f4ture",
+"exit": 13.194,
+"exit_time": "15:55",
+"last": 13.1899995803833,
+"fees": 1.15,
+"pnl": 26.68,
+"ret": 0.01801
+},
+{
+"sym": "CRH",
 "shares": 16,
-"open": 92.05000305175781,
-"entry": 92.0224,
-"stop": 105.8257,
-"gap": 0.0344,
+"open": 95.66999816894531,
+"entry": 95.6413,
+"stop": 109.9875,
+"gap": 0.0321,
 "status": "cl\u00f4ture",
-"exit": 90.5972,
+"exit": 93.6781,
 "exit_time": "15:55",
-"last": 90.56999969482422,
+"last": 93.6500015258789,
 "fees": 0.7,
-"pnl": 22.1,
-"ret": 0.01549
+"pnl": 30.71,
+"ret": 0.02053
+},
+{
+"sym": "FIGR",
+"shares": 56,
+"open": 27.479999542236328,
+"entry": 27.4718,
+"stop": 31.5925,
+"gap": 0.0315,
+"status": "cl\u00f4ture",
+"exit": 27.3882,
+"exit_time": "15:55",
+"last": 27.3799991607666,
+"fees": 0.7,
+"pnl": 3.98,
+"ret": 0.00304
+},
+{
+"sym": "LFTO",
+"shares": 63,
+"open": 24.350000381469727,
+"entry": 24.3427,
+"stop": 27.9941,
+"gap": 0.0301,
+"status": "cl\u00f4ture",
+"exit": 24.7374,
+"exit_time": "15:55",
+"last": 24.729999542236328,
+"fees": 0.7,
+"pnl": -25.57,
+"ret": -0.01621
 }
 ],
 "skipped": [],
 "selection": {
-"scanned": 1762,
-"candidates": 14,
+"scanned": 1730,
+"candidates": 21,
 "picked": [
 {
-"sym": "TTD",
-"gap": 0.1238,
-"prev_close": 14.779999732971191,
-"dvol20": 351479401,
+"sym": "RBLX",
+"gap": 0.069,
+"prev_close": 59.7400016784668,
+"dvol20": 474701368,
 "pre_volume": 0,
 "themes": [
-"r\u00e9sultats"
+"analyste"
 ],
 "news": [
 {
-"t": "2026-12-04T14:18+00:00",
-"title": "Market Chatter: YouTube Considers Allowing Yahoo, Trade Desk Sell Its Ads",
-"link": "https://finance.yahoo.com/media-advertising/articles/market-chatter-youtube-considers-allowing-141824241.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-04T13:42+00:00",
-"title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
-"link": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-04T13:18+00:00",
-"title": "Trade Desk Expects More Than $100 Million Of Savings",
-"link": "https://www.trefis.com/stock/ttd/articles/631410/trade-desk-expects-more-than-100-million-of-savings/2026-12-04?.tsrc=rss",
+"t": "2026-12-07T13:39+00:00",
+"title": "Roblox On Verge Of \u2018Major Supply-Side Boom,\u2019 Says BofA \u2013 Analyst Raises RBLX Price Target By 67%",
+"link": "https://stocktwits.com/news-articles/markets/equity/roblox-on-verge-of-major-supply-side-boom-says-bof-a-analyst-raises-rblx-price-target-by-67/cN5WSDXR9Mh?.tsrc=rss",
 "tags": [
-"r\u00e9sultats"
-]
-}
+"analyste"
 ]
 },
 {
-"sym": "DOCU",
-"gap": 0.1142,
-"prev_close": 76.72000122070312,
-"dvol20": 200257787,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-04T14:19+00:00",
-"title": "Has DocuSign (DOCU) Already Priced In Its Raised Outlook?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/docusign-docu-already-priced-raised-141923471.html?.tsrc=rss",
+"t": "2026-12-07T12:01+00:00",
+"title": "Roblox Shares Rise 6.11% as Bank of America Upgrades Stock to Buy, Citing AI Game Development Tools",
+"link": "https://investorshub.advfn.com/market-news/article/41339/roblox-shares-rise-6-11-as-bank-of-america-upgrades-stock-to-buy-citing-ai-game-development-tools?.tsrc=rss",
 "tags": [
-"r\u00e9sultats"
+"analyste"
 ]
 },
 {
-"t": "2026-12-04T14:00+00:00",
-"title": "Docusign to Present at the Wells Fargo Technology Conference on December 7, 2026",
-"link": "https://finance.yahoo.com/technology/articles/docusign-present-wells-fargo-technology-140000114.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "S",
-"gap": 0.0816,
-"prev_close": 26.579999923706055,
-"dvol20": 271202399,
-"pre_volume": 0,
-"themes": [
-"capital",
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-04T14:25+00:00",
-"title": "Five Security and Software Reports, Five Raised Outlooks This Week",
-"link": "https://finance.yahoo.com/technology/ai/articles/five-security-software-reports-five-142500950.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-04T13:53+00:00",
-"title": "SentinelOne Stock Has More Than Doubled Since April. Time to Take Profits?",
-"link": "https://247wallst.com/investing/2026/12/04/sentinelone-stock-has-more-than-doubled-since-april-time-to-take-profits/?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"capital"
-]
-},
-{
-"t": "2026-12-04T13:40+00:00",
-"title": "5 Things You Need to Know About Friday\u2019s Markets",
-"link": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "VSXY",
-"gap": 0.0549,
-"prev_close": 69.26000213623047,
-"dvol20": 192172960,
-"pre_volume": 0,
-"themes": [
-"analyste",
-"contrat",
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-04T13:35+00:00",
-"title": "Victoria's Secret (VSXY) Loses 34.9% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
-"link": "https://finance.yahoo.com/markets/stocks/articles/victorias-secret-vsxy-loses-34-133501166.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-04T11:44+00:00",
-"title": "Victoria\u2019s Secret raises FY26 outlook on strong Q3, plans Adore Me exit",
-"link": "https://www.just-style.com/news/victorias-secret-q3-fy26/?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-04T11:39+00:00",
-"title": "VSXY Stock Edges Higher Premarket As UBS Turns Bullish On Victoria\u2019s Secret \u2014 Here\u2019s What Investors Need To Know",
-"link": "https://stocktwits.com/news-articles/markets/equity/vsxy-stock-edges-higher-premarket-as-ubs-turns-bullish-on-victoria-s-secret-here-s-what-investors-need-to-know/cN54HJaR9ru?.tsrc=rss",
+"t": "2026-12-07T11:48+00:00",
+"title": "Roblox stock jumps on BofA upgrade to Buy",
+"link": "https://finance.yahoo.com/technology/ai/articles/roblox-stock-jumps-bofa-upgrade-114831654.html?.tsrc=rss",
 "tags": [
 "analyste"
 ]
@@ -363,158 +320,317 @@
 ]
 },
 {
-"sym": "CGON",
-"gap": 0.0474,
-"prev_close": 85.69000244140625,
-"dvol20": 203528191,
+"sym": "WGS",
+"gap": 0.0533,
+"prev_close": 60.16999816894531,
+"dvol20": 62719334,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "RELX",
-"gap": 0.0402,
-"prev_close": 40.31999969482422,
-"dvol20": 72764069,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "AVTR",
-"gap": 0.0384,
-"prev_close": 14.640000343322754,
-"dvol20": 103995653,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "JBS",
-"gap": 0.0364,
-"prev_close": 12.640000343322754,
-"dvol20": 159228721,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CPRT",
-"gap": 0.036,
-"prev_close": 27.770000457763672,
-"dvol20": 362060220,
+"sym": "LEU",
+"gap": 0.0509,
+"prev_close": 83.5,
+"dvol20": 68545157,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-03T21:04+00:00",
-"title": "Copart: 3 Key Takeaways for Long-Term Investors",
-"link": "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+"t": "2026-12-07T12:45+00:00",
+"title": "Centrus Accelerates Uranium Enrichment Buildout, Targets Deployment of Cascades 13 Years Ahead of Schedule",
+"link": "https://finance.yahoo.com/energy/articles/centrus-accelerates-uranium-enrichment-buildout-124500064.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "ECHO",
-"gap": 0.0344,
-"prev_close": 93.52999877929688,
-"dvol20": 389464946,
+"sym": "TCOM",
+"gap": 0.0433,
+"prev_close": 39.7599983215332,
+"dvol20": 126232907,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-03T22:00+00:00",
-"title": "5 Crowded Hedge Fund Stocks Targeted by Short Sellers",
-"link": "https://finance.yahoo.com/markets/stocks/articles/5-crowded-hedge-fund-stocks-220058025.html?.tsrc=rss",
+"t": "2026-12-07T03:00+00:00",
+"title": "Trip.com Group Named Among HR Asia \"Best Companies to Work for in Asia 2026\" for Third Consecutive Year in Malaysia",
+"link": "https://finance.yahoo.com/small-business/articles/trip-com-group-named-among-030000858.html?.tsrc=rss",
 "tags": []
 }
 ]
+},
+{
+"sym": "FFIV",
+"gap": 0.0429,
+"prev_close": 395.8999938964844,
+"dvol20": 320747786,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "SHOP",
+"gap": 0.0404,
+"prev_close": 141.6699981689453,
+"dvol20": 968391855,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-07T14:05+00:00",
+"title": "U.S. Shoppers Spent a Record $15.6 Billion Online on Cyber Monday",
+"link": "https://finance.yahoo.com/markets/stocks/articles/u-shoppers-spent-record-15-140500845.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-06T23:05+00:00",
+"title": "Walmart Says Instant Checkout Converted at \u201cRoughly a Third\u201d the Rate of Its Site. Amazon Was Right to Block Bots",
+"link": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "GTX",
+"gap": 0.0388,
+"prev_close": 21.729999542236328,
+"dvol20": 60396186,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "SYRE",
+"gap": 0.0361,
+"prev_close": 103.44999694824219,
+"dvol20": 104586548,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "LNG",
+"gap": 0.0362,
+"prev_close": 324.6099853515625,
+"dvol20": 570582348,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "INFY",
+"gap": 0.0332,
+"prev_close": 12.949999809265137,
+"dvol20": 164909584,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "CRH",
+"gap": 0.0321,
+"prev_close": 96.06999969482422,
+"dvol20": 440308696,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "FIGR",
+"gap": 0.0315,
+"prev_close": 26.34000015258789,
+"dvol20": 111281949,
+"pre_volume": 0,
+"themes": [
+"analyste",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-07T13:55+00:00",
+"title": "Wall Street Analysts Think Figure Technology (FIGR) Could Surge 69.4%: Read This Before Placing a Bet",
+"link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-figure-135503489.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"analyste"
+]
+}
+]
+},
+{
+"sym": "LFTO",
+"gap": 0.0301,
+"prev_close": 24.270000457763672,
+"dvol20": 62515339,
+"pre_volume": 0,
+"themes": [],
+"news": []
 }
 ],
 "rejected": [
 {
-"sym": "EZGO",
-"gap": 0.07224329935037743,
-"why": "liquidit\u00e9 32 M$/j < 50 M$"
+"sym": "MOD",
+"gap": 0.4657,
+"prev_close": 142.58999633789062,
+"dvol20": 305908389,
+"pre_volume": 0,
+"themes": [
+"rachat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-07T13:30+00:00",
+"title": "Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/modexus-earnings-linearity-beats-industry-133000679.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
 },
 {
-"sym": "FUN",
-"gap": 0.05673154585756124,
-"why": "liquidit\u00e9 48 M$/j < 50 M$"
+"t": "2026-12-07T08:03+00:00",
+"title": "Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal",
+"link": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html?.tsrc=rss",
+"tags": [
+"rachat"
+]
 },
 {
-"sym": "BNAI",
-"gap": 0.03764482203157127,
-"why": "liquidit\u00e9 45 M$/j < 50 M$"
+"t": "2026-12-07T07:51+00:00",
+"title": "Modexus shares surge on report of Samsung in talks to buy it",
+"link": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html?.tsrc=rss",
+"tags": []
+}
+],
+"why": "annonce de rachat / fusion : pas de reflux attendu"
 },
 {
-"sym": "ATAT",
-"gap": 0.03629534942101098,
+"sym": "TDS",
+"gap": 0.0719465822881189,
+"why": "liquidit\u00e9 40 M$/j < 50 M$"
+},
+{
+"sym": "CON",
+"gap": 0.05440648567151496,
+"why": "liquidit\u00e9 36 M$/j < 50 M$"
+},
+{
+"sym": "SNDX",
+"gap": 0.052228036269050815,
+"why": "liquidit\u00e9 36 M$/j < 50 M$"
+},
+{
+"sym": "PRVA",
+"gap": 0.047512176562402475,
+"why": "liquidit\u00e9 38 M$/j < 50 M$"
+},
+{
+"sym": "ATEN",
+"gap": 0.042317550533093495,
+"why": "liquidit\u00e9 47 M$/j < 50 M$"
+},
+{
+"sym": "TNDM",
+"gap": 0.03793724255909514,
 "why": "liquidit\u00e9 49 M$/j < 50 M$"
+},
+{
+"sym": "NWL",
+"gap": 0.03391038901437904,
+"why": "liquidit\u00e9 41 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"TTD",
-0.12458
+"MOD",
+0.46471
 ],
 [
-"DOCU",
-0.11479
+"TDS",
+0.0707
 ],
 [
-"S",
-0.08286
+"RBLX",
+0.06862
 ],
 [
-"EZGO",
-0.07224
+"CON",
+0.05417
 ],
 [
-"FUN",
-0.05673
+"WGS",
+0.05247
 ],
 [
-"VSXY",
-0.05303
+"LEU",
+0.05191
 ],
 [
-"CGON",
-0.04665
+"SNDX",
+0.05172
 ],
 [
-"RELX",
-0.04057
+"PRVA",
+0.04751
 ],
 [
-"AVTR",
-0.03872
+"TCOM",
+0.04326
 ],
 [
-"BNAI",
-0.03764
+"FFIV",
+0.04233
 ],
 [
-"JBS",
-0.03639
+"ATEN",
+0.04202
 ],
 [
-"ATAT",
-0.03578
+"SHOP",
+0.04052
 ],
 [
-"CPRT",
-0.03564
+"GTX",
+0.03828
 ],
 [
-"ECHO",
-0.03542
+"TNDM",
+0.03794
+],
+[
+"SYRE",
+0.03626
+],
+[
+"LNG",
+0.03607
+],
+[
+"NWL",
+0.03551
+],
+[
+"INFY",
+0.03323
+],
+[
+"CRH",
+0.03227
+],
+[
+"FIGR",
+0.03073
+],
+[
+"LFTO",
+0.0305
 ]
 ],
-"selected_at": "2026-12-04T20:32:35+00:00",
-"fetched": 1762
+"selected_at": "2026-12-08T01:38:56+00:00",
+"fetched": 1730
 },
-"pnl": -51.62
+"pnl": 348.33
 },
 "backtest": {
 "samples": {
@@ -3444,11 +3560,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 6,
-"live_rows": 338,
+"sessions": 7,
+"live_rows": 359,
 "model_rows": 34359,
 "last_train": "2026-12-04",
-"since_change": 6,
+"since_change": 7,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3458,52 +3574,52 @@
 "journal": [],
 "board": [
 {
-"name": "N15_stop15_gap3_liq50+mod\u00e8le",
-"live_ret": -0.05020938645563067,
-"hist_cagr": 0.4173768673508005,
-"hist_sharpe": 1.3085125738995236
+"name": "N10_stop15_gap3_liq50",
+"live_ret": -0.028329790076384587,
+"hist_cagr": 0.5535713975835819,
+"hist_sharpe": 1.2834311040113835
+},
+{
+"name": "N10_stop25_gap3_liq50",
+"live_ret": -0.030178291861753248,
+"hist_cagr": 0.6654737114512672,
+"hist_sharpe": 1.4096240298101983
 },
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.05398194785694077,
+"live_ret": -0.034768355615401814,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.05457801187828182,
+"live_ret": -0.03516399082292565,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
-"name": "N10_stop15_gap3_liq50",
-"live_ret": -0.055186755750609384,
-"hist_cagr": 0.5535713975835819,
-"hist_sharpe": 1.2834311040113835
-},
-{
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.055795174105558565,
+"live_ret": -0.03640614719398694,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
-"name": "N10_stop25_gap3_liq50",
-"live_ret": -0.05698416494459124,
-"hist_cagr": 0.6654737114512672,
-"hist_sharpe": 1.4096240298101983
-},
-{
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.05797219872609727,
+"live_ret": -0.038839648334624166,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
-"name": "N10_stop15_gap5_liq100",
-"live_ret": -0.05805728706172819,
-"hist_cagr": 0.4611222142200806,
-"hist_sharpe": 1.2676576120277616
+"name": "N10_stop15_gap5_liq50",
+"live_ret": -0.04586281349922339,
+"hist_cagr": 0.6459529334978327,
+"hist_sharpe": 1.4838407004340015
+},
+{
+"name": "N10_stop25_gap5_liq50",
+"live_ret": -0.04767796052618822,
+"hist_cagr": 0.7652971622064615,
+"hist_sharpe": 1.604297482135435
 }
 ],
 "model_top": [
