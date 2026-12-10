@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 23708.49,
+ "equity": 23040.89,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -5327,6 +5327,674 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-09": {
+   "selection": {
+    "scanned": 1730,
+    "candidates": 25,
+    "picked": [
+     {
+      "sym": "MOD",
+      "gap": 0.2367,
+      "prev_close": 204.57000732421875,
+      "dvol20": 443661801,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-09T13:34+00:00",
+        "title": "Inside Samsung\u2019s Weird and Wonderful Bet on a U.S. Data Center Cooling Company",
+        "link": "https://finance.yahoo.com/m/10cfa4ca-2997-391b-b9cb-bca44dce5143/inside-samsung%E2%80%99s-weird-and.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T13:08+00:00",
+        "title": "Can Modexus Solutions' $14.5B Samsung Deal Expand Its Market Reach?",
+        "link": "https://finance.yahoo.com/technology/articles/modexus-solutions-14-5b-samsung-130800306.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T13:00+00:00",
+        "title": "Here is What to Know Beyond Why Modexus Solutions (MOD) is a Trending Stock",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-modexus-solutions-130002727.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "NAVN",
+      "gap": 0.1965,
+      "prev_close": 28.75,
+      "dvol20": 77112350,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-09T01:13+00:00",
+        "title": "Navan Q3 Earnings Call Highlights",
+        "link": "https://www.marketbeat.com/instant-alerts/transcript-navan-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-09T00:20+00:00",
+        "title": "Navan Inc (NAVN) Q3 2027 Earnings Call Highlights: Revenue Surges 40% as First GAAP Profit ...",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/navan-inc-navn-q3-2027-002023174.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-08T22:00+00:00",
+        "title": "Navan stock climbs 12% on revenue beat and raised outlook",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/navan-stock-climbs-12-revenue-220001048.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "CHWY",
+      "gap": 0.192,
+      "prev_close": 20.56999969482422,
+      "dvol20": 148535735,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-09T14:20+00:00",
+        "title": "Chewy Inc (CHWY) (Q3 2026) Earnings Call Highlights: Sales Beat, Margin Expansion and ...",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/chewy-inc-chwy-q3-2026-142019429.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "AVAV",
+      "gap": 0.1782,
+      "prev_close": 104.63999938964844,
+      "dvol20": 126265551,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-09T13:38+00:00",
+        "title": "Can AVAV's New Air Force Laser Order Broaden Its LOCUST Opportunity?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/avavs-air-force-laser-order-133800204.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T13:34+00:00",
+        "title": "Should You Buy AVAV as Funded Orders Grow but Cash Demands Persist?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/buy-avav-funded-orders-grow-133400449.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T13:28+00:00",
+        "title": "AVAV Falls 33.4% in 3 Months: Does the Discount Justify Buying Now?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/avav-falls-33-4-3-132800521.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "DNTH",
+      "gap": 0.1752,
+      "prev_close": 81.08999633789062,
+      "dvol20": 96584899,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats",
+       "sant\u00e9/FDA"
+      ],
+      "news": [
+       {
+        "t": "2026-12-09T13:16+00:00",
+        "title": "Dianthus Therapeutics stock jumps 21% on positive MMN trial data",
+        "link": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-09T12:00+00:00",
+        "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Im",
+        "link": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-announces-positive-data-120000767.html?.tsrc=rss",
+        "tags": [
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-08T21:01+00:00",
+        "title": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN",
+        "link": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-host-conference-call-210100657.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "MDGL",
+      "gap": 0.075,
+      "prev_close": 435.3500061035156,
+      "dvol20": 157190196,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "ASST",
+      "gap": 0.0726,
+      "prev_close": 9.779999732971191,
+      "dvol20": 140384717,
+      "pre_volume": 0,
+      "themes": [
+       "capital"
+      ],
+      "news": [
+       {
+        "t": "2026-12-09T13:17+00:00",
+        "title": "Ford and AT&T Both Yield Nearly 5%, but Their Dividends Face Different Risks",
+        "link": "https://247wallst.com/investing/2026/12/09/ford-and-att-both-yield-nearly-5-but-their-dividends-face-different-risks/?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       },
+       {
+        "t": "2026-12-08T21:00+00:00",
+        "title": "Strive becomes the second-largest bitcoin holder",
+        "link": "https://finance.yahoo.com/video/strive-becomes-second-largest-bitcoin-210000747.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "PURR",
+      "gap": 0.0702,
+      "prev_close": 7.119999885559082,
+      "dvol20": 101060417,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "SMDS",
+      "gap": 0.0595,
+      "prev_close": 9.25,
+      "dvol20": 553329301,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-09T08:12+00:00",
+        "title": "DS Smith (LSE:SMDS) Shares Dropped, So What Is Driving Attention Now?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/ds-smith-lse-smds-shares-081235938.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T07:08+00:00",
+        "title": "What Does DS Smith (LSE:SMDS) Dual Listing Mean After Its Spin Off?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/does-ds-smith-lse-smds-070826790.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T06:16+00:00",
+        "title": "DS Smith (LSE:SMDS) Stock Looks Hard To Call On Its 13% Slide",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/ds-smith-lse-smds-stock-061623885.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "CRCL",
+      "gap": 0.0526,
+      "prev_close": 46.41999816894531,
+      "dvol20": 551629497,
+      "pre_volume": 0,
+      "themes": [
+       "sant\u00e9/FDA"
+      ],
+      "news": [
+       {
+        "t": "2026-12-09T13:21+00:00",
+        "title": "Brian Armstrong\u2019s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half",
+        "link": "https://www.tikr.com/blog/brian-armstrongs-coinbase-stake-has-lost-4-8-billion-since-last-december-his-votes-slipped-below-half?ref=yahoofinance&tlnk=yf-261209-g9x5qhw4&.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T11:55+00:00",
+        "title": "YieldMax\u00ae ETFs Announces Weekly Distributions for Group 2 ETFs",
+        "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T05:33+00:00",
+        "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks \u2014 Adds Coinbase, Robinhood, Circle Again",
+        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-keeps-buying-crypto-stocks-adds-coinbase-robinhood-circle-again/cN5jmeGR9v1?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "MSTR",
+      "gap": 0.0483,
+      "prev_close": 64.4000015258789,
+      "dvol20": 2558751013,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-09T13:35+00:00",
+        "title": "Saylor walks back lost-coins post, calls quantum selloff a \u2018Quantum Panic\u2019",
+        "link": "https://99bitcoins.com/news/saylor-quantum-walkback-no-specific-proposal/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T03:14+00:00",
+        "title": "Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-stock-may-undervalued-031458265.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T01:39+00:00",
+        "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+        "link": "https://www.fool.com/investing/2026/12/08/msci-just-removed-strategy-stock-from-its-indexes-heres-the-contrarian-case-for-buying-mstr-now/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "KTOS",
+      "gap": 0.0435,
+      "prev_close": 30.469999313354492,
+      "dvol20": 127408056,
+      "pre_volume": 0,
+      "themes": [
+       "analyste",
+       "contrat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-09T12:55+00:00",
+        "title": "Can Ondas' ULTRA Unlock a $1 Billion Recurring Revenue Opportunity?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/ondas-ultra-unlock-1-billion-125500827.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-09T12:33+00:00",
+        "title": "AeroVironment Stock Jumps After Earnings. The Military Still Needs New Technology.",
+        "link": "https://finance.yahoo.com/m/05630438-e085-3aa1-a7ba-11938837945c/aerovironment-stock-jumps.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-09T11:58+00:00",
+        "title": "What Could Lift Kratos Stock From Here?",
+        "link": "https://www.trefis.com/stock/ktos/articles/632393/what-could-lift-kratos-stock-from-here/2026-12-09?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "COIN",
+      "gap": 0.0432,
+      "prev_close": 98.66999816894531,
+      "dvol20": 1096521647,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "BMNR",
+      "gap": 0.0412,
+      "prev_close": 11.649999618530273,
+      "dvol20": 542958804,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-08T18:51+00:00",
+        "title": "BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee",
+        "link": "https://stocktwits.com/news-articles/markets/equity/bmnr-stock-hits-lowest-level-since-ethereum-treasury-pivot-retail-traders-turn-on-chairman-tom-lee/cN50UQHR9Hu?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "AAON",
+      "gap": 0.0406,
+      "prev_close": 86.48999786376953,
+      "dvol20": 112126099,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-09T13:54+00:00",
+        "title": "AAON Stock Surges 15% in a Month: Right Time to Buy or Wait?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/aaon-stock-surges-15-month-135400290.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "MBX",
+      "gap": 0.3676259992750597,
+      "why": "liquidit\u00e9 32 M$/j < 50 M$"
+     },
+     {
+      "sym": "NRIX",
+      "gap": 0.11009815890032937,
+      "why": "liquidit\u00e9 37 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "MBX",
+      0.36679
+     ],
+     [
+      "MOD",
+      0.23668
+     ],
+     [
+      "NAVN",
+      0.19569
+     ],
+     [
+      "CHWY",
+      0.19145
+     ],
+     [
+      "AVAV",
+      0.17789
+     ],
+     [
+      "DNTH",
+      0.17538
+     ],
+     [
+      "NRIX",
+      0.11166
+     ],
+     [
+      "MDGL",
+      0.07626
+     ],
+     [
+      "ASST",
+      0.07369
+     ],
+     [
+      "PURR",
+      0.07022
+     ],
+     [
+      "SMDS",
+      0.05946
+     ],
+     [
+      "CRCL",
+      0.05302
+     ],
+     [
+      "MSTR",
+      0.04854
+     ],
+     [
+      "KTOS",
+      0.0438
+     ],
+     [
+      "COIN",
+      0.04375
+     ],
+     [
+      "BMNR",
+      0.0412
+     ],
+     [
+      "AAON",
+      0.04118
+     ],
+     [
+      "CXT",
+      0.0405
+     ],
+     [
+      "NU",
+      0.03827
+     ],
+     [
+      "SNPS",
+      0.0375
+     ],
+     [
+      "GLXY",
+      0.0364
+     ],
+     [
+      "CDNA",
+      0.03603
+     ],
+     [
+      "GFI",
+      0.0341
+     ],
+     [
+      "BLSH",
+      0.03314
+     ],
+     [
+      "PCAR",
+      0.03186
+     ]
+    ],
+    "selected_at": "2026-12-10T02:41:30+00:00",
+    "fetched": 1730
+   },
+   "positions": {
+    "MOD": {
+     "shares": 6,
+     "open": 253.0500030517578,
+     "entry": 252.9741,
+     "stop": 290.9202,
+     "gap": 0.2367,
+     "status": "cl\u00f4ture",
+     "exit": 251.2303,
+     "exit_time": "15:55",
+     "last": 251.15499877929688,
+     "fees": 0.7
+    },
+    "NAVN": {
+     "shares": 47,
+     "open": 33.0,
+     "entry": 32.9901,
+     "stop": 37.9386,
+     "gap": 0.1965,
+     "status": "cl\u00f4ture",
+     "exit": 33.8301,
+     "exit_time": "15:55",
+     "last": 33.81999969482422,
+     "fees": 0.7
+    },
+    "CHWY": {
+     "shares": 62,
+     "open": 25.21500015258789,
+     "entry": 25.2074,
+     "stop": 28.9886,
+     "gap": 0.192,
+     "status": "cl\u00f4ture",
+     "exit": 26.3979,
+     "exit_time": "15:55",
+     "last": 26.389999389648438,
+     "fees": 0.7
+    },
+    "AVAV": {
+     "shares": 12,
+     "open": 123.0199966430664,
+     "entry": 122.9831,
+     "stop": 141.4306,
+     "gap": 0.1782,
+     "status": "stop",
+     "exit": 141.473,
+     "exit_time": "14:55",
+     "last": 140.05999755859375,
+     "fees": 0.7
+    },
+    "DNTH": {
+     "shares": 16,
+     "open": 95.0,
+     "entry": 94.9715,
+     "stop": 109.2172,
+     "gap": 0.1752,
+     "status": "cl\u00f4ture",
+     "exit": 98.0994,
+     "exit_time": "15:55",
+     "last": 98.06999969482422,
+     "fees": 0.7
+    },
+    "MDGL": {
+     "shares": 3,
+     "open": 466.239990234375,
+     "entry": 466.1001,
+     "stop": 536.0151,
+     "gap": 0.075,
+     "status": "cl\u00f4ture",
+     "exit": 468.5505,
+     "exit_time": "15:55",
+     "last": 468.4100036621094,
+     "fees": 0.7
+    },
+    "ASST": {
+     "shares": 149,
+     "open": 10.5600004196167,
+     "entry": 10.5568,
+     "stop": 12.1404,
+     "gap": 0.0726,
+     "status": "cl\u00f4ture",
+     "exit": 10.5232,
+     "exit_time": "15:55",
+     "last": 10.520000457763672,
+     "fees": 1.49
+    },
+    "PURR": {
+     "shares": 205,
+     "open": 7.679999828338623,
+     "entry": 7.6777,
+     "stop": 8.8294,
+     "gap": 0.0702,
+     "status": "cl\u00f4ture",
+     "exit": 7.8774,
+     "exit_time": "15:55",
+     "last": 7.875,
+     "fees": 2.05
+    },
+    "SMDS": {
+     "shares": 163,
+     "open": 9.6899995803833,
+     "entry": 9.6871,
+     "stop": 11.1402,
+     "gap": 0.0595,
+     "status": "cl\u00f4ture",
+     "exit": 9.7529,
+     "exit_time": "15:55",
+     "last": 9.75,
+     "fees": 1.63
+    },
+    "CRCL": {
+     "shares": 32,
+     "open": 48.77000045776367,
+     "entry": 48.7554,
+     "stop": 56.0687,
+     "gap": 0.0526,
+     "status": "cl\u00f4ture",
+     "exit": 48.8196,
+     "exit_time": "15:55",
+     "last": 48.80500030517578,
+     "fees": 0.7
+    },
+    "MSTR": {
+     "shares": 23,
+     "open": 67.62000274658203,
+     "entry": 67.5997,
+     "stop": 77.7397,
+     "gap": 0.0483,
+     "status": "cl\u00f4ture",
+     "exit": 70.111,
+     "exit_time": "15:55",
+     "last": 70.08999633789062,
+     "fees": 0.7
+    },
+    "KTOS": {
+     "shares": 49,
+     "open": 32.0,
+     "entry": 31.9904,
+     "stop": 36.789,
+     "gap": 0.0435,
+     "status": "cl\u00f4ture",
+     "exit": 32.7598,
+     "exit_time": "15:55",
+     "last": 32.75,
+     "fees": 0.7
+    },
+    "COIN": {
+     "shares": 15,
+     "open": 103.45999908447266,
+     "entry": 103.429,
+     "stop": 118.9433,
+     "gap": 0.0432,
+     "status": "cl\u00f4ture",
+     "exit": 107.4722,
+     "exit_time": "15:55",
+     "last": 107.44000244140625,
+     "fees": 0.7
+    },
+    "BMNR": {
+     "shares": 130,
+     "open": 12.09000015258789,
+     "entry": 12.0864,
+     "stop": 13.8993,
+     "gap": 0.0412,
+     "status": "cl\u00f4ture",
+     "exit": 12.5138,
+     "exit_time": "15:55",
+     "last": 12.510000228881836,
+     "fees": 1.3
+    },
+    "AAON": {
+     "shares": 17,
+     "open": 89.37999725341797,
+     "entry": 89.3532,
+     "stop": 102.7562,
+     "gap": 0.0406,
+     "status": "cl\u00f4ture",
+     "exit": 89.997,
+     "exit_time": "15:55",
+     "last": 89.97000122070312,
+     "fees": 0.7
+    }
+   },
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -5393,17 +6061,25 @@
    "ret": -0.00055,
    "equity": 23708.49,
    "stops": 0
+  },
+  {
+   "day": "2026-12-09",
+   "trades": 15,
+   "pnl": -667.6,
+   "ret": -0.02816,
+   "equity": 23040.89,
+   "stops": 1
   }
  ],
- "last_run": "2026-12-09T06:48:43+00:00",
+ "last_run": "2026-12-10T02:41:30+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 8,
+  "since_change": 9,
   "journal": [],
   "last_train": "2026-12-04",
   "trained_at_n": 6,
   "model_rows": 34359,
-  "sessions": 8,
-  "live_rows": 380
+  "sessions": 9,
+  "live_rows": 405
  }
 }
