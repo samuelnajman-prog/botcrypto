@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 23040.89,
+ "equity": 23102.32,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -5995,6 +5995,191 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-10": {
+   "selection": {
+    "scanned": 1705,
+    "candidates": 7,
+    "picked": [
+     {
+      "sym": "SMDS",
+      "gap": 0.0821,
+      "prev_close": 9.75,
+      "dvol20": 547840300,
+      "pre_volume": 0,
+      "themes": [
+       "capital"
+      ],
+      "news": [
+       {
+        "t": "2026-12-10T10:00+00:00",
+        "title": "Citi Appointed as Depositary Bank for DS Smith plc ADR Program",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/citi-appointed-depositary-bank-ds-100000950.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-10T01:15+00:00",
+        "title": "Why International Paper split from DS Smith less than two years after its acquisition",
+        "link": "https://www.packaging-gateway.com/features/why-international-paper-split-from-ds-smith-less-than-two-years-after-its-acquisition/?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "XPEV",
+      "gap": 0.0565,
+      "prev_close": 7.96999979019165,
+      "dvol20": 80713617,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-10T13:47+00:00",
+        "title": "NIO Is Guiding Q4 Revenue Down as Much as 15%. Its December 19 NIO Day Has to Sell 2027",
+        "link": "https://www.tikr.com/blog/nio-is-guiding-q4-revenue-down-as-much-as-15-its-december-19-nio-day-has-to-sell-2027?ref=yahoofinance&tlnk=yf-261210-6j2r3x2j&.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-10T13:41+00:00",
+        "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+        "link": "https://finance.yahoo.com/technology/ai/articles/xpeng-establishes-hong-kong-r-134100754.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-09T21:35+00:00",
+        "title": "Musk Calls Chinese Carmakers \u201cSuper Good.\u201d BYD Is the Proof in Tesla\u2019s Own Market",
+        "link": "https://www.tikr.com/blog/musk-calls-chinese-carmakers-super-good-byd-is-the-proof-in-teslas-own-market?ref=yahoofinance&tlnk=yf-261209-3hhx79qq&.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "GWW",
+      "gap": 0.038,
+      "prev_close": 1462.239990234375,
+      "dvol20": 430151682,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "GKOS",
+      "gap": 0.0363,
+      "prev_close": 250.88999938964844,
+      "dvol20": 219748159,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "LIFE",
+      "gap": 0.047185381962861817,
+      "why": "liquidit\u00e9 49 M$/j < 50 M$"
+     },
+     {
+      "sym": "ATRO",
+      "gap": 0.04352949615562052,
+      "why": "liquidit\u00e9 35 M$/j < 50 M$"
+     },
+     {
+      "sym": "ATRC",
+      "gap": 0.03276763121267323,
+      "why": "liquidit\u00e9 44 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "SMDS",
+      0.08205
+     ],
+     [
+      "XPEV",
+      0.05912
+     ],
+     [
+      "LIFE",
+      0.04632
+     ],
+     [
+      "ATRO",
+      0.04369
+     ],
+     [
+      "GWW",
+      0.03814
+     ],
+     [
+      "GKOS",
+      0.03652
+     ],
+     [
+      "ATRC",
+      0.03294
+     ]
+    ],
+    "selected_at": "2026-12-11T05:36:12+00:00",
+    "fetched": 1705
+   },
+   "positions": {
+    "SMDS": {
+     "shares": 146,
+     "open": 10.5,
+     "entry": 10.4969,
+     "stop": 12.0714,
+     "gap": 0.0821,
+     "status": "cl\u00f4ture",
+     "exit": 10.2581,
+     "exit_time": "15:55",
+     "last": 10.255000114440918,
+     "fees": 1.46
+    },
+    "XPEV": {
+     "shares": 181,
+     "open": 8.449999809265137,
+     "entry": 8.4475,
+     "stop": 9.7146,
+     "gap": 0.0565,
+     "status": "cl\u00f4ture",
+     "exit": 8.5426,
+     "exit_time": "15:55",
+     "last": 8.539999961853027,
+     "fees": 1.81
+    },
+    "GWW": {
+     "shares": 1,
+     "open": 1448.030029296875,
+     "entry": 1447.5956,
+     "stop": 1664.735,
+     "gap": 0.038,
+     "status": "cl\u00f4ture",
+     "exit": 1428.7785,
+     "exit_time": "15:55",
+     "last": 1428.3499755859375,
+     "fees": 0.7
+    },
+    "GKOS": {
+     "shares": 5,
+     "open": 260.7699890136719,
+     "entry": 260.6918,
+     "stop": 299.7955,
+     "gap": 0.0363,
+     "status": "cl\u00f4ture",
+     "exit": 254.7664,
+     "exit_time": "15:55",
+     "last": 254.69000244140625,
+     "fees": 0.7
+    }
+   },
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -6069,17 +6254,25 @@
    "ret": -0.02816,
    "equity": 23040.89,
    "stops": 1
+  },
+  {
+   "day": "2026-12-10",
+   "trades": 4,
+   "pnl": 61.43,
+   "ret": 0.00267,
+   "equity": 23102.32,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-10T10:29:15+00:00",
+ "last_run": "2026-12-11T05:36:12+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 9,
+  "since_change": 10,
   "journal": [],
   "last_train": "2026-12-04",
   "trained_at_n": 6,
   "model_rows": 34359,
-  "sessions": 9,
-  "live_rows": 405
+  "sessions": 10,
+  "live_rows": 412
  }
 }
