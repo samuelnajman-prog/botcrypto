@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T09:50:35+00:00",
+"updated": "2026-12-15T16:04:11+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -19,7 +19,7 @@
 },
 "capital": 25000.0,
 "equity": 23165.48,
-"equity_live": 23165.48,
+"equity_live": 22943.99,
 "history": [
 {
 "day": "2026-11-27",
@@ -119,233 +119,233 @@
 }
 ],
 "today": {
-"day": "2026-12-14",
-"closed": true,
+"day": "2026-12-15",
+"closed": false,
 "positions": [
 {
-"sym": "LIND",
-"shares": 38,
-"open": 40.40999984741211,
-"entry": 40.3979,
-"stop": 46.4576,
-"gap": 0.189,
-"status": "cl\u00f4ture",
-"exit": 40.3721,
-"exit_time": "15:55",
-"last": 40.36000061035156,
-"fees": 0.7,
-"pnl": 0.28,
-"ret": 0.00064
-},
-{
-"sym": "ORKA",
-"shares": 14,
-"open": 104.05999755859375,
-"entry": 104.0288,
-"stop": 119.6331,
-"gap": 0.0928,
-"status": "cl\u00f4ture",
-"exit": 109.4128,
-"exit_time": "15:55",
-"last": 109.37999725341797,
-"fees": 0.7,
-"pnl": -76.08,
-"ret": -0.05175
-},
-{
-"sym": "LEGN",
-"shares": 85,
-"open": 17.959999084472656,
-"entry": 17.9546,
-"stop": 20.6478,
-"gap": 0.0832,
-"status": "cl\u00f4ture",
-"exit": 16.0398,
-"exit_time": "15:55",
-"last": 16.03499984741211,
-"fees": 0.85,
-"pnl": 161.91,
-"ret": 0.10665
-},
-{
-"sym": "ACM",
-"shares": 18,
-"open": 81.81999969482422,
-"entry": 81.7955,
-"stop": 94.0648,
-"gap": 0.0831,
-"status": "cl\u00f4ture",
-"exit": 82.9849,
-"exit_time": "15:55",
-"last": 82.95999908447266,
-"fees": 0.7,
-"pnl": -22.11,
-"ret": -0.01454
-},
-{
-"sym": "LNC",
-"shares": 42,
-"open": 36.08000183105469,
-"entry": 36.0692,
-"stop": 41.4796,
-"gap": 0.0812,
-"status": "cl\u00f4ture",
-"exit": 36.751,
-"exit_time": "15:55",
-"last": 36.7400016784668,
-"fees": 0.7,
-"pnl": -29.34,
-"ret": -0.0189
-},
-{
-"sym": "BHF",
-"shares": 55,
-"open": 27.770000457763672,
-"entry": 27.7617,
-"stop": 31.9259,
-"gap": 0.0518,
-"status": "cl\u00f4ture",
-"exit": 29.5088,
-"exit_time": "15:55",
-"last": 29.5,
-"fees": 0.7,
-"pnl": -96.79,
-"ret": -0.06293
-},
-{
-"sym": "OGE",
-"shares": 30,
-"open": 49.93000030517578,
-"entry": 49.915,
-"stop": 57.4023,
-"gap": 0.0488,
-"status": "cl\u00f4ture",
-"exit": 49.8349,
-"exit_time": "15:55",
-"last": 49.81999969482422,
-"fees": 0.7,
-"pnl": 1.7,
-"ret": 0.0016
-},
-{
-"sym": "CSGP",
-"shares": 46,
-"open": 32.900001525878906,
-"entry": 32.8901,
-"stop": 37.8237,
-"gap": 0.0439,
-"status": "cl\u00f4ture",
-"exit": 31.1493,
-"exit_time": "15:55",
-"last": 31.139999389648438,
-"fees": 0.7,
-"pnl": 79.38,
-"ret": 0.05293
-},
-{
-"sym": "SKYD",
-"shares": 210,
-"open": 7.329999923706055,
-"entry": 7.3278,
-"stop": 8.427,
-"gap": 0.0424,
-"status": "cl\u00f4ture",
-"exit": 7.7323,
-"exit_time": "15:55",
-"last": 7.730000019073486,
-"fees": 2.1,
-"pnl": -87.05,
-"ret": -0.0552
-},
-{
-"sym": "PURR",
-"shares": 212,
-"open": 7.25,
-"entry": 7.2478,
-"stop": 8.335,
-"gap": 0.04,
-"status": "cl\u00f4ture",
-"exit": 7.4022,
-"exit_time": "15:55",
-"last": 7.400000095367432,
-"fees": 2.12,
-"pnl": -34.85,
-"ret": -0.0213
-},
-{
-"sym": "CELH",
-"shares": 42,
-"open": 36.709999084472656,
-"entry": 36.699,
-"stop": 42.2038,
-"gap": 0.0398,
-"status": "cl\u00f4ture",
-"exit": 34.5404,
-"exit_time": "15:55",
-"last": 34.529998779296875,
-"fees": 0.7,
-"pnl": 89.96,
-"ret": 0.05882
-},
-{
-"sym": "ENS",
+"sym": "KOD",
 "shares": 11,
-"open": 134.1199951171875,
-"entry": 134.0798,
-"stop": 154.1917,
-"gap": 0.0379,
-"status": "cl\u00f4ture",
-"exit": 129.6689,
-"exit_time": "15:55",
-"last": 129.6300048828125,
-"fees": 0.7,
-"pnl": 47.82,
-"ret": 0.0329
+"open": 129.5,
+"entry": 129.4612,
+"stop": 148.8803,
+"gap": 0.0921,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 124.80000305175781,
+"fees": 0.35,
+"pnl": 50.92,
+"ret": 0.036
 },
 {
-"sym": "RKLB",
-"shares": 26,
-"open": 58.0,
-"entry": 57.9826,
-"stop": 66.68,
-"gap": 0.0351,
-"status": "cl\u00f4ture",
-"exit": 56.9171,
-"exit_time": "15:55",
-"last": 56.900001525878906,
-"fees": 0.7,
-"pnl": 27.0,
-"ret": 0.01838
+"sym": "RLAY",
+"shares": 71,
+"open": 21.5,
+"entry": 21.4935,
+"stop": 24.7176,
+"gap": 0.0904,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 22.8799991607666,
+"fees": 0.35,
+"pnl": -98.79,
+"ret": -0.06451
 },
 {
-"sym": "PFG",
-"shares": 17,
-"open": 90.5,
-"entry": 90.4729,
-"stop": 104.0438,
-"gap": 0.0347,
-"status": "cl\u00f4ture",
-"exit": 94.1883,
-"exit_time": "15:55",
-"last": 94.16000366210938,
-"fees": 0.7,
-"pnl": -63.86,
-"ret": -0.04107
+"sym": "NET",
+"shares": 4,
+"open": 330.29998779296875,
+"entry": 330.2009,
+"stop": 379.731,
+"gap": 0.061,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 329.7550048828125,
+"fees": 0.35,
+"pnl": 1.43,
+"ret": 0.00135
 },
 {
-"sym": "OTIS",
+"sym": "TEX",
+"shares": 27,
+"open": 55.54999923706055,
+"entry": 55.5333,
+"stop": 63.8633,
+"gap": 0.0556,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 55.47999954223633,
+"fees": 0.35,
+"pnl": 1.09,
+"ret": 0.00096
+},
+{
+"sym": "ABVX",
+"shares": 20,
+"open": 75.75,
+"entry": 75.7273,
+"stop": 87.0864,
+"gap": 0.0554,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 78.80000305175781,
+"fees": 0.35,
+"pnl": -61.8,
+"ret": -0.04058
+},
+{
+"sym": "COMP",
+"shares": 148,
+"open": 10.430000305175781,
+"entry": 10.4269,
+"stop": 11.9909,
+"gap": 0.0472,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 10.204999923706055,
+"fees": 0.74,
+"pnl": 32.1,
+"ret": 0.02128
+},
+{
+"sym": "SYM",
+"shares": 48,
+"open": 31.96500015258789,
+"entry": 31.9554,
+"stop": 36.7487,
+"gap": 0.0472,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 31.90999984741211,
+"fees": 0.35,
+"pnl": 1.83,
+"ret": 0.00142
+},
+{
+"sym": "BRBR",
+"shares": 88,
+"open": 17.3700008392334,
+"entry": 17.3648,
+"stop": 19.9695,
+"gap": 0.0452,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 17.145000457763672,
+"fees": 0.44,
+"pnl": 18.9,
+"ret": 0.01266
+},
+{
+"sym": "SMTC",
+"shares": 13,
+"open": 112.58999633789062,
+"entry": 112.5562,
+"stop": 129.4397,
+"gap": 0.042,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 111.77999877929688,
+"fees": 0.35,
+"pnl": 9.74,
+"ret": 0.0069
+},
+{
+"sym": "YOU",
+"shares": 29,
+"open": 51.84000015258789,
+"entry": 51.8244,
+"stop": 59.5981,
+"gap": 0.0399,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 52.66999816894531,
+"fees": 0.35,
+"pnl": -24.87,
+"ret": -0.01632
+},
+{
+"sym": "ORCL",
+"shares": 14,
+"open": 103.02999877929688,
+"entry": 102.9991,
+"stop": 118.449,
+"gap": 0.0401,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 107.625,
+"fees": 0.35,
+"pnl": -65.11,
+"ret": -0.04491
+},
+{
+"sym": "POWL",
+"shares": 10,
+"open": 150.35000610351562,
+"entry": 150.3049,
+"stop": 172.8506,
+"gap": 0.0384,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 151.50999450683594,
+"fees": 0.35,
+"pnl": -12.4,
+"ret": -0.00802
+},
+{
+"sym": "BB",
+"shares": 139,
+"open": 11.100000381469727,
+"entry": 11.0967,
+"stop": 12.7612,
+"gap": 0.0375,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 11.15999984741211,
+"fees": 0.7,
+"pnl": -9.5,
+"ret": -0.0057
+},
+{
+"sym": "MANE",
+"shares": 11,
+"open": 135.38999938964844,
+"entry": 135.3494,
+"stop": 155.6518,
+"gap": 0.035,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 144.11500549316406,
+"fees": 0.35,
+"pnl": -96.77,
+"ret": -0.06476
+},
+{
+"sym": "ROAD",
 "shares": 21,
-"open": 71.47000122070312,
-"entry": 71.4486,
-"stop": 82.1658,
-"gap": 0.0331,
-"status": "cl\u00f4ture",
-"exit": 69.8409,
-"exit_time": "15:55",
-"last": 69.81999969482422,
-"fees": 0.7,
-"pnl": 33.06,
-"ret": 0.0225
+"open": 72.76000213623047,
+"entry": 72.7382,
+"stop": 83.6489,
+"gap": 0.0351,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 71.20999908447266,
+"fees": 0.35,
+"pnl": 31.74,
+"ret": 0.02101
 }
 ],
 "skipped": [],
@@ -354,366 +354,406 @@
 "candidates": 22,
 "picked": [
 {
-"sym": "LIND",
-"gap": 0.189,
-"prev_close": 40.369998931884766,
-"dvol20": 110421112,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "ORKA",
-"gap": 0.0928,
-"prev_close": 94.06999969482422,
-"dvol20": 114596054,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-],
-"news": [
-{
-"t": "2026-12-14T13:14+00:00",
-"title": "Oruka Therapeutics shares jump 16% on breakthrough one-year psoriasis data",
-"link": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-shares-jump-16-131447003.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-14T12:00+00:00",
-"title": "Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration",
-"link": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-positive-week-120000319.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-}
-]
-},
-{
-"sym": "LEGN",
-"gap": 0.0832,
-"prev_close": 16.790000915527344,
-"dvol20": 50031534,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "ACM",
-"gap": 0.0831,
-"prev_close": 81.25,
-"dvol20": 149900366,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-14T11:55+00:00",
-"title": "AECOM to provide strategic advisory services to support supply chain and procurement modernization for the UK Department for Work and Pensions\u2019 estate",
-"link": "https://finance.yahoo.com/real-estate/articles/aecom-strategic-advisory-services-support-115500986.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "LNC",
-"gap": 0.0812,
-"prev_close": 34.220001220703125,
-"dvol20": 76549089,
-"pre_volume": 0,
-"themes": [
-"analyste",
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-14T12:00+00:00",
-"title": "Lincoln Financial Announces Max Brod\u00e9n as Next Chief Financial Officer",
-"link": "https://finance.yahoo.com/markets/stocks/articles/lincoln-financial-announces-max-brod-120000291.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-13T20:05+00:00",
-"title": "Lincoln National Fell While Profit Rose",
-"link": "https://finance.yahoo.com/markets/stocks/articles/lincoln-national-fell-while-profit-200500254.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"analyste"
-]
-}
-]
-},
-{
-"sym": "BHF",
-"gap": 0.0518,
-"prev_close": 26.834999084472656,
-"dvol20": 69545581,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-14T07:00+00:00",
-"title": "Aegon appoints Edward Spehar as Chief Financial Officer",
-"link": "https://finance.yahoo.com/markets/stocks/articles/aegon-appoints-edward-spehar-chief-070000349.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-14T06:59+00:00",
-"title": "Brighthouse Financial Announces CFO Transition and Provides Update on Ongoing Sale Process",
-"link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-announces-cfo-transition-065900097.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "OGE",
-"gap": 0.0488,
-"prev_close": 49.58000183105469,
-"dvol20": 98230080,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CSGP",
-"gap": 0.0439,
-"prev_close": 32.58000183105469,
-"dvol20": 151976646,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "SKYD",
-"gap": 0.0424,
-"prev_close": 7.059999942779541,
-"dvol20": 98246784,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "PURR",
-"gap": 0.04,
-"prev_close": 7.0,
-"dvol20": 103617570,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CELH",
-"gap": 0.0398,
-"prev_close": 35.40999984741211,
-"dvol20": 227151092,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "ENS",
-"gap": 0.0379,
-"prev_close": 132.6699981689453,
-"dvol20": 79980113,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "RKLB",
-"gap": 0.0351,
-"prev_close": 55.84000015258789,
-"dvol20": 758979690,
+"sym": "KOD",
+"gap": 0.0921,
+"prev_close": 119.04000091552734,
+"dvol20": 85482403,
 "pre_volume": 0,
 "themes": [
 "contrat",
-"r\u00e9sultats"
+"r\u00e9sultats",
+"sant\u00e9/FDA"
 ],
 "news": [
 {
-"t": "2026-12-14T14:02+00:00",
-"title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
-"link": "https://finance.yahoo.com/technology/articles/mission-success-rocket-lab-launches-140200685.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-14T13:52+00:00",
-"title": "Can RKLB's HASTE Mission Expand Its Missile Defense Launch Business?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/rklbs-haste-mission-expand-missile-135200813.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-14T13:45+00:00",
-"title": "One Shift Behind Rocket Lab\u2019s $100 Target in 2027",
-"link": "https://247wallst.com/investing/2026/12/14/one-shift-behind-rocket-labs-100-target-in-2027/?.tsrc=rss",
+"t": "2026-12-15T14:00+00:00",
+"title": "Kodiak Sciences Shares Rise 14% as Keyzelody Meets Primary and Secondary Endpoints in Phase 3 Trial",
+"link": "https://investorshub.advfn.com/market-news/article/41900/kodiak-sciences-shares-rise-14-as-keyzelody-meets-primary-and-secondary-endpoints-in-phase-3-trial?.tsrc=rss",
 "tags": [
-"r\u00e9sultats"
+"r\u00e9sultats",
+"sant\u00e9/FDA"
+]
+},
+{
+"t": "2026-12-15T13:41+00:00",
+"title": "KOD Stock On Track To Hit Over 5-Year High After Kodiak Sciences Scores \u2018Fourth Major Phase 3 Win\u2019 Of 2026",
+"link": "https://stocktwits.com/news-articles/markets/equity/kod-stock-on-track-to-hit-over-5-year-high-after-kodiak-sciences-scores-fourth-major-phase-3-win-of-2026/cN5y2PiRab9?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"sant\u00e9/FDA",
+"contrat"
+]
+},
+{
+"t": "2026-12-15T12:46+00:00",
+"title": "Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals",
+"link": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-jumps-14-keyzelody-124629344.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"sant\u00e9/FDA"
 ]
 }
 ]
 },
 {
-"sym": "PFG",
-"gap": 0.0347,
-"prev_close": 89.63999938964844,
-"dvol20": 146349488,
+"sym": "RLAY",
+"gap": 0.0904,
+"prev_close": 19.579999923706055,
+"dvol20": 57451105,
 "pre_volume": 0,
 "themes": [
-"r\u00e9sultats"
+"sant\u00e9/FDA"
 ],
 "news": [
 {
-"t": "2026-12-14T14:06+00:00",
-"title": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow",
-"link": "https://finance.yahoo.com/markets/stocks/articles/principal-shares-rebound-cyber-outage-140610951.html?.tsrc=rss",
+"t": "2026-12-15T12:33+00:00",
+"title": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
+"link": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-outlines-accelerated-fda-123349112.html?.tsrc=rss",
 "tags": [
-"r\u00e9sultats"
+"sant\u00e9/FDA"
 ]
 },
 {
-"t": "2026-12-14T13:37+00:00",
-"title": "Kodak stock jumps 13% as cyberattack fears give new life to an old technology",
-"link": "https://finance.yahoo.com/markets/stocks/articles/kodak-stock-jumps-13-cyberattack-133742624.html?.tsrc=rss",
+"t": "2026-12-14T21:00+00:00",
+"title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting",
+"link": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-announces-updated-interim-210000047.html?.tsrc=rss",
+"tags": [
+"sant\u00e9/FDA"
+]
+}
+]
+},
+{
+"sym": "NET",
+"gap": 0.061,
+"prev_close": 311.5400085449219,
+"dvol20": 1788938545,
+"pre_volume": 0,
+"themes": [
+"contrat"
+],
+"news": [
+{
+"t": "2026-12-15T14:15+00:00",
+"title": "Will Cybersecurity ETFs Emerge as a Compelling Growth Theme for 2027?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-etfs-emerge-compelling-growth-141500455.html?.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-12-14T13:36+00:00",
-"title": "Company News for Dec 14, 2026",
-"link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-14-2026-133600903.html?.tsrc=rss",
+"t": "2026-12-15T14:13+00:00",
+"title": "NET Stock Could Rally Nearly 40% As JPMorgan Raises Target \u2014 Citi Sees $8.6B AI Deal Boosting Profit Margins",
+"link": "https://stocktwits.com/news-articles/markets/equity/net-stock-could-rally-nearly-40-as-jp-morgan-raises-target-citi-sees-8-6-b-ai-deal-boosting-profit-margins/cN5yP6ERaba?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-15T14:10+00:00",
+"title": "Why Cloudflare's $8.6B AI deal will be 'good for them'",
+"link": "https://finance.yahoo.com/video/why-cloudflares-86b-ai-deal-will-be-good-for-them-141033939.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "OTIS",
-"gap": 0.0331,
-"prev_close": 70.94999694824219,
-"dvol20": 243366922,
+"sym": "TEX",
+"gap": 0.0556,
+"prev_close": 55.38999938964844,
+"dvol20": 89488431,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "ABVX",
+"gap": 0.0554,
+"prev_close": 71.2699966430664,
+"dvol20": 161514440,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats",
+"sant\u00e9/FDA"
+],
+"news": [
+{
+"t": "2026-12-15T11:03+00:00",
+"title": "Abivax Maintains Obefazimod Regulatory Timeline as Cash Reserves Reach \u20ac1.04 Billion and Shares Rise",
+"link": "https://investorshub.advfn.com/market-news/article/41850/abivax-maintains-obefazimod-regulatory-timeline-as-cash-reserves-reach-e1-04-billion-and-shares-rise?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"sant\u00e9/FDA"
+]
+},
+{
+"t": "2026-12-14T23:18+00:00",
+"title": "Abivax (ENXTPA:ABVX) Stock Could Be 20% Undervalued On Future Cash Flow Hope",
+"link": "https://finance.yahoo.com/markets/stocks/articles/abivax-enxtpa-abvx-stock-could-231829778.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-14T22:03+00:00",
+"title": "Abivax holds NDA timeline steady as Q3 cash reserves reach \u20ac1.04 bln; shares gain",
+"link": "https://finance.yahoo.com/healthcare/articles/abivax-holds-nda-timeline-steady-220340811.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"sant\u00e9/FDA"
+]
+}
+]
+},
+{
+"sym": "COMP",
+"gap": 0.0472,
+"prev_close": 10.380000114440918,
+"dvol20": 141894498,
 "pre_volume": 0,
 "themes": [
 "capital"
 ],
 "news": [
 {
-"t": "2026-12-14T12:17+00:00",
-"title": "Allegion Has Raised Its Dividend 588% Since 2014. These 3 Building Systems Stocks Keep Paying More",
-"link": "https://247wallst.com/investing/2026/12/14/allegion-has-raised-its-dividend-588-since-2014-these-3-building-systems-stocks-keep-paying-more/?.tsrc=rss",
-"tags": [
-"capital"
-]
+"t": "2026-12-15T14:24+00:00",
+"title": "PPI Advances Slower, Empire State Stronger",
+"link": "https://finance.yahoo.com/economy/articles/ppi-advances-slower-empire-state-142400786.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-15T14:15+00:00",
+"title": "Taiwan Semiconductor (TSM) Posted a Record November. Here\u2019s the Catch.",
+"link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-15T14:15+00:00",
+"title": "Why Intel (INTC) Says Demand Is Outrunning Its Supply",
+"link": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html?.tsrc=rss",
+"tags": []
 }
 ]
+},
+{
+"sym": "SYM",
+"gap": 0.0472,
+"prev_close": 30.729999542236328,
+"dvol20": 101873250,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "BRBR",
+"gap": 0.0452,
+"prev_close": 16.829999923706055,
+"dvol20": 74687657,
+"pre_volume": 0,
+"themes": [
+"analyste"
+],
+"news": [
+{
+"t": "2026-12-15T12:51+00:00",
+"title": "Bernstein upgrades 3 food stocks, cuts McCormick as sector splits",
+"link": "https://finance.yahoo.com/markets/stocks/articles/bernstein-upgrades-3-food-stocks-125159253.html?.tsrc=rss",
+"tags": [
+"analyste"
+]
+},
+{
+"t": "2026-12-14T21:30+00:00",
+"title": "3 Key Insights for Investors About BellRing Brands",
+"link": "https://www.fool.com/earnings/takeaways/2026/12/14/3-key-insights-for-investors-about-bellring-brands/?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "SMTC",
+"gap": 0.042,
+"prev_close": 107.04000091552734,
+"dvol20": 268949256,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "YOU",
+"gap": 0.0399,
+"prev_close": 51.66999816894531,
+"dvol20": 90540677,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-15T13:00+00:00",
+"title": "CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",
+"link": "https://finance.yahoo.com/markets/stocks/articles/clear-secure-inc-attracting-investor-130009787.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "ORCL",
+"gap": 0.0401,
+"prev_close": 98.5999984741211,
+"dvol20": 3411836725,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "POWL",
+"gap": 0.0384,
+"prev_close": 149.27000427246094,
+"dvol20": 137913747,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "BB",
+"gap": 0.0375,
+"prev_close": 10.65999984741211,
+"dvol20": 120290040,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-15T14:00+00:00",
+"title": "BlackBerry Earns FIPS 140-3 Validation for the Encryption Inside Its Secure Productivity Apps, With NIST Post-Quantum Algorithms Included",
+"link": "https://finance.yahoo.com/technology/ai/articles/blackberry-earns-fips-140-3-140000998.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-14T22:04+00:00",
+"title": "Early Gains Can't Hold; BJ's Restaurants, Biogen, BlackBerry In Focus",
+"link": "https://finance.yahoo.com/m/6c5c2aeb-450d-3793-b891-332f49deb61a/early-gains-can%27t-hold%3B-bj%27s.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "MANE",
+"gap": 0.035,
+"prev_close": 128.75,
+"dvol20": 60152636,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "ROAD",
+"gap": 0.0351,
+"prev_close": 72.45500183105469,
+"dvol20": 51666820,
+"pre_volume": 0,
+"themes": [],
+"news": []
 }
 ],
 "rejected": [
 {
-"sym": "PRM",
-"gap": 0.06548672566371683,
-"why": "liquidit\u00e9 33 M$/j < 50 M$"
+"sym": "ULCC",
+"gap": 0.04046247363062827,
+"why": "liquidit\u00e9 32 M$/j < 50 M$"
 },
 {
-"sym": "ADMA",
-"gap": 0.04237909261478667,
-"why": "liquidit\u00e9 39 M$/j < 50 M$"
+"sym": "CACC",
+"gap": 0.03876740921982269,
+"why": "liquidit\u00e9 36 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"LIND",
-0.189
+"KOD",
+0.09097
 ],
 [
-"ORKA",
-0.0928
+"RLAY",
+0.09096
 ],
 [
-"LEGN",
-0.08353
+"NET",
+0.06099
 ],
 [
-"ACM",
-0.08288
+"TEX",
+0.05561
 ],
 [
-"LNC",
-0.08124
+"ABVX",
+0.0538
 ],
 [
-"PRM",
-0.06586
+"COMP",
+0.04822
 ],
 [
-"BHF",
-0.05141
+"SYM",
+0.04753
 ],
 [
-"OGE",
-0.04818
+"BRBR",
+0.04671
 ],
 [
-"CSGP",
-0.04421
+"SMTC",
+0.04185
 ],
 [
-"SKYD",
-0.04386
+"ULCC",
+0.04167
 ],
 [
-"ADMA",
-0.04321
+"YOU",
+0.04047
 ],
 [
-"PURR",
-0.04074
+"ORCL",
+0.0398
 ],
 [
-"CELH",
-0.04011
+"CACC",
+0.03964
 ],
 [
-"ENS",
-0.0376
+"POWL",
+0.03856
 ],
 [
-"RKLB",
-0.03538
+"BB",
+0.03802
 ],
 [
-"PFG",
-0.0351
+"MANE",
+0.03551
 ],
 [
-"OTIS",
-0.03298
+"ROAD",
+0.03513
 ],
 [
-"DNLI",
-0.03251
+"DUOL",
+0.03346
 ],
 [
-"VOD",
-0.03147
+"FORM",
+0.03236
 ],
 [
-"COHR",
-0.03066
+"TSLA",
+0.03189
 ],
 [
-"RBLX",
-0.03024
+"TENB",
+0.03164
 ],
 [
-"PBF",
-0.03001
+"MU",
+0.03015
 ]
 ],
-"selected_at": "2026-12-15T09:50:35+00:00",
+"selected_at": "2026-12-15T16:04:11+00:00",
 "fetched": 1716
 },
-"pnl": 31.03
+"pnl": -221.49
 },
 "backtest": {
 "samples": {
