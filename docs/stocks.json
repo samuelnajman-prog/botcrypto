@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T11:53:28+00:00",
+"updated": "2026-12-15T09:50:35+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 23134.44,
-"equity_live": 23134.44,
+"equity": 23165.48,
+"equity_live": 23165.48,
 "history": [
 {
 "day": "2026-11-27",
@@ -108,761 +108,612 @@
 "ret": 0.00139,
 "equity": 23134.44,
 "stops": 0
+},
+{
+"day": "2026-12-14",
+"trades": 15,
+"pnl": 31.04,
+"ret": 0.00134,
+"equity": 23165.48,
+"stops": 0
 }
 ],
 "today": {
-"day": "2026-12-11",
+"day": "2026-12-14",
 "closed": true,
 "positions": [
 {
-"sym": "CORT",
-"shares": 20,
-"open": 76.56500244140625,
-"entry": 76.542,
-"stop": 88.0233,
-"gap": 0.1007,
+"sym": "LIND",
+"shares": 38,
+"open": 40.40999984741211,
+"entry": 40.3979,
+"stop": 46.4576,
+"gap": 0.189,
 "status": "cl\u00f4ture",
-"exit": 74.5724,
+"exit": 40.3721,
 "exit_time": "15:55",
-"last": 74.55000305175781,
+"last": 40.36000061035156,
 "fees": 0.7,
-"pnl": 38.69,
-"ret": 0.02573
+"pnl": 0.28,
+"ret": 0.00064
 },
 {
-"sym": "BXDC",
-"shares": 102,
-"open": 15.0,
-"entry": 14.9955,
-"stop": 17.2448,
-"gap": 0.0826,
-"status": "cl\u00f4ture",
-"exit": 15.0545,
-"exit_time": "15:55",
-"last": 15.050000190734863,
-"fees": 1.02,
-"pnl": -7.04,
-"ret": -0.00393
-},
-{
-"sym": "RY",
-"shares": 8,
-"open": 181.66000366210938,
-"entry": 181.6055,
-"stop": 208.8463,
-"gap": 0.0574,
-"status": "cl\u00f4ture",
-"exit": 182.2547,
-"exit_time": "15:55",
-"last": 182.1999969482422,
-"fees": 0.7,
-"pnl": -5.89,
-"ret": -0.00357
-},
-{
-"sym": "AAL",
-"shares": 123,
-"open": 12.449999809265137,
-"entry": 12.4463,
-"stop": 14.3132,
-"gap": 0.0563,
-"status": "cl\u00f4ture",
-"exit": 12.9139,
-"exit_time": "15:55",
-"last": 12.90999984741211,
-"fees": 1.23,
-"pnl": -58.74,
-"ret": -0.03757
-},
-{
-"sym": "IDXX",
-"shares": 2,
-"open": 710.239990234375,
-"entry": 710.0269,
-"stop": 816.531,
-"gap": 0.0557,
-"status": "cl\u00f4ture",
-"exit": 710.4131,
-"exit_time": "15:55",
-"last": 710.2000122070312,
-"fees": 0.7,
-"pnl": -1.47,
-"ret": -0.00054
-},
-{
-"sym": "UAL",
+"sym": "ORKA",
 "shares": 14,
-"open": 107.26499938964844,
-"entry": 107.2328,
-"stop": 123.3177,
-"gap": 0.0532,
+"open": 104.05999755859375,
+"entry": 104.0288,
+"stop": 119.6331,
+"gap": 0.0928,
 "status": "cl\u00f4ture",
-"exit": 113.234,
+"exit": 109.4128,
 "exit_time": "15:55",
-"last": 113.19999694824219,
+"last": 109.37999725341797,
 "fees": 0.7,
-"pnl": -84.72,
-"ret": -0.05596
+"pnl": -76.08,
+"ret": -0.05175
 },
 {
-"sym": "GFI",
-"shares": 39,
-"open": 39.349998474121094,
-"entry": 39.3382,
-"stop": 45.2389,
-"gap": 0.0496,
+"sym": "LEGN",
+"shares": 85,
+"open": 17.959999084472656,
+"entry": 17.9546,
+"stop": 20.6478,
+"gap": 0.0832,
 "status": "cl\u00f4ture",
-"exit": 38.1514,
+"exit": 16.0398,
 "exit_time": "15:55",
-"last": 38.13999938964844,
-"fees": 0.7,
-"pnl": 45.59,
-"ret": 0.03017
+"last": 16.03499984741211,
+"fees": 0.85,
+"pnl": 161.91,
+"ret": 0.10665
 },
 {
-"sym": "CIFR",
-"shares": 199,
-"open": 7.735000133514404,
-"entry": 7.7327,
-"stop": 8.8926,
-"gap": 0.0501,
-"status": "cl\u00f4ture",
-"exit": 6.622,
-"exit_time": "15:55",
-"last": 6.619999885559082,
-"fees": 1.99,
-"pnl": 219.04,
-"ret": 0.14364
-},
-{
-"sym": "ALK",
-"shares": 41,
-"open": 37.0099983215332,
-"entry": 36.9989,
-"stop": 42.5487,
-"gap": 0.0496,
-"status": "cl\u00f4ture",
-"exit": 39.1217,
-"exit_time": "15:55",
-"last": 39.11000061035156,
-"fees": 0.7,
-"pnl": -87.73,
-"ret": -0.05737
-},
-{
-"sym": "NRG",
-"shares": 15,
-"open": 101.93000030517578,
-"entry": 101.8994,
-"stop": 117.1843,
-"gap": 0.0486,
-"status": "cl\u00f4ture",
-"exit": 96.799,
-"exit_time": "15:55",
-"last": 96.7699966430664,
-"fees": 0.7,
-"pnl": 75.81,
-"ret": 0.05005
-},
-{
-"sym": "DUOL",
-"shares": 9,
-"open": 167.3800048828125,
-"entry": 167.3298,
-"stop": 192.4293,
-"gap": 0.0451,
-"status": "cl\u00f4ture",
-"exit": 166.4099,
-"exit_time": "15:55",
-"last": 166.36000061035156,
-"fees": 0.7,
-"pnl": 7.58,
-"ret": 0.0055
-},
-{
-"sym": "LUV",
-"shares": 35,
-"open": 42.88999938964844,
-"entry": 42.8771,
-"stop": 49.3087,
-"gap": 0.043,
-"status": "cl\u00f4ture",
-"exit": 43.7531,
-"exit_time": "15:55",
-"last": 43.7400016784668,
-"fees": 0.7,
-"pnl": -31.36,
-"ret": -0.02043
-},
-{
-"sym": "DAL",
+"sym": "ACM",
 "shares": 18,
-"open": 83.5,
-"entry": 83.475,
-"stop": 95.9962,
-"gap": 0.0423,
+"open": 81.81999969482422,
+"entry": 81.7955,
+"stop": 94.0648,
+"gap": 0.0831,
 "status": "cl\u00f4ture",
-"exit": 85.6057,
+"exit": 82.9849,
 "exit_time": "15:55",
-"last": 85.58000183105469,
+"last": 82.95999908447266,
 "fees": 0.7,
-"pnl": -39.05,
-"ret": -0.02553
+"pnl": -22.11,
+"ret": -0.01454
 },
 {
-"sym": "BIDU",
-"shares": 23,
-"open": 64.23999786376953,
-"entry": 64.2207,
-"stop": 73.8538,
-"gap": 0.0408,
+"sym": "LNC",
+"shares": 42,
+"open": 36.08000183105469,
+"entry": 36.0692,
+"stop": 41.4796,
+"gap": 0.0812,
 "status": "cl\u00f4ture",
-"exit": 65.9398,
+"exit": 36.751,
 "exit_time": "15:55",
-"last": 65.91999816894531,
+"last": 36.7400016784668,
 "fees": 0.7,
-"pnl": -40.24,
-"ret": -0.02677
+"pnl": -29.34,
+"ret": -0.0189
 },
 {
-"sym": "VOD",
-"shares": 103,
-"open": 14.8100004196167,
-"entry": 14.8056,
-"stop": 17.0264,
-"gap": 0.0407,
+"sym": "BHF",
+"shares": 55,
+"open": 27.770000457763672,
+"entry": 27.7617,
+"stop": 31.9259,
+"gap": 0.0518,
 "status": "cl\u00f4ture",
-"exit": 14.7794,
+"exit": 29.5088,
 "exit_time": "15:55",
-"last": 14.774999618530273,
-"fees": 1.03,
-"pnl": 1.67,
-"ret": 0.00177
+"last": 29.5,
+"fees": 0.7,
+"pnl": -96.79,
+"ret": -0.06293
+},
+{
+"sym": "OGE",
+"shares": 30,
+"open": 49.93000030517578,
+"entry": 49.915,
+"stop": 57.4023,
+"gap": 0.0488,
+"status": "cl\u00f4ture",
+"exit": 49.8349,
+"exit_time": "15:55",
+"last": 49.81999969482422,
+"fees": 0.7,
+"pnl": 1.7,
+"ret": 0.0016
+},
+{
+"sym": "CSGP",
+"shares": 46,
+"open": 32.900001525878906,
+"entry": 32.8901,
+"stop": 37.8237,
+"gap": 0.0439,
+"status": "cl\u00f4ture",
+"exit": 31.1493,
+"exit_time": "15:55",
+"last": 31.139999389648438,
+"fees": 0.7,
+"pnl": 79.38,
+"ret": 0.05293
+},
+{
+"sym": "SKYD",
+"shares": 210,
+"open": 7.329999923706055,
+"entry": 7.3278,
+"stop": 8.427,
+"gap": 0.0424,
+"status": "cl\u00f4ture",
+"exit": 7.7323,
+"exit_time": "15:55",
+"last": 7.730000019073486,
+"fees": 2.1,
+"pnl": -87.05,
+"ret": -0.0552
+},
+{
+"sym": "PURR",
+"shares": 212,
+"open": 7.25,
+"entry": 7.2478,
+"stop": 8.335,
+"gap": 0.04,
+"status": "cl\u00f4ture",
+"exit": 7.4022,
+"exit_time": "15:55",
+"last": 7.400000095367432,
+"fees": 2.12,
+"pnl": -34.85,
+"ret": -0.0213
+},
+{
+"sym": "CELH",
+"shares": 42,
+"open": 36.709999084472656,
+"entry": 36.699,
+"stop": 42.2038,
+"gap": 0.0398,
+"status": "cl\u00f4ture",
+"exit": 34.5404,
+"exit_time": "15:55",
+"last": 34.529998779296875,
+"fees": 0.7,
+"pnl": 89.96,
+"ret": 0.05882
+},
+{
+"sym": "ENS",
+"shares": 11,
+"open": 134.1199951171875,
+"entry": 134.0798,
+"stop": 154.1917,
+"gap": 0.0379,
+"status": "cl\u00f4ture",
+"exit": 129.6689,
+"exit_time": "15:55",
+"last": 129.6300048828125,
+"fees": 0.7,
+"pnl": 47.82,
+"ret": 0.0329
+},
+{
+"sym": "RKLB",
+"shares": 26,
+"open": 58.0,
+"entry": 57.9826,
+"stop": 66.68,
+"gap": 0.0351,
+"status": "cl\u00f4ture",
+"exit": 56.9171,
+"exit_time": "15:55",
+"last": 56.900001525878906,
+"fees": 0.7,
+"pnl": 27.0,
+"ret": 0.01838
+},
+{
+"sym": "PFG",
+"shares": 17,
+"open": 90.5,
+"entry": 90.4729,
+"stop": 104.0438,
+"gap": 0.0347,
+"status": "cl\u00f4ture",
+"exit": 94.1883,
+"exit_time": "15:55",
+"last": 94.16000366210938,
+"fees": 0.7,
+"pnl": -63.86,
+"ret": -0.04107
+},
+{
+"sym": "OTIS",
+"shares": 21,
+"open": 71.47000122070312,
+"entry": 71.4486,
+"stop": 82.1658,
+"gap": 0.0331,
+"status": "cl\u00f4ture",
+"exit": 69.8409,
+"exit_time": "15:55",
+"last": 69.81999969482422,
+"fees": 0.7,
+"pnl": 33.06,
+"ret": 0.0225
 }
 ],
 "skipped": [],
 "selection": {
-"scanned": 1705,
-"candidates": 43,
+"scanned": 1716,
+"candidates": 22,
 "picked": [
 {
-"sym": "CORT",
-"gap": 0.1007,
-"prev_close": 69.05000305175781,
-"dvol20": 66746766,
+"sym": "LIND",
+"gap": 0.189,
+"prev_close": 40.369998931884766,
+"dvol20": 110421112,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "ORKA",
+"gap": 0.0928,
+"prev_close": 94.06999969482422,
+"dvol20": 114596054,
 "pre_volume": 0,
 "themes": [
+"r\u00e9sultats",
 "sant\u00e9/FDA"
 ],
 "news": [
 {
-"t": "2026-12-11T13:53+00:00",
-"title": "Corcept stock surges 30% following FDA review extension for Relacorilant",
-"link": "https://finance.yahoo.com/markets/stocks/articles/corcept-stock-surges-30-following-135320590.html?.tsrc=rss",
+"t": "2026-12-14T13:14+00:00",
+"title": "Oruka Therapeutics shares jump 16% on breakthrough one-year psoriasis data",
+"link": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-shares-jump-16-131447003.html?.tsrc=rss",
 "tags": [
+"r\u00e9sultats",
 "sant\u00e9/FDA"
 ]
 },
 {
-"t": "2026-12-11T13:42+00:00",
-"title": "Corcept Therapeutics Shares Rise 30% as FDA Extends Relacorilant Review Deadline to March 2027",
-"link": "https://investorshub.advfn.com/market-news/article/41699/corcept-therapeutics-shares-rise-30-as-fda-extends-relacorilant-review-deadline-to-march-2027?.tsrc=rss",
+"t": "2026-12-14T12:00+00:00",
+"title": "Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration",
+"link": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-positive-week-120000319.html?.tsrc=rss",
 "tags": [
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-11T13:00+00:00",
-"title": "Corcept Receives Extension of FDA Review Period for Its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism",
-"link": "https://finance.yahoo.com/healthcare/articles/corcept-receives-extension-fda-review-130000819.html?.tsrc=rss",
-"tags": [
+"r\u00e9sultats",
 "sant\u00e9/FDA"
 ]
 }
 ]
 },
 {
-"sym": "BXDC",
-"gap": 0.0826,
-"prev_close": 15.010000228881836,
-"dvol20": 55329340,
+"sym": "LEGN",
+"gap": 0.0832,
+"prev_close": 16.790000915527344,
+"dvol20": 50031534,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "RY",
-"gap": 0.0574,
-"prev_close": 181.1699981689453,
-"dvol20": 197728725,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "AAL",
-"gap": 0.0563,
-"prev_close": 11.819999694824219,
-"dvol20": 768202528,
+"sym": "ACM",
+"gap": 0.0831,
+"prev_close": 81.25,
+"dvol20": 149900366,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-11T13:26+00:00",
-"title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
-"link": "https://investorshub.advfn.com/market-news/article/41695/us-airline-shares-rise-as-brent-and-wti-crude-prices-fall-more-than-5-amid-middle-east-developments?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-11T12:55+00:00",
-"title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
-"link": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-11T11:15+00:00",
-"title": "Is American Airlines Stock A Buy As Fuel Bites?",
-"link": "https://www.trefis.com/stock/aal/articles/634004/is-american-airlines-stock-a-buy-as-fuel-bites/2026-12-11?.tsrc=rss",
+"t": "2026-12-14T11:55+00:00",
+"title": "AECOM to provide strategic advisory services to support supply chain and procurement modernization for the UK Department for Work and Pensions\u2019 estate",
+"link": "https://finance.yahoo.com/real-estate/articles/aecom-strategic-advisory-services-support-115500986.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "IDXX",
-"gap": 0.0557,
-"prev_close": 707.5900268554688,
-"dvol20": 349793109,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "UAL",
-"gap": 0.0532,
-"prev_close": 102.1500015258789,
-"dvol20": 466216464,
+"sym": "LNC",
+"gap": 0.0812,
+"prev_close": 34.220001220703125,
+"dvol20": 76549089,
 "pre_volume": 0,
 "themes": [
-"capital"
-],
-"news": [
-{
-"t": "2026-12-11T13:26+00:00",
-"title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
-"link": "https://investorshub.advfn.com/market-news/article/41695/us-airline-shares-rise-as-brent-and-wti-crude-prices-fall-more-than-5-amid-middle-east-developments?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-11T13:00+00:00",
-"title": "United Offers One-of-a-Kind Trip to Sapporo, Japan to Visit the 'Somebody Feed Phil' Set & Eat with Host Phil Rosenthal",
-"link": "https://finance.yahoo.com/media-advertising/articles/united-offers-one-kind-trip-130000415.html?.tsrc=rss",
-"tags": [
-"capital"
-]
-},
-{
-"t": "2026-12-11T12:55+00:00",
-"title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
-"link": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "GFI",
-"gap": 0.0496,
-"prev_close": 37.310001373291016,
-"dvol20": 126566201,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CIFR",
-"gap": 0.0501,
-"prev_close": 7.380000114440918,
-"dvol20": 320920103,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-11T14:18+00:00",
-"title": "TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: \"Don't Put Me in the NeoCloud ETF\"",
-"link": "https://www.tikr.com/blog/terawulf-is-down-19-in-a-month-its-ceo-pushes-back-dont-put-me-in-the-neocloud-etf?ref=yahoofinance&tlnk=yf-261211-858mrg6p&.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "ALK",
-"gap": 0.0496,
-"prev_close": 35.060001373291016,
-"dvol20": 104975106,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-11T13:30+00:00",
-"title": "Wall Street Bulls Look Optimistic About Alaska Air (ALK): Should You Buy?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003003.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-10T22:00+00:00",
-"title": "Alaska Air Group (ALK) Stock Moves -1.96%: What You Should Know",
-"link": "https://finance.yahoo.com/markets/stocks/articles/alaska-air-group-alk-stock-220002896.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "NRG",
-"gap": 0.0486,
-"prev_close": 98.2300033569336,
-"dvol20": 324074147,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-11T13:00+00:00",
-"title": "NRG Energy, Inc. (NRG) Is a Trending Stock: Facts to Know Before Betting on It",
-"link": "https://finance.yahoo.com/markets/stocks/articles/nrg-energy-inc-nrg-trending-130002866.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "DUOL",
-"gap": 0.0451,
-"prev_close": 157.58999633789062,
-"dvol20": 163251810,
-"pre_volume": 0,
-"themes": [
-"analyste"
-],
-"news": [
-{
-"t": "2026-12-11T12:51+00:00",
-"title": "These are JPMorgan\u2019s top internet picks for 2027",
-"link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-picks-2027-125142320.html?.tsrc=rss",
-"tags": [
-"analyste"
-]
-},
-{
-"t": "2026-12-11T12:27+00:00",
-"title": "Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds",
-"link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "LUV",
-"gap": 0.043,
-"prev_close": 40.939998626708984,
-"dvol20": 207574923,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-11T13:26+00:00",
-"title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
-"link": "https://investorshub.advfn.com/market-news/article/41695/us-airline-shares-rise-as-brent-and-wti-crude-prices-fall-more-than-5-amid-middle-east-developments?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-11T12:55+00:00",
-"title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
-"link": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-10T22:08+00:00",
-"title": "Dave & Buster\u2019s taps Southwest alum Reid Grandle as CFO",
-"link": "https://www.cfodive.com/news/dave-busters-taps-southwest-alum-reid-grandle-cfo-compensation/877041/?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "DAL",
-"gap": 0.0423,
-"prev_close": 80.16000366210938,
-"dvol20": 410192565,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-11T13:26+00:00",
-"title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
-"link": "https://investorshub.advfn.com/market-news/article/41695/us-airline-shares-rise-as-brent-and-wti-crude-prices-fall-more-than-5-amid-middle-east-developments?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-11T12:55+00:00",
-"title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
-"link": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-10T21:50+00:00",
-"title": "Delta Air Lines (DAL) Stock Moves -2.45%: What You Should Know",
-"link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-stock-215004398.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "BIDU",
-"gap": 0.0408,
-"prev_close": 61.56999969482422,
-"dvol20": 199801734,
-"pre_volume": 0,
-"themes": [
-"capital",
+"analyste",
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-11T10:17+00:00",
-"title": "Baidu (BIDU) Stock May Be Reasonable Despite Its First Cash Dividend",
-"link": "https://finance.yahoo.com/markets/stocks/articles/baidu-bidu-stock-may-reasonable-101703919.html?.tsrc=rss",
+"t": "2026-12-14T12:00+00:00",
+"title": "Lincoln Financial Announces Max Brod\u00e9n as Next Chief Financial Officer",
+"link": "https://finance.yahoo.com/markets/stocks/articles/lincoln-financial-announces-max-brod-120000291.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-13T20:05+00:00",
+"title": "Lincoln National Fell While Profit Rose",
+"link": "https://finance.yahoo.com/markets/stocks/articles/lincoln-national-fell-while-profit-200500254.html?.tsrc=rss",
 "tags": [
 "r\u00e9sultats",
-"capital"
+"analyste"
 ]
 }
 ]
 },
 {
-"sym": "VOD",
-"gap": 0.0407,
-"prev_close": 14.25,
-"dvol20": 64979156,
+"sym": "BHF",
+"gap": 0.0518,
+"prev_close": 26.834999084472656,
+"dvol20": 69545581,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-11T13:50+00:00",
-"title": "SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best.",
-"link": "https://www.fool.com/investing/2026/12/11/spacex-tesla-didn-t-merge-history-probably-for-the-best/?.tsrc=rss",
+"t": "2026-12-14T07:00+00:00",
+"title": "Aegon appoints Edward Spehar as Chief Financial Officer",
+"link": "https://finance.yahoo.com/markets/stocks/articles/aegon-appoints-edward-spehar-chief-070000349.html?.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-12-11T07:00+00:00",
-"title": "Atlas Investissement Bis, an affiliate of Vega, enters into Vodafone cash-settled options transactions",
-"link": "https://finance.yahoo.com/markets/options/articles/atlas-investissement-bis-affiliate-vega-070000431.html?.tsrc=rss",
+"t": "2026-12-14T06:59+00:00",
+"title": "Brighthouse Financial Announces CFO Transition and Provides Update on Ongoing Sale Process",
+"link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-announces-cfo-transition-065900097.html?.tsrc=rss",
 "tags": []
+}
+]
+},
+{
+"sym": "OGE",
+"gap": 0.0488,
+"prev_close": 49.58000183105469,
+"dvol20": 98230080,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "CSGP",
+"gap": 0.0439,
+"prev_close": 32.58000183105469,
+"dvol20": 151976646,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "SKYD",
+"gap": 0.0424,
+"prev_close": 7.059999942779541,
+"dvol20": 98246784,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "PURR",
+"gap": 0.04,
+"prev_close": 7.0,
+"dvol20": 103617570,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "CELH",
+"gap": 0.0398,
+"prev_close": 35.40999984741211,
+"dvol20": 227151092,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "ENS",
+"gap": 0.0379,
+"prev_close": 132.6699981689453,
+"dvol20": 79980113,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "RKLB",
+"gap": 0.0351,
+"prev_close": 55.84000015258789,
+"dvol20": 758979690,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-14T14:02+00:00",
+"title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
+"link": "https://finance.yahoo.com/technology/articles/mission-success-rocket-lab-launches-140200685.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-14T13:52+00:00",
+"title": "Can RKLB's HASTE Mission Expand Its Missile Defense Launch Business?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/rklbs-haste-mission-expand-missile-135200813.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-14T13:45+00:00",
+"title": "One Shift Behind Rocket Lab\u2019s $100 Target in 2027",
+"link": "https://247wallst.com/investing/2026/12/14/one-shift-behind-rocket-labs-100-target-in-2027/?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "PFG",
+"gap": 0.0347,
+"prev_close": 89.63999938964844,
+"dvol20": 146349488,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-14T14:06+00:00",
+"title": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow",
+"link": "https://finance.yahoo.com/markets/stocks/articles/principal-shares-rebound-cyber-outage-140610951.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-14T13:37+00:00",
+"title": "Kodak stock jumps 13% as cyberattack fears give new life to an old technology",
+"link": "https://finance.yahoo.com/markets/stocks/articles/kodak-stock-jumps-13-cyberattack-133742624.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-14T13:36+00:00",
+"title": "Company News for Dec 14, 2026",
+"link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-14-2026-133600903.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "OTIS",
+"gap": 0.0331,
+"prev_close": 70.94999694824219,
+"dvol20": 243366922,
+"pre_volume": 0,
+"themes": [
+"capital"
+],
+"news": [
+{
+"t": "2026-12-14T12:17+00:00",
+"title": "Allegion Has Raised Its Dividend 588% Since 2014. These 3 Building Systems Stocks Keep Paying More",
+"link": "https://247wallst.com/investing/2026/12/14/allegion-has-raised-its-dividend-588-since-2014-these-3-building-systems-stocks-keep-paying-more/?.tsrc=rss",
+"tags": [
+"capital"
+]
 }
 ]
 }
 ],
 "rejected": [
 {
-"sym": "LI",
-"gap": 0.0577934651188905,
-"why": "liquidit\u00e9 44 M$/j < 50 M$"
+"sym": "PRM",
+"gap": 0.06548672566371683,
+"why": "liquidit\u00e9 33 M$/j < 50 M$"
 },
 {
-"sym": "RYAAY",
-"gap": 0.05283998433281112,
-"why": "liquidit\u00e9 48 M$/j < 50 M$"
-},
-{
-"sym": "ACAD",
-"gap": 0.05283712377814487,
-"why": "liquidit\u00e9 32 M$/j < 50 M$"
-},
-{
-"sym": "PACS",
-"gap": 0.04241917499839998,
-"why": "liquidit\u00e9 34 M$/j < 50 M$"
-},
-{
-"sym": "LTM",
-"gap": 0.04632094777750684,
-"why": "liquidit\u00e9 32 M$/j < 50 M$"
+"sym": "ADMA",
+"gap": 0.04237909261478667,
+"why": "liquidit\u00e9 39 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"CORT",
-0.10081
+"LIND",
+0.189
 ],
 [
-"BXDC",
-0.08189
+"ORKA",
+0.0928
 ],
 [
-"LI",
-0.06028
+"LEGN",
+0.08353
 ],
 [
-"RY",
-0.05716
+"ACM",
+0.08288
 ],
 [
-"AAL",
-0.05633
+"LNC",
+0.08124
 ],
 [
-"IDXX",
-0.05552
+"PRM",
+0.06586
 ],
 [
-"RYAAY",
-0.0536
+"BHF",
+0.05141
 ],
 [
-"UAL",
-0.05305
+"OGE",
+0.04818
 ],
 [
-"ACAD",
-0.05284
+"CSGP",
+0.04421
 ],
 [
-"GFI",
-0.04987
+"SKYD",
+0.04386
 ],
 [
-"CIFR",
-0.04942
+"ADMA",
+0.04321
 ],
 [
-"ALK",
-0.04933
+"PURR",
+0.04074
 ],
 [
-"NRG",
-0.04835
+"CELH",
+0.04011
 ],
 [
-"DUOL",
-0.04512
+"ENS",
+0.0376
 ],
 [
-"LUV",
-0.04261
+"RKLB",
+0.03538
 ],
 [
-"PACS",
-0.04242
+"PFG",
+0.0351
 ],
 [
-"DAL",
-0.04207
+"OTIS",
+0.03298
 ],
 [
-"LTM",
-0.04162
-],
-[
-"BIDU",
-0.04127
+"DNLI",
+0.03251
 ],
 [
 "VOD",
-0.04107
+0.03147
 ],
 [
-"APP",
-0.04066
-],
-[
-"NCLH",
-0.04054
-],
-[
-"SITM",
-0.04036
-],
-[
-"NET",
-0.04015
-],
-[
-"RCL",
-0.03688
+"COHR",
+0.03066
 ],
 [
 "RBLX",
-0.03614
+0.03024
 ],
 [
-"SA",
-0.036
-],
-[
-"HYMC",
-0.03495
-],
-[
-"CCL",
-0.03471
-],
-[
-"AU",
-0.03416
-],
-[
-"CEG",
-0.03394
-],
-[
-"JD",
-0.03372
-],
-[
-"LMND",
-0.03366
-],
-[
-"HMY",
-0.03253
-],
-[
-"OR",
-0.03249
-],
-[
-"WHR",
-0.03246
-],
-[
-"SNN",
-0.03246
-],
-[
-"GLXY",
-0.03181
-],
-[
-"SNDX",
-0.03105
-],
-[
-"BKV",
-0.03097
-],
-[
-"ABNB",
-0.03094
-],
-[
-"MU",
-0.03044
-],
-[
-"VST",
-0.03016
+"PBF",
+0.03001
 ]
 ],
-"selected_at": "2026-12-12T05:32:27+00:00",
-"fetched": 1705
+"selected_at": "2026-12-15T09:50:35+00:00",
+"fetched": 1716
 },
-"pnl": 32.14
+"pnl": 31.03
 },
 "backtest": {
 "samples": {
@@ -3792,11 +3643,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 11,
-"live_rows": 455,
+"sessions": 12,
+"live_rows": 477,
 "model_rows": 34476,
 "last_train": "2026-12-11",
-"since_change": 11,
+"since_change": 12,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3806,50 +3657,50 @@
 "journal": [],
 "board": [
 {
-"name": "N10_stop15_gap3_liq50",
-"live_ret": -0.05133411954182732,
-"hist_cagr": 0.5535713975835819,
-"hist_sharpe": 1.2834311040113835
-},
-{
-"name": "N10_stop25_gap3_liq50",
-"live_ret": -0.05205189163574875,
-"hist_cagr": 0.6654737114512672,
-"hist_sharpe": 1.4096240298101983
-},
-{
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.0564815423583831,
+"live_ret": -0.05128927029212993,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.05938237825215997,
+"live_ret": -0.054206069762515297,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
+"name": "N10_stop15_gap3_liq50",
+"live_ret": -0.05767356081793018,
+"hist_cagr": 0.5535713975835819,
+"hist_sharpe": 1.2834311040113835
+},
+{
+"name": "N10_stop25_gap3_liq50",
+"live_ret": -0.05838653641380864,
+"hist_cagr": 0.6654737114512672,
+"hist_sharpe": 1.4096240298101983
+},
+{
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.06214048912437775,
+"live_ret": -0.06072101550913522,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.0626310729525692,
+"live_ret": -0.061212341848110086,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N15_stop15_gap3_liq50+mod\u00e8le",
-"live_ret": -0.06803803452784707,
+"live_ret": -0.06356037853289431,
 "hist_cagr": 0.4173768673508005,
 "hist_sharpe": 1.3085125738995236
 },
 {
 "name": "N20_stop15_gap3_liq50",
-"live_ret": -0.0700873499170298,
+"live_ret": -0.06463864635074235,
 "hist_cagr": 0.3419440098413451,
 "hist_sharpe": 1.1196478052144387
 }
