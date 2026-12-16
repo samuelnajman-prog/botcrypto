@@ -8027,6 +8027,876 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-16": {
+   "selection": {
+    "scanned": 1716,
+    "candidates": 142,
+    "picked": [
+     {
+      "sym": "XENE",
+      "gap": 0.2823,
+      "prev_close": 42.33000183105469,
+      "dvol20": 54132745,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats",
+       "sant\u00e9/FDA"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T13:34+00:00",
+        "title": "Why Is Xenon Pharmaceuticals Stock Surging Today?",
+        "link": "https://investorshub.advfn.com/market-news/article/41968/why-is-xenon-pharmaceuticals-stock-surging-today?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-16T13:08+00:00",
+        "title": "Xenon shares jump 20% after positive phase 3 depression trial results",
+        "link": "https://finance.yahoo.com/healthcare/articles/xenon-shares-jump-20-positive-130803522.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-16T12:00+00:00",
+        "title": "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder",
+        "link": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html?.tsrc=rss",
+        "tags": [
+         "sant\u00e9/FDA"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "JBL",
+      "gap": 0.2024,
+      "prev_close": 237.55999755859375,
+      "dvol20": 281098477,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "ALKS",
+      "gap": 0.1444,
+      "prev_close": 53.38999938964844,
+      "dvol20": 91018595,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats",
+       "sant\u00e9/FDA"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T13:36+00:00",
+        "title": "Why Is Alkermes Stock Surging Today?",
+        "link": "https://investorshub.advfn.com/market-news/article/41972/why-is-alkermes-stock-surging-today?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-16T13:22+00:00",
+        "title": "Alkermes shares climb 12% on positive phase 2 sleep disorder trial results",
+        "link": "https://finance.yahoo.com/healthcare/articles/alkermes-shares-climb-12-positive-132229588.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       },
+       {
+        "t": "2026-12-16T12:00+00:00",
+        "title": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia",
+        "link": "https://finance.yahoo.com/healthcare/articles/alkermes-announces-positive-topline-results-120000546.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "sant\u00e9/FDA"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "FRVO",
+      "gap": 0.1007,
+      "prev_close": 13.5,
+      "dvol20": 85270390,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-16T14:01+00:00",
+        "title": "Fervo Energy Secures $4.8 Billion Conditional Commitment from the U.S. Department of Energy to Fund 1 GW Expansion at Cape Station",
+        "link": "https://finance.yahoo.com/energy/articles/fervo-energy-secures-4-8-140100737.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "FLEX",
+      "gap": 0.0936,
+      "prev_close": 74.68000030517578,
+      "dvol20": 347738294,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-16T12:17+00:00",
+        "title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-16T12:11+00:00",
+        "title": "Airbus Stock Leads A Search For Developed Market Exporters In A Stronger Dollar",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/airbus-stock-leads-search-developed-121154183.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "CBRS",
+      "gap": 0.0884,
+      "prev_close": 108.97000122070312,
+      "dvol20": 1177357736,
+      "pre_volume": 0,
+      "themes": [
+       "contrat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T14:10+00:00",
+        "title": "Cerebras Systems (CBRS) Stock Jumped, What Is Behind The Latest Attention?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-jumped-141006330.html?.tsrc=rss",
+        "tags": [
+         "contrat"
+        ]
+       },
+       {
+        "t": "2026-12-16T13:41+00:00",
+        "title": "Cerebras Wins a Positive Call After Three Hyperscaler Deals",
+        "link": "https://finance.yahoo.com/technology/ai/articles/cerebras-wins-positive-call-three-134117052.html?.tsrc=rss",
+        "tags": [
+         "contrat"
+        ]
+       },
+       {
+        "t": "2026-12-16T13:21+00:00",
+        "title": "What Would More Data Center Delays Cost Cerebras Stock?",
+        "link": "https://www.trefis.com/stock/cbrs/articles/635352/what-would-more-data-center-delays-cost-cerebras-stock/2026-12-16?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "AEHR",
+      "gap": 0.086,
+      "prev_close": 43.36000061035156,
+      "dvol20": 98467957,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "STM",
+      "gap": 0.0851,
+      "prev_close": 39.959999084472656,
+      "dvol20": 418444500,
+      "pre_volume": 0,
+      "themes": [
+       "contrat"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T13:28+00:00",
+        "title": "STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal",
+        "link": "https://finance.yahoo.com/technology/ai/articles/stmicroelectronics-wins-multibillion-dollar-amazon-132834417.html?.tsrc=rss",
+        "tags": [
+         "contrat"
+        ]
+       },
+       {
+        "t": "2026-12-16T12:59+00:00",
+        "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+        "link": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-16T12:41+00:00",
+        "title": "The Stock Market Faces an Uphill Battle to Save a Lost Year",
+        "link": "https://finance.yahoo.com/m/ef0a88fe-8afa-379b-b8d9-0089589fe39d/the-stock-market-faces-an.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "TTMI",
+      "gap": 0.0809,
+      "prev_close": 59.099998474121094,
+      "dvol20": 211470463,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "MXL",
+      "gap": 0.0806,
+      "prev_close": 43.06999969482422,
+      "dvol20": 90614169,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "CLS",
+      "gap": 0.0759,
+      "prev_close": 203.4199981689453,
+      "dvol20": 617674182,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T12:17+00:00",
+        "title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-16T11:35+00:00",
+        "title": "Super Micro\u2019s Quarterly Revenue Nearly Quadrupled. Its Stock Is Down 28% in 2026: Dead Money, or Due for a Bounce?",
+        "link": "https://www.tikr.com/blog/super-micros-quarterly-revenue-nearly-quadrupled-its-stock-is-down-28-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-gvwfp9c8&.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "SANM",
+      "gap": 0.0741,
+      "prev_close": 160.66000366210938,
+      "dvol20": 132661464,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "WOLF",
+      "gap": 0.0711,
+      "prev_close": 20.399999618530273,
+      "dvol20": 50547294,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "SMTC",
+      "gap": 0.0728,
+      "prev_close": 107.16000366210938,
+      "dvol20": 260138481,
+      "pre_volume": 0,
+      "themes": [
+       "analyste"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T13:00+00:00",
+        "title": "Semtech Connects the Physical World to AI at CES 2027",
+        "link": "https://finance.yahoo.com/technology/ai/articles/semtech-connects-physical-world-ai-130000742.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-16T00:16+00:00",
+        "title": "3 AI Data Center Stocks Retail Investors Are Watching Right Now",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-data-center-stocks-001634748.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-15T18:47+00:00",
+        "title": "Semtech Stocks Rise 4.33% After Piper Sandler Starts Coverage at Overweight",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/semtech-stocks-rise-4-33-184753267.html?.tsrc=rss",
+        "tags": [
+         "analyste"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "ONTO",
+      "gap": 0.073,
+      "prev_close": 165.14999389648438,
+      "dvol20": 164625760,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-16T11:10+00:00",
+        "title": "3 Semiconductor Stocks to Watch After TSMC\u2019s $22.6b Texas Chip Campus Move",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-semiconductor-stocks-watch-tsmc-111048176.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "EXK",
+      "gap": 0.1493,
+      "prev_close": 6.699999809265137,
+      "dvol20": 53766587,
+      "pre_volume": 0,
+      "themes": [
+       "rachat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-16T14:09+00:00",
+        "title": "Why ETFs Could Make Sense For First Majestic Silver Fans",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/why-etfs-could-sense-first-140944165.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-16T13:49+00:00",
+        "title": "First Majestic Silver to acquire Endeavour Silver in a deal worth US$2.6 billion",
+        "link": "https://financialpost.com/mining/first-majestic-silver-endeavour-silver-26-billion/?.tsrc=rss",
+        "tags": [
+         "rachat"
+        ]
+       },
+       {
+        "t": "2026-12-16T13:39+00:00",
+        "title": "Why Is First Majestic Silver Stock Sliding Today?",
+        "link": "https://investorshub.advfn.com/market-news/article/41978/why-is-first-majestic-silver-stock-sliding-today?.tsrc=rss",
+        "tags": []
+       }
+      ],
+      "why": "annonce de rachat / fusion : pas de reflux attendu"
+     },
+     {
+      "sym": "ICHR",
+      "gap": 0.08962652271725013,
+      "why": "liquidit\u00e9 37 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "XENE",
+      0.2817
+     ],
+     [
+      "JBL",
+      0.20112
+     ],
+     [
+      "EXK",
+      0.14925
+     ],
+     [
+      "ALKS",
+      0.14441
+     ],
+     [
+      "FRVO",
+      0.09911
+     ],
+     [
+      "FLEX",
+      0.09404
+     ],
+     [
+      "ICHR",
+      0.09094
+     ],
+     [
+      "CBRS",
+      0.08787
+     ],
+     [
+      "AEHR",
+      0.08602
+     ],
+     [
+      "STM",
+      0.08481
+     ],
+     [
+      "TTMI",
+      0.08088
+     ],
+     [
+      "MXL",
+      0.07981
+     ],
+     [
+      "CLS",
+      0.07606
+     ],
+     [
+      "SANM",
+      0.07344
+     ],
+     [
+      "WOLF",
+      0.07266
+     ],
+     [
+      "SMTC",
+      0.07249
+     ],
+     [
+      "ONTO",
+      0.07244
+     ],
+     [
+      "FORM",
+      0.0724
+     ],
+     [
+      "GRAL",
+      0.07118
+     ],
+     [
+      "ALAB",
+      0.07104
+     ],
+     [
+      "PENG",
+      0.07024
+     ],
+     [
+      "ARM",
+      0.06924
+     ],
+     [
+      "SITM",
+      0.06902
+     ],
+     [
+      "STX",
+      0.06826
+     ],
+     [
+      "CRDO",
+      0.06821
+     ],
+     [
+      "AMD",
+      0.068
+     ],
+     [
+      "KLAC",
+      0.06782
+     ],
+     [
+      "TSEM",
+      0.06724
+     ],
+     [
+      "ACMR",
+      0.06619
+     ],
+     [
+      "AMKR",
+      0.06417
+     ],
+     [
+      "UCTT",
+      0.06333
+     ],
+     [
+      "ASX",
+      0.06158
+     ],
+     [
+      "AXTI",
+      0.06157
+     ],
+     [
+      "MU",
+      0.06153
+     ],
+     [
+      "VICR",
+      0.06134
+     ],
+     [
+      "SHAZ",
+      0.06025
+     ],
+     [
+      "WDC",
+      0.05998
+     ],
+     [
+      "CRWV",
+      0.05939
+     ],
+     [
+      "LRCX",
+      0.05927
+     ],
+     [
+      "VIAV",
+      0.05901
+     ],
+     [
+      "CIEN",
+      0.05764
+     ],
+     [
+      "TER",
+      0.05723
+     ],
+     [
+      "AAOI",
+      0.05708
+     ],
+     [
+      "FCEL",
+      0.05692
+     ],
+     [
+      "CRTO",
+      0.05682
+     ],
+     [
+      "INSW",
+      0.05667
+     ],
+     [
+      "AMAT",
+      0.05605
+     ],
+     [
+      "SKHY",
+      0.05577
+     ],
+     [
+      "UMC",
+      0.05569
+     ],
+     [
+      "NVTS",
+      0.05468
+     ],
+     [
+      "ALGM",
+      0.05408
+     ],
+     [
+      "APLD",
+      0.05329
+     ],
+     [
+      "FN",
+      0.05324
+     ],
+     [
+      "MPWR",
+      0.05303
+     ],
+     [
+      "OUST",
+      0.053
+     ],
+     [
+      "BKV",
+      0.05283
+     ],
+     [
+      "ON",
+      0.05281
+     ],
+     [
+      "MRVL",
+      0.0527
+     ],
+     [
+      "DOCN",
+      0.05206
+     ],
+     [
+      "ACLS",
+      0.05131
+     ],
+     [
+      "COHU",
+      0.05117
+     ],
+     [
+      "LSCC",
+      0.04937
+     ],
+     [
+      "VSH",
+      0.04857
+     ],
+     [
+      "SIMO",
+      0.04847
+     ],
+     [
+      "INTC",
+      0.04845
+     ],
+     [
+      "P",
+      0.04811
+     ],
+     [
+      "CAMT",
+      0.04807
+     ],
+     [
+      "COHR",
+      0.04799
+     ],
+     [
+      "ADI",
+      0.04793
+     ],
+     [
+      "NVMI",
+      0.04749
+     ],
+     [
+      "BE",
+      0.04734
+     ],
+     [
+      "IREN",
+      0.04722
+     ],
+     [
+      "FLNC",
+      0.04647
+     ],
+     [
+      "RMBS",
+      0.04629
+     ],
+     [
+      "WULF",
+      0.04627
+     ],
+     [
+      "XE",
+      0.04624
+     ],
+     [
+      "ENTG",
+      0.04622
+     ],
+     [
+      "SNDK",
+      0.04621
+     ],
+     [
+      "MKSI",
+      0.04617
+     ],
+     [
+      "ABSI",
+      0.04582
+     ]
+    ],
+    "selected_at": "2026-12-16T20:55:02+00:00",
+    "fetched": 1716
+   },
+   "positions": {
+    "XENE": {
+     "shares": 28,
+     "open": 53.45000076293945,
+     "entry": 53.434,
+     "stop": 61.4491,
+     "gap": 0.2823,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 52.779998779296875,
+     "fees": 0.35
+    },
+    "JBL": {
+     "shares": 5,
+     "open": 287.0799865722656,
+     "entry": 286.9939,
+     "stop": 330.0429,
+     "gap": 0.2024,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 285.9949951171875,
+     "fees": 0.35
+    },
+    "ALKS": {
+     "shares": 25,
+     "open": 61.0,
+     "entry": 60.9817,
+     "stop": 70.129,
+     "gap": 0.1444,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 68.19000244140625,
+     "fees": 0.35
+    },
+    "FRVO": {
+     "shares": 103,
+     "open": 14.789999961853027,
+     "entry": 14.7856,
+     "stop": 17.0034,
+     "gap": 0.1007,
+     "status": "stop",
+     "exit": 17.0085,
+     "exit_time": "14:40",
+     "last": 16.594999313354492,
+     "fees": 1.03
+    },
+    "FLEX": {
+     "shares": 18,
+     "open": 81.69000244140625,
+     "entry": 81.6655,
+     "stop": 93.9153,
+     "gap": 0.0936,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 81.4800033569336,
+     "fees": 0.35
+    },
+    "CBRS": {
+     "shares": 12,
+     "open": 118.19999694824219,
+     "entry": 118.1645,
+     "stop": 135.8892,
+     "gap": 0.0884,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 128.4149932861328,
+     "fees": 0.35
+    },
+    "AEHR": {
+     "shares": 32,
+     "open": 46.81999969482422,
+     "entry": 46.806,
+     "stop": 53.8268,
+     "gap": 0.086,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 48.72999954223633,
+     "fees": 0.35
+    },
+    "STM": {
+     "shares": 35,
+     "open": 43.09000015258789,
+     "entry": 43.0771,
+     "stop": 49.5386,
+     "gap": 0.0851,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 44.15999984741211,
+     "fees": 0.35
+    },
+    "TTMI": {
+     "shares": 24,
+     "open": 63.25,
+     "entry": 63.231,
+     "stop": 72.7157,
+     "gap": 0.0809,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 66.24500274658203,
+     "fees": 0.35
+    },
+    "MXL": {
+     "shares": 32,
+     "open": 46.5,
+     "entry": 46.486,
+     "stop": 53.459,
+     "gap": 0.0806,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 48.564998626708984,
+     "fees": 0.35
+    },
+    "CLS": {
+     "shares": 6,
+     "open": 219.52999877929688,
+     "entry": 219.4641,
+     "stop": 252.3838,
+     "gap": 0.0759,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 229.7949981689453,
+     "fees": 0.35
+    },
+    "SANM": {
+     "shares": 8,
+     "open": 172.55999755859375,
+     "entry": 172.5082,
+     "stop": 198.3845,
+     "gap": 0.0741,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 173.24000549316406,
+     "fees": 0.35
+    },
+    "WOLF": {
+     "shares": 69,
+     "open": 22.100000381469727,
+     "entry": 22.0934,
+     "stop": 25.4074,
+     "gap": 0.0711,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 21.829999923706055,
+     "fees": 0.35
+    },
+    "SMTC": {
+     "shares": 13,
+     "open": 115.33999633789062,
+     "entry": 115.3054,
+     "stop": 132.6012,
+     "gap": 0.0728,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 116.0999984741211,
+     "fees": 0.35
+    },
+    "ONTO": {
+     "shares": 8,
+     "open": 175.3000030517578,
+     "entry": 175.2474,
+     "stop": 201.5345,
+     "gap": 0.073,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 176.83999633789062,
+     "fees": 0.35
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -8135,7 +9005,7 @@
    "stops": 0
   }
  ],
- "last_run": "2026-12-16T09:52:24+00:00",
+ "last_run": "2026-12-16T20:55:02+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 13,
