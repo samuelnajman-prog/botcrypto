@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T02:30:11+00:00",
+"updated": "2026-12-17T17:48:49+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -19,7 +19,7 @@
 },
 "capital": 25000.0,
 "equity": 22179.83,
-"equity_live": 22179.83,
+"equity_live": 21770.78,
 "history": [
 {
 "day": "2026-11-27",
@@ -135,532 +135,311 @@
 }
 ],
 "today": {
-"day": "2026-12-16",
-"closed": true,
+"day": "2026-12-17",
+"closed": false,
 "positions": [
 {
-"sym": "XENE",
-"shares": 28,
-"open": 53.45000076293945,
-"entry": 53.434,
-"stop": 61.4491,
-"gap": 0.2823,
-"status": "cl\u00f4ture",
-"exit": 52.8859,
-"exit_time": "15:55",
-"last": 52.869998931884766,
-"fees": 0.7,
-"pnl": 14.65,
-"ret": 0.01026
-},
-{
-"sym": "JBL",
-"shares": 5,
-"open": 287.0799865722656,
-"entry": 286.9939,
-"stop": 330.0429,
-"gap": 0.2024,
-"status": "cl\u00f4ture",
-"exit": 287.5162,
-"exit_time": "15:55",
-"last": 287.42999267578125,
-"fees": 0.7,
-"pnl": -3.31,
-"ret": -0.00182
-},
-{
-"sym": "ALKS",
-"shares": 25,
-"open": 61.0,
-"entry": 60.9817,
-"stop": 70.129,
-"gap": 0.1444,
-"status": "cl\u00f4ture",
-"exit": 67.9004,
-"exit_time": "15:55",
-"last": 67.87999725341797,
-"fees": 0.7,
-"pnl": -173.67,
-"ret": -0.11346
-},
-{
-"sym": "FRVO",
-"shares": 103,
-"open": 14.789999961853027,
-"entry": 14.7856,
-"stop": 17.0034,
-"gap": 0.1007,
-"status": "stop",
-"exit": 17.0085,
-"exit_time": "14:40",
-"last": 16.594999313354492,
-"fees": 1.03,
-"pnl": -229.99,
-"ret": -0.15034
-},
-{
-"sym": "FLEX",
-"shares": 18,
-"open": 81.69000244140625,
-"entry": 81.6655,
-"stop": 93.9153,
-"gap": 0.0936,
-"status": "cl\u00f4ture",
-"exit": 81.5945,
-"exit_time": "15:55",
-"last": 81.56999969482422,
-"fees": 0.7,
-"pnl": 0.58,
-"ret": 0.00087
-},
-{
-"sym": "CBRS",
-"shares": 12,
-"open": 118.19999694824219,
-"entry": 118.1645,
-"stop": 135.8892,
-"gap": 0.0884,
-"status": "cl\u00f4ture",
-"exit": 127.5983,
-"exit_time": "15:55",
-"last": 127.55999755859375,
-"fees": 0.7,
-"pnl": -113.91,
-"ret": -0.07984
-},
-{
-"sym": "AEHR",
-"shares": 32,
-"open": 46.81999969482422,
-"entry": 46.806,
-"stop": 53.8268,
-"gap": 0.086,
-"status": "cl\u00f4ture",
-"exit": 48.6046,
-"exit_time": "15:55",
-"last": 48.59000015258789,
-"fees": 0.7,
-"pnl": -58.26,
-"ret": -0.03843
-},
-{
-"sym": "STM",
-"shares": 35,
-"open": 43.09000015258789,
-"entry": 43.0771,
-"stop": 49.5386,
-"gap": 0.0851,
-"status": "cl\u00f4ture",
-"exit": 43.8331,
-"exit_time": "15:55",
-"last": 43.81999969482422,
-"fees": 0.7,
-"pnl": -27.16,
-"ret": -0.01755
-},
-{
-"sym": "TTMI",
-"shares": 24,
-"open": 63.25,
-"entry": 63.231,
-"stop": 72.7157,
-"gap": 0.0809,
-"status": "cl\u00f4ture",
-"exit": 66.2099,
-"exit_time": "15:55",
-"last": 66.19000244140625,
-"fees": 0.7,
-"pnl": -72.19,
-"ret": -0.04711
-},
-{
-"sym": "MXL",
-"shares": 32,
-"open": 46.5,
-"entry": 46.486,
-"stop": 53.459,
-"gap": 0.0806,
-"status": "cl\u00f4ture",
-"exit": 48.2345,
-"exit_time": "15:55",
-"last": 48.220001220703125,
-"fees": 0.7,
-"pnl": -56.65,
-"ret": -0.03761
-},
-{
-"sym": "CLS",
-"shares": 6,
-"open": 219.52999877929688,
-"entry": 219.4641,
-"stop": 252.3838,
-"gap": 0.0759,
-"status": "cl\u00f4ture",
-"exit": 230.049,
-"exit_time": "15:55",
-"last": 229.97999572753906,
-"fees": 0.7,
-"pnl": -64.21,
-"ret": -0.04823
-},
-{
-"sym": "SANM",
-"shares": 8,
-"open": 172.55999755859375,
-"entry": 172.5082,
-"stop": 198.3845,
-"gap": 0.0741,
-"status": "cl\u00f4ture",
-"exit": 172.5718,
-"exit_time": "15:55",
-"last": 172.52000427246094,
-"fees": 0.7,
-"pnl": -1.21,
-"ret": -0.00037
-},
-{
 "sym": "WOLF",
-"shares": 69,
-"open": 22.100000381469727,
-"entry": 22.0934,
-"stop": 25.4074,
-"gap": 0.0711,
-"status": "cl\u00f4ture",
-"exit": 21.6165,
-"exit_time": "15:55",
-"last": 21.610000610351562,
-"fees": 0.7,
-"pnl": 32.21,
-"ret": 0.02159
+"shares": 52,
+"open": 27.899999618530273,
+"entry": 27.8916,
+"stop": 32.0754,
+"gap": 0.3262,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 29.520000457763672,
+"fees": 0.35,
+"pnl": -85.03,
+"ret": -0.05838
 },
 {
-"sym": "SMTC",
-"shares": 13,
-"open": 115.33999633789062,
-"entry": 115.3054,
-"stop": 132.6012,
-"gap": 0.0728,
-"status": "cl\u00f4ture",
-"exit": 115.5346,
-"exit_time": "15:55",
-"last": 115.5,
-"fees": 0.7,
-"pnl": -3.68,
-"ret": -0.00199
+"sym": "MRNA",
+"shares": 5,
+"open": 261.9750061035156,
+"entry": 261.8964,
+"stop": 301.1809,
+"gap": 0.216,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 268.0,
+"fees": 0.35,
+"pnl": -30.87,
+"ret": -0.02331
 },
 {
-"sym": "ONTO",
+"sym": "NVTS",
+"shares": 197,
+"open": 7.5,
+"entry": 7.4977,
+"stop": 8.6224,
+"gap": 0.0838,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 7.629000186920166,
+"fees": 0.98,
+"pnl": -26.85,
+"ret": -0.01751
+},
+{
+"sym": "APLD",
+"shares": 124,
+"open": 11.899999618530273,
+"entry": 11.8964,
+"stop": 13.6809,
+"gap": 0.0845,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 11.845000267028809,
+"fees": 0.62,
+"pnl": 5.75,
+"ret": 0.00432
+},
+{
+"sym": "WMS",
+"shares": 12,
+"open": 113.80000305175781,
+"entry": 113.7659,
+"stop": 130.8307,
+"gap": 0.0843,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 113.94000244140625,
+"fees": 0.35,
+"pnl": -2.44,
+"ret": -0.00153
+},
+{
+"sym": "GLXY",
+"shares": 152,
+"open": 9.6899995803833,
+"entry": 9.6871,
+"stop": 11.1402,
+"gap": 0.0823,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 10.027700424194336,
+"fees": 0.76,
+"pnl": -52.53,
+"ret": -0.03516
+},
+{
+"sym": "TEM",
+"shares": 23,
+"open": 63.08000183105469,
+"entry": 63.0611,
+"stop": 72.5202,
+"gap": 0.0827,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 64.68000030517578,
+"fees": 0.35,
+"pnl": -37.58,
+"ret": -0.02567
+},
+{
+"sym": "BMNR",
+"shares": 129,
+"open": 11.454999923706055,
+"entry": 11.4516,
+"stop": 13.1693,
+"gap": 0.0788,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 12.265000343322754,
+"fees": 0.65,
+"pnl": -105.58,
+"ret": -0.07103
+},
+{
+"sym": "IREN",
+"shares": 111,
+"open": 13.3100004196167,
+"entry": 13.306,
+"stop": 15.3019,
+"gap": 0.0773,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 13.416999816894531,
+"fees": 0.56,
+"pnl": -12.88,
+"ret": -0.00834
+},
+{
+"sym": "ARM",
 "shares": 8,
-"open": 175.3000030517578,
-"entry": 175.2474,
-"stop": 201.5345,
-"gap": 0.073,
-"status": "cl\u00f4ture",
-"exit": 175.5026,
-"exit_time": "15:55",
-"last": 175.4499969482422,
-"fees": 0.7,
-"pnl": -2.74,
-"ret": -0.00146
+"open": 182.05499267578125,
+"entry": 182.0004,
+"stop": 209.3004,
+"gap": 0.0782,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 191.38499450683594,
+"fees": 0.35,
+"pnl": -75.43,
+"ret": -0.05156
+},
+{
+"sym": "KMX",
+"shares": 27,
+"open": 53.0,
+"entry": 52.9841,
+"stop": 60.9317,
+"gap": 0.072,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 56.880001068115234,
+"fees": 0.35,
+"pnl": -105.54,
+"ret": -0.07353
+},
+{
+"sym": "TWST",
+"shares": 11,
+"open": 123.69000244140625,
+"entry": 123.6529,
+"stop": 142.2008,
+"gap": 0.0698,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 121.61000061035156,
+"fees": 0.35,
+"pnl": 22.12,
+"ret": 0.01652
+},
+{
+"sym": "HUT",
+"shares": 23,
+"open": 61.779998779296875,
+"entry": 61.7615,
+"stop": 71.0257,
+"gap": 0.0679,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 60.65999984741211,
+"fees": 0.35,
+"pnl": 24.98,
+"ret": 0.01783
+},
+{
+"sym": "TXG",
+"shares": 19,
+"open": 75.87999725341797,
+"entry": 75.8572,
+"stop": 87.2358,
+"gap": 0.0687,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 70.51499938964844,
+"fees": 0.35,
+"pnl": 101.15,
+"ret": 0.07042
+},
+{
+"sym": "ASST",
+"shares": 169,
+"open": 8.720000267028809,
+"entry": 8.7174,
+"stop": 10.025,
+"gap": 0.065,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 8.880000114440918,
+"fees": 0.84,
+"pnl": -28.32,
+"ret": -0.01865
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1716,
-"candidates": 142,
+"candidates": 186,
 "picked": [
 {
-"sym": "XENE",
-"gap": 0.2823,
-"prev_close": 42.33000183105469,
-"dvol20": 54132745,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-],
-"news": [
-{
-"t": "2026-12-16T13:34+00:00",
-"title": "Why Is Xenon Pharmaceuticals Stock Surging Today?",
-"link": "https://investorshub.advfn.com/market-news/article/41968/why-is-xenon-pharmaceuticals-stock-surging-today?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-16T13:08+00:00",
-"title": "Xenon shares jump 20% after positive phase 3 depression trial results",
-"link": "https://finance.yahoo.com/healthcare/articles/xenon-shares-jump-20-positive-130803522.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-16T12:00+00:00",
-"title": "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder",
-"link": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html?.tsrc=rss",
-"tags": [
-"sant\u00e9/FDA"
-]
-}
-]
-},
-{
-"sym": "JBL",
-"gap": 0.2024,
-"prev_close": 237.55999755859375,
-"dvol20": 281098477,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "ALKS",
-"gap": 0.1444,
-"prev_close": 53.38999938964844,
-"dvol20": 91018595,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-],
-"news": [
-{
-"t": "2026-12-16T13:36+00:00",
-"title": "Why Is Alkermes Stock Surging Today?",
-"link": "https://investorshub.advfn.com/market-news/article/41972/why-is-alkermes-stock-surging-today?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-16T13:22+00:00",
-"title": "Alkermes shares climb 12% on positive phase 2 sleep disorder trial results",
-"link": "https://finance.yahoo.com/healthcare/articles/alkermes-shares-climb-12-positive-132229588.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-},
-{
-"t": "2026-12-16T12:00+00:00",
-"title": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia",
-"link": "https://finance.yahoo.com/healthcare/articles/alkermes-announces-positive-topline-results-120000546.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats",
-"sant\u00e9/FDA"
-]
-}
-]
-},
-{
-"sym": "FRVO",
-"gap": 0.1007,
-"prev_close": 13.5,
-"dvol20": 85270390,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-16T14:01+00:00",
-"title": "Fervo Energy Secures $4.8 Billion Conditional Commitment from the U.S. Department of Energy to Fund 1 GW Expansion at Cape Station",
-"link": "https://finance.yahoo.com/energy/articles/fervo-energy-secures-4-8-140100737.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "FLEX",
-"gap": 0.0936,
-"prev_close": 74.68000030517578,
-"dvol20": 347738294,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-16T12:17+00:00",
-"title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-16T12:11+00:00",
-"title": "Airbus Stock Leads A Search For Developed Market Exporters In A Stronger Dollar",
-"link": "https://finance.yahoo.com/markets/stocks/articles/airbus-stock-leads-search-developed-121154183.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "CBRS",
-"gap": 0.0884,
-"prev_close": 108.97000122070312,
-"dvol20": 1177357736,
-"pre_volume": 0,
-"themes": [
-"contrat",
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-16T14:10+00:00",
-"title": "Cerebras Systems (CBRS) Stock Jumped, What Is Behind The Latest Attention?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-jumped-141006330.html?.tsrc=rss",
-"tags": [
-"contrat"
-]
-},
-{
-"t": "2026-12-16T13:41+00:00",
-"title": "Cerebras Wins a Positive Call After Three Hyperscaler Deals",
-"link": "https://finance.yahoo.com/technology/ai/articles/cerebras-wins-positive-call-three-134117052.html?.tsrc=rss",
-"tags": [
-"contrat"
-]
-},
-{
-"t": "2026-12-16T13:21+00:00",
-"title": "What Would More Data Center Delays Cost Cerebras Stock?",
-"link": "https://www.trefis.com/stock/cbrs/articles/635352/what-would-more-data-center-delays-cost-cerebras-stock/2026-12-16?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-}
-]
-},
-{
-"sym": "AEHR",
-"gap": 0.086,
-"prev_close": 43.36000061035156,
-"dvol20": 98467957,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "STM",
-"gap": 0.0851,
-"prev_close": 39.959999084472656,
-"dvol20": 418444500,
-"pre_volume": 0,
-"themes": [
-"contrat"
-],
-"news": [
-{
-"t": "2026-12-16T13:28+00:00",
-"title": "STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal",
-"link": "https://finance.yahoo.com/technology/ai/articles/stmicroelectronics-wins-multibillion-dollar-amazon-132834417.html?.tsrc=rss",
-"tags": [
-"contrat"
-]
-},
-{
-"t": "2026-12-16T12:59+00:00",
-"title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
-"link": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-16T12:41+00:00",
-"title": "The Stock Market Faces an Uphill Battle to Save a Lost Year",
-"link": "https://finance.yahoo.com/m/ef0a88fe-8afa-379b-b8d9-0089589fe39d/the-stock-market-faces-an.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "TTMI",
-"gap": 0.0809,
-"prev_close": 59.099998474121094,
-"dvol20": 211470463,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "MXL",
-"gap": 0.0806,
-"prev_close": 43.06999969482422,
-"dvol20": 90614169,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "CLS",
-"gap": 0.0759,
-"prev_close": 203.4199981689453,
-"dvol20": 617674182,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-16T12:17+00:00",
-"title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-16T11:35+00:00",
-"title": "Super Micro\u2019s Quarterly Revenue Nearly Quadrupled. Its Stock Is Down 28% in 2026: Dead Money, or Due for a Bounce?",
-"link": "https://www.tikr.com/blog/super-micros-quarterly-revenue-nearly-quadrupled-its-stock-is-down-28-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-gvwfp9c8&.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-}
-]
-},
-{
-"sym": "SANM",
-"gap": 0.0741,
-"prev_close": 160.66000366210938,
-"dvol20": 132661464,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
 "sym": "WOLF",
-"gap": 0.0711,
-"prev_close": 20.399999618530273,
-"dvol20": 50547294,
+"gap": 0.3262,
+"prev_close": 21.639999389648438,
+"dvol20": 51817367,
 "pre_volume": 0,
 "themes": [],
-"news": []
+"news": [
+{
+"t": "2026-12-17T14:20+00:00",
+"title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+"link": "https://finance.yahoo.com/technology/articles/micron-invest-25-billion-marcy-142000465.html?.tsrc=rss",
+"tags": []
 },
 {
-"sym": "SMTC",
-"gap": 0.0728,
-"prev_close": 107.16000366210938,
-"dvol20": 260138481,
+"t": "2026-12-17T14:05+00:00",
+"title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+"link": "https://finance.yahoo.com/technology/articles/micron-wolfspeed-announce-600-million-140500166.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "MRNA",
+"gap": 0.216,
+"prev_close": 220.8300018310547,
+"dvol20": 2012320811,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats",
+"sant\u00e9/FDA"
+],
+"news": [
+{
+"t": "2026-12-17T14:20+00:00",
+"title": "UBS desk expects Moderna squeeze to fade on unclear interim data",
+"link": "https://finance.yahoo.com/markets/stocks/articles/ubs-desk-expects-moderna-squeeze-142015549.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-17T14:11+00:00",
+"title": "Lutnick faces grilling on chip exports, Moderna surges on cancer vaccine progress",
+"link": "https://finance.yahoo.com/video/lutnick-faces-grilling-on-chip-exports-moderna-surges-on-cancer-vaccine-progress-141118065.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-17T14:06+00:00",
+"title": "Moderna Shoots 20% Higher On Cancer Vaccine Data; But Analysts Have Questions",
+"link": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/moderna-shoots-20%25-higher-on.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "NVTS",
+"gap": 0.0838,
+"prev_close": 6.920000076293945,
+"dvol20": 82337992,
 "pre_volume": 0,
 "themes": [
 "analyste"
 ],
 "news": [
 {
-"t": "2026-12-16T13:00+00:00",
-"title": "Semtech Connects the Physical World to AI at CES 2027",
-"link": "https://finance.yahoo.com/technology/ai/articles/semtech-connects-physical-world-ai-130000742.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-16T00:16+00:00",
-"title": "3 AI Data Center Stocks Retail Investors Are Watching Right Now",
-"link": "https://finance.yahoo.com/technology/ai/articles/3-ai-data-center-stocks-001634748.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-15T18:47+00:00",
-"title": "Semtech Stocks Rise 4.33% After Piper Sandler Starts Coverage at Overweight",
-"link": "https://finance.yahoo.com/markets/stocks/articles/semtech-stocks-rise-4-33-184753267.html?.tsrc=rss",
+"t": "2026-12-17T13:08+00:00",
+"title": "Navitas Semiconductor Has Lost 80% Since May. Could It Actually Climb 88%? Or Is Rosenblatt Totally Wrong?",
+"link": "https://www.tikr.com/blog/navitas-semiconductor-stock-rosenblatt-13-price-target?ref=yahoofinance&tlnk=yf-261217-gxhwrw77&.tsrc=rss",
 "tags": [
 "analyste"
 ]
@@ -668,17 +447,280 @@
 ]
 },
 {
-"sym": "ONTO",
-"gap": 0.073,
-"prev_close": 165.14999389648438,
-"dvol20": 164625760,
+"sym": "APLD",
+"gap": 0.0845,
+"prev_close": 11.0,
+"dvol20": 388016082,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-16T20:36+00:00",
+"title": "TeraWulf, Cipher Digital are Wells Fargo\u2019s top AI stock picks for 2027",
+"link": "https://blockspace.media/short/terawulf-cipher-digital-are-wells-fargos-top-ai-stock-picks-for-2027/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-16T19:28+00:00",
+"title": "CoreWeave Soars 12% as Jabil\u2019s AI Beat Sparks Rebound in Battered AI Stocks",
+"link": "https://www.tikr.com/blog/coreweave-soars-12-as-jabils-ai-beat-sparks-rebound-in-battered-ai-stocks?ref=yahoofinance&tlnk=yf-261216-6h3jcrf6&.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "WMS",
+"gap": 0.0843,
+"prev_close": 114.33000183105469,
+"dvol20": 88715472,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "GLXY",
+"gap": 0.0823,
+"prev_close": 9.020000457763672,
+"dvol20": 106836997,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-16T11:10+00:00",
-"title": "3 Semiconductor Stocks to Watch After TSMC\u2019s $22.6b Texas Chip Campus Move",
-"link": "https://finance.yahoo.com/markets/stocks/articles/3-semiconductor-stocks-watch-tsmc-111048176.html?.tsrc=rss",
+"t": "2026-12-16T19:17+00:00",
+"title": "Neocloud Capex Forecast Cut \u201cFrom $1.2 Trillion Down to $700 Billion,\u201d per George Noble. CoreWeave\u2019s Landlords Feel It First",
+"link": "https://www.tikr.com/blog/neocloud-capex-forecast-cut-from-1-2-trillion-down-to-700-billion-per-george-noble-coreweaves-landlords-feel-it-first?ref=yahoofinance&tlnk=yf-261216-28q436f4&.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "TEM",
+"gap": 0.0827,
+"prev_close": 58.369998931884766,
+"dvol20": 307154677,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "BMNR",
+"gap": 0.0788,
+"prev_close": 10.65999984741211,
+"dvol20": 527366753,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-17T14:15+00:00",
+"title": "FactSet Research (FDS) Beats Q1 Earnings and Revenue Estimates",
+"link": "https://finance.yahoo.com/markets/stocks/articles/factset-research-fds-beats-q1-141503640.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "IREN",
+"gap": 0.0773,
+"prev_close": 12.289999961853027,
+"dvol20": 1152544607,
+"pre_volume": 0,
+"themes": [
+"contrat"
+],
+"news": [
+{
+"t": "2026-12-17T14:12+00:00",
+"title": "IREN Stock Surges Premarket \u2013 Neocloud Firm\u2019s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
+"link": "https://stocktwits.com/news-articles/markets/equity/iren-stock-surges-premarket-neocloud-firm-s-first-nvidia-b300-powered-managed-ai-cloud-deployment-goes-live/cNdcSJXRa2i?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-17T14:12+00:00",
+"title": "IREN stock rises as Mackenzie data center launches Kubernetes cluster",
+"link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-rises-mackenzie-data-141207816.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-17T13:57+00:00",
+"title": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
+"link": "https://247wallst.com/investing/2026/12/17/nebius-vs-iren-a-65-ai-cloud-wipeout-exposes-who-actually-survives-the-compute-crunch/?.tsrc=rss",
+"tags": [
+"contrat"
+]
+}
+]
+},
+{
+"sym": "ARM",
+"gap": 0.0782,
+"prev_close": 170.7899932861328,
+"dvol20": 955228120,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-17T13:59+00:00",
+"title": "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI?",
+"link": "https://finance.yahoo.com/technology/ai/articles/synopsys-ip-portfolio-benefit-rise-135900986.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-17T13:50+00:00",
+"title": "Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings",
+"link": "https://finance.yahoo.com/m/0c3a6ea7-e7cb-3fa4-9cdd-fc45008f5716/nvidia-eyes-best-day-since.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-16T21:12+00:00",
+"title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "KMX",
+"gap": 0.072,
+"prev_close": 49.41999816894531,
+"dvol20": 117697861,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-17T14:15+00:00",
+"title": "CarMax (KMX) Tops Q3 Earnings and Revenue Estimates",
+"link": "https://finance.yahoo.com/markets/stocks/articles/carmax-kmx-tops-q3-earnings-141503475.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-17T13:37+00:00",
+"title": "KMX vs CVNA: balance sheet and valuation comparison",
+"link": "https://finance.yahoo.com/markets/stocks/articles/kmx-vs-cvna-balance-sheet-133751958.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-17T13:13+00:00",
+"title": "Premarket movers: CarMax jumps; Lennar, MillerKnoll fall",
+"link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "TWST",
+"gap": 0.0698,
+"prev_close": 115.91000366210938,
+"dvol20": 235305137,
+"pre_volume": 0,
+"themes": [
+"sant\u00e9/FDA"
+],
+"news": [
+{
+"t": "2026-12-17T13:00+00:00",
+"title": "Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference",
+"link": "https://finance.yahoo.com/healthcare/articles/twist-bioscience-present-j-p-130000203.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-16T19:25+00:00",
+"title": "10x Genomics Soars 15% as Life Science Tools Stocks Rally",
+"link": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally?ref=yahoofinance&tlnk=yf-261216-7pfr2hgx&.tsrc=rss",
+"tags": [
+"sant\u00e9/FDA"
+]
+}
+]
+},
+{
+"sym": "HUT",
+"gap": 0.0679,
+"prev_close": 57.20000076293945,
+"dvol20": 315522974,
+"pre_volume": 0,
+"themes": [
+"analyste"
+],
+"news": [
+{
+"t": "2026-12-17T13:36+00:00",
+"title": "Wells Fargo Cut Its Cipher Digital Target to $10 From $15. It Still Sees 52% Upside",
+"link": "https://www.tikr.com/blog/cipher-digital-stock-wells-fargo-10-price-target?ref=yahoofinance&tlnk=yf-261217-p6qv2w66&.tsrc=rss",
+"tags": [
+"analyste"
+]
+},
+{
+"t": "2026-12-16T20:36+00:00",
+"title": "TeraWulf, Cipher Digital are Wells Fargo\u2019s top AI stock picks for 2027",
+"link": "https://blockspace.media/short/terawulf-cipher-digital-are-wells-fargos-top-ai-stock-picks-for-2027/?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "TXG",
+"gap": 0.0687,
+"prev_close": 71.66999816894531,
+"dvol20": 135187121,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats",
+"sant\u00e9/FDA"
+],
+"news": [
+{
+"t": "2026-12-17T13:12+00:00",
+"title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+"link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-17T12:26+00:00",
+"title": "What Next For 10x Genomics Stock After The Jump?",
+"link": "https://www.trefis.com/stock/txg/articles/635862/what-next-for-10x-genomics-stock-after-the-jump/2026-12-17?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-17T11:41+00:00",
+"title": "Missed TXG Stock's Run? Was It In Plain Sight?",
+"link": "https://www.trefis.com/stock/txg/articles/635805/missed-txg-stock-s-run-was-it-in-plain-sight/2026-12-17?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "ASST",
+"gap": 0.065,
+"prev_close": 8.149999618530273,
+"dvol20": 134470837,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-16T22:31+00:00",
+"title": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
+"link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-strategy-stock-hits-fresh-lows-as-a-usd1-18-billion-bitcoin-transfer-raises-questions/?.tsrc=rss",
 "tags": []
 }
 ]
@@ -686,371 +728,337 @@
 ],
 "rejected": [
 {
-"sym": "EXK",
-"gap": 0.1493,
-"prev_close": 6.699999809265137,
-"dvol20": 53766587,
-"pre_volume": 0,
-"themes": [
-"rachat",
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-16T14:09+00:00",
-"title": "Why ETFs Could Make Sense For First Majestic Silver Fans",
-"link": "https://finance.yahoo.com/markets/commodities/articles/why-etfs-could-sense-first-140944165.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-16T13:49+00:00",
-"title": "First Majestic Silver to acquire Endeavour Silver in a deal worth US$2.6 billion",
-"link": "https://financialpost.com/mining/first-majestic-silver-endeavour-silver-26-billion/?.tsrc=rss",
-"tags": [
-"rachat"
-]
-},
-{
-"t": "2026-12-16T13:39+00:00",
-"title": "Why Is First Majestic Silver Stock Sliding Today?",
-"link": "https://investorshub.advfn.com/market-news/article/41978/why-is-first-majestic-silver-stock-sliding-today?.tsrc=rss",
-"tags": []
-}
-],
-"why": "annonce de rachat / fusion : pas de reflux attendu"
-},
-{
-"sym": "ICHR",
-"gap": 0.08962652271725013,
-"why": "liquidit\u00e9 37 M$/j < 50 M$"
+"sym": "ATEX",
+"gap": 0.07384245888627472,
+"why": "liquidit\u00e9 35 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"XENE",
-0.2817
-],
-[
-"JBL",
-0.20112
-],
-[
-"EXK",
-0.14925
-],
-[
-"ALKS",
-0.14441
-],
-[
-"FRVO",
-0.09911
-],
-[
-"FLEX",
-0.09404
-],
-[
-"ICHR",
-0.09094
-],
-[
-"CBRS",
-0.08787
-],
-[
-"AEHR",
-0.08602
-],
-[
-"STM",
-0.08481
-],
-[
-"TTMI",
-0.08088
-],
-[
-"MXL",
-0.07981
-],
-[
-"CLS",
-0.07606
-],
-[
-"SANM",
-0.07344
-],
-[
 "WOLF",
-0.07266
+0.32809
 ],
 [
-"SMTC",
-0.07249
-],
-[
-"ONTO",
-0.07244
-],
-[
-"FORM",
-0.0724
-],
-[
-"GRAL",
-0.07118
-],
-[
-"ALAB",
-0.07104
-],
-[
-"PENG",
-0.07024
-],
-[
-"ARM",
-0.06924
-],
-[
-"SITM",
-0.06902
-],
-[
-"STX",
-0.06826
-],
-[
-"CRDO",
-0.06821
-],
-[
-"AMD",
-0.068
-],
-[
-"KLAC",
-0.06782
-],
-[
-"TSEM",
-0.06724
-],
-[
-"ACMR",
-0.06619
-],
-[
-"AMKR",
-0.06417
-],
-[
-"UCTT",
-0.06333
-],
-[
-"ASX",
-0.06158
-],
-[
-"AXTI",
-0.06157
-],
-[
-"MU",
-0.06153
-],
-[
-"VICR",
-0.06134
-],
-[
-"SHAZ",
-0.06025
-],
-[
-"WDC",
-0.05998
-],
-[
-"CRWV",
-0.05939
-],
-[
-"LRCX",
-0.05927
-],
-[
-"VIAV",
-0.05901
-],
-[
-"CIEN",
-0.05764
-],
-[
-"TER",
-0.05723
-],
-[
-"AAOI",
-0.05708
-],
-[
-"FCEL",
-0.05692
-],
-[
-"CRTO",
-0.05682
-],
-[
-"INSW",
-0.05667
-],
-[
-"AMAT",
-0.05605
-],
-[
-"SKHY",
-0.05577
-],
-[
-"UMC",
-0.05569
+"MRNA",
+0.21634
 ],
 [
 "NVTS",
-0.05468
-],
-[
-"ALGM",
-0.05408
+0.08617
 ],
 [
 "APLD",
-0.05329
+0.08553
 ],
 [
-"FN",
-0.05324
+"WMS",
+0.08479
 ],
 [
-"MPWR",
-0.05303
+"GLXY",
+0.08468
 ],
 [
-"OUST",
-0.053
+"TEM",
+0.08238
 ],
 [
-"BKV",
-0.05283
-],
-[
-"ON",
-0.05281
-],
-[
-"MRVL",
-0.0527
-],
-[
-"DOCN",
-0.05206
-],
-[
-"ACLS",
-0.05131
-],
-[
-"COHU",
-0.05117
-],
-[
-"LSCC",
-0.04937
-],
-[
-"VSH",
-0.04857
-],
-[
-"SIMO",
-0.04847
-],
-[
-"INTC",
-0.04845
-],
-[
-"P",
-0.04811
-],
-[
-"CAMT",
-0.04807
-],
-[
-"COHR",
-0.04799
-],
-[
-"ADI",
-0.04793
-],
-[
-"NVMI",
-0.04749
-],
-[
-"BE",
-0.04734
+"BMNR",
+0.08083
 ],
 [
 "IREN",
-0.04722
+0.08038
 ],
 [
-"FLNC",
-0.04647
+"ARM",
+0.0786
 ],
 [
-"RMBS",
-0.04629
+"ATEX",
+0.0759
+],
+[
+"KMX",
+0.07117
+],
+[
+"TWST",
+0.06952
+],
+[
+"HUT",
+0.06941
+],
+[
+"TXG",
+0.06866
+],
+[
+"ASST",
+0.06633
+],
+[
+"ICHR",
+0.06612
+],
+[
+"SSNC",
+0.0644
+],
+[
+"AMPX",
+0.06374
+],
+[
+"SHAZ",
+0.06324
+],
+[
+"SDGR",
+0.06322
+],
+[
+"PENG",
+0.06294
+],
+[
+"COHU",
+0.06159
+],
+[
+"KOD",
+0.06063
+],
+[
+"FCEL",
+0.05978
+],
+[
+"MXL",
+0.05827
+],
+[
+"MTSI",
+0.05806
+],
+[
+"ONTO",
+0.05785
+],
+[
+"AEHR",
+0.0568
+],
+[
+"SMTC",
+0.05628
+],
+[
+"OUST",
+0.05617
 ],
 [
 "WULF",
-0.04627
+0.05561
 ],
 [
-"XE",
-0.04624
+"UCTT",
+0.05542
 ],
 [
-"ENTG",
-0.04622
+"AXTI",
+0.05532
 ],
 [
-"SNDK",
-0.04621
+"MAIR",
+0.05522
 ],
 [
-"MKSI",
-0.04617
+"RIOT",
+0.05522
 ],
 [
-"ABSI",
-0.04582
+"CELC",
+0.05516
+],
+[
+"DOCN",
+0.05492
+],
+[
+"BE",
+0.05489
+],
+[
+"NVDA",
+0.05445
+],
+[
+"ALAB",
+0.05427
+],
+[
+"MIAX",
+0.05423
+],
+[
+"INOD",
+0.05415
+],
+[
+"BNAI",
+0.05396
+],
+[
+"KLIC",
+0.05343
+],
+[
+"VRT",
+0.05202
+],
+[
+"TSEM",
+0.052
+],
+[
+"STRL",
+0.05163
+],
+[
+"RMBS",
+0.05155
+],
+[
+"CORZ",
+0.05153
+],
+[
+"FDS",
+0.05127
+],
+[
+"P",
+0.05109
+],
+[
+"ILMN",
+0.05099
+],
+[
+"TER",
+0.05086
+],
+[
+"CLS",
+0.05083
+],
+[
+"ASX",
+0.0508
+],
+[
+"VICR",
+0.05077
+],
+[
+"PURR",
+0.05069
+],
+[
+"CAMT",
+0.04988
+],
+[
+"AAOI",
+0.04965
+],
+[
+"FORM",
+0.04961
+],
+[
+"MSTR",
+0.04956
+],
+[
+"AMKR",
+0.04906
+],
+[
+"NTLA",
+0.04902
+],
+[
+"NBIS",
+0.0487
+],
+[
+"XMTR",
+0.04841
+],
+[
+"LRCX",
+0.04833
+],
+[
+"UMC",
+0.04822
+],
+[
+"FPS",
+0.04799
+],
+[
+"ASTS",
+0.04791
+],
+[
+"CRCL",
+0.04769
+],
+[
+"CRWV",
+0.04752
+],
+[
+"ALGM",
+0.04748
+],
+[
+"HOOD",
+0.04722
+],
+[
+"CRDO",
+0.04701
+],
+[
+"SLS",
+0.04672
+],
+[
+"VIAV",
+0.0463
+],
+[
+"MPWR",
+0.04544
+],
+[
+"BLSH",
+0.04509
+],
+[
+"CAI",
+0.04494
 ]
 ],
-"selected_at": "2026-12-16T20:55:02+00:00",
+"selected_at": "2026-12-17T17:48:49+00:00",
 "fetched": 1716
 },
-"pnl": -759.54
+"pnl": -409.05
 },
 "backtest": {
 "samples": {
