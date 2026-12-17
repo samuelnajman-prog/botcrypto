@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 22939.37,
+ "equity": 22179.83,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -8721,11 +8721,11 @@
      "entry": 53.434,
      "stop": 61.4491,
      "gap": 0.2823,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 52.779998779296875,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 52.8859,
+     "exit_time": "15:55",
+     "last": 52.869998931884766,
+     "fees": 0.7
     },
     "JBL": {
      "shares": 5,
@@ -8733,11 +8733,11 @@
      "entry": 286.9939,
      "stop": 330.0429,
      "gap": 0.2024,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 285.9949951171875,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 287.5162,
+     "exit_time": "15:55",
+     "last": 287.42999267578125,
+     "fees": 0.7
     },
     "ALKS": {
      "shares": 25,
@@ -8745,11 +8745,11 @@
      "entry": 60.9817,
      "stop": 70.129,
      "gap": 0.1444,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 68.19000244140625,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 67.9004,
+     "exit_time": "15:55",
+     "last": 67.87999725341797,
+     "fees": 0.7
     },
     "FRVO": {
      "shares": 103,
@@ -8769,11 +8769,11 @@
      "entry": 81.6655,
      "stop": 93.9153,
      "gap": 0.0936,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 81.4800033569336,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 81.5945,
+     "exit_time": "15:55",
+     "last": 81.56999969482422,
+     "fees": 0.7
     },
     "CBRS": {
      "shares": 12,
@@ -8781,11 +8781,11 @@
      "entry": 118.1645,
      "stop": 135.8892,
      "gap": 0.0884,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 128.4149932861328,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 127.5983,
+     "exit_time": "15:55",
+     "last": 127.55999755859375,
+     "fees": 0.7
     },
     "AEHR": {
      "shares": 32,
@@ -8793,11 +8793,11 @@
      "entry": 46.806,
      "stop": 53.8268,
      "gap": 0.086,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 48.72999954223633,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 48.6046,
+     "exit_time": "15:55",
+     "last": 48.59000015258789,
+     "fees": 0.7
     },
     "STM": {
      "shares": 35,
@@ -8805,11 +8805,11 @@
      "entry": 43.0771,
      "stop": 49.5386,
      "gap": 0.0851,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 44.15999984741211,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 43.8331,
+     "exit_time": "15:55",
+     "last": 43.81999969482422,
+     "fees": 0.7
     },
     "TTMI": {
      "shares": 24,
@@ -8817,11 +8817,11 @@
      "entry": 63.231,
      "stop": 72.7157,
      "gap": 0.0809,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 66.24500274658203,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 66.2099,
+     "exit_time": "15:55",
+     "last": 66.19000244140625,
+     "fees": 0.7
     },
     "MXL": {
      "shares": 32,
@@ -8829,11 +8829,11 @@
      "entry": 46.486,
      "stop": 53.459,
      "gap": 0.0806,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 48.564998626708984,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 48.2345,
+     "exit_time": "15:55",
+     "last": 48.220001220703125,
+     "fees": 0.7
     },
     "CLS": {
      "shares": 6,
@@ -8841,11 +8841,11 @@
      "entry": 219.4641,
      "stop": 252.3838,
      "gap": 0.0759,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 229.7949981689453,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 230.049,
+     "exit_time": "15:55",
+     "last": 229.97999572753906,
+     "fees": 0.7
     },
     "SANM": {
      "shares": 8,
@@ -8853,11 +8853,11 @@
      "entry": 172.5082,
      "stop": 198.3845,
      "gap": 0.0741,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 173.24000549316406,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 172.5718,
+     "exit_time": "15:55",
+     "last": 172.52000427246094,
+     "fees": 0.7
     },
     "WOLF": {
      "shares": 69,
@@ -8865,11 +8865,11 @@
      "entry": 22.0934,
      "stop": 25.4074,
      "gap": 0.0711,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 21.829999923706055,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 21.6165,
+     "exit_time": "15:55",
+     "last": 21.610000610351562,
+     "fees": 0.7
     },
     "SMTC": {
      "shares": 13,
@@ -8877,11 +8877,11 @@
      "entry": 115.3054,
      "stop": 132.6012,
      "gap": 0.0728,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 116.0999984741211,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 115.5346,
+     "exit_time": "15:55",
+     "last": 115.5,
+     "fees": 0.7
     },
     "ONTO": {
      "shares": 8,
@@ -8889,14 +8889,15 @@
      "entry": 175.2474,
      "stop": 201.5345,
      "gap": 0.073,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 176.83999633789062,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 175.5026,
+     "exit_time": "15:55",
+     "last": 175.4499969482422,
+     "fees": 0.7
     }
    },
-   "skipped": []
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -9003,17 +9004,25 @@
    "ret": -0.00976,
    "equity": 22939.37,
    "stops": 0
+  },
+  {
+   "day": "2026-12-16",
+   "trades": 15,
+   "pnl": -759.54,
+   "ret": -0.03311,
+   "equity": 22179.83,
+   "stops": 1
   }
  ],
- "last_run": "2026-12-16T20:55:02+00:00",
+ "last_run": "2026-12-17T01:44:23+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 13,
+  "since_change": 14,
   "journal": [],
   "last_train": "2026-12-11",
   "trained_at_n": 11,
   "model_rows": 34476,
-  "sessions": 13,
-  "live_rows": 499
+  "sessions": 14,
+  "live_rows": 579
  }
 }

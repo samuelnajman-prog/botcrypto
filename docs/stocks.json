@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T20:55:02+00:00",
+"updated": "2026-12-17T01:44:23+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 22939.37,
-"equity_live": 22116.82,
+"equity": 22179.83,
+"equity_live": 22179.83,
 "history": [
 {
 "day": "2026-11-27",
@@ -124,11 +124,19 @@
 "ret": -0.00976,
 "equity": 22939.37,
 "stops": 0
+},
+{
+"day": "2026-12-16",
+"trades": 15,
+"pnl": -759.54,
+"ret": -0.03311,
+"equity": 22179.83,
+"stops": 1
 }
 ],
 "today": {
 "day": "2026-12-16",
-"closed": false,
+"closed": true,
 "positions": [
 {
 "sym": "XENE",
@@ -137,13 +145,13 @@
 "entry": 53.434,
 "stop": 61.4491,
 "gap": 0.2823,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 52.779998779296875,
-"fees": 0.35,
-"pnl": 17.96,
-"ret": 0.01224
+"status": "cl\u00f4ture",
+"exit": 52.8859,
+"exit_time": "15:55",
+"last": 52.869998931884766,
+"fees": 0.7,
+"pnl": 14.65,
+"ret": 0.01026
 },
 {
 "sym": "JBL",
@@ -152,13 +160,13 @@
 "entry": 286.9939,
 "stop": 330.0429,
 "gap": 0.2024,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 285.9949951171875,
-"fees": 0.35,
-"pnl": 4.64,
-"ret": 0.00348
+"status": "cl\u00f4ture",
+"exit": 287.5162,
+"exit_time": "15:55",
+"last": 287.42999267578125,
+"fees": 0.7,
+"pnl": -3.31,
+"ret": -0.00182
 },
 {
 "sym": "ALKS",
@@ -167,13 +175,13 @@
 "entry": 60.9817,
 "stop": 70.129,
 "gap": 0.1444,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 68.19000244140625,
-"fees": 0.35,
-"pnl": -180.56,
-"ret": -0.1182
+"status": "cl\u00f4ture",
+"exit": 67.9004,
+"exit_time": "15:55",
+"last": 67.87999725341797,
+"fees": 0.7,
+"pnl": -173.67,
+"ret": -0.11346
 },
 {
 "sym": "FRVO",
@@ -197,13 +205,13 @@
 "entry": 81.6655,
 "stop": 93.9153,
 "gap": 0.0936,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 81.4800033569336,
-"fees": 0.35,
-"pnl": 2.99,
-"ret": 0.00227
+"status": "cl\u00f4ture",
+"exit": 81.5945,
+"exit_time": "15:55",
+"last": 81.56999969482422,
+"fees": 0.7,
+"pnl": 0.58,
+"ret": 0.00087
 },
 {
 "sym": "CBRS",
@@ -212,13 +220,13 @@
 "entry": 118.1645,
 "stop": 135.8892,
 "gap": 0.0884,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 128.4149932861328,
-"fees": 0.35,
-"pnl": -123.36,
-"ret": -0.08675
+"status": "cl\u00f4ture",
+"exit": 127.5983,
+"exit_time": "15:55",
+"last": 127.55999755859375,
+"fees": 0.7,
+"pnl": -113.91,
+"ret": -0.07984
 },
 {
 "sym": "AEHR",
@@ -227,13 +235,13 @@
 "entry": 46.806,
 "stop": 53.8268,
 "gap": 0.086,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 48.72999954223633,
-"fees": 0.35,
-"pnl": -61.92,
-"ret": -0.04111
+"status": "cl\u00f4ture",
+"exit": 48.6046,
+"exit_time": "15:55",
+"last": 48.59000015258789,
+"fees": 0.7,
+"pnl": -58.26,
+"ret": -0.03843
 },
 {
 "sym": "STM",
@@ -242,13 +250,13 @@
 "entry": 43.0771,
 "stop": 49.5386,
 "gap": 0.0851,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 44.15999984741211,
-"fees": 0.35,
-"pnl": -38.25,
-"ret": -0.02514
+"status": "cl\u00f4ture",
+"exit": 43.8331,
+"exit_time": "15:55",
+"last": 43.81999969482422,
+"fees": 0.7,
+"pnl": -27.16,
+"ret": -0.01755
 },
 {
 "sym": "TTMI",
@@ -257,13 +265,13 @@
 "entry": 63.231,
 "stop": 72.7157,
 "gap": 0.0809,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 66.24500274658203,
-"fees": 0.35,
-"pnl": -72.69,
-"ret": -0.04767
+"status": "cl\u00f4ture",
+"exit": 66.2099,
+"exit_time": "15:55",
+"last": 66.19000244140625,
+"fees": 0.7,
+"pnl": -72.19,
+"ret": -0.04711
 },
 {
 "sym": "MXL",
@@ -272,13 +280,13 @@
 "entry": 46.486,
 "stop": 53.459,
 "gap": 0.0806,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 48.564998626708984,
-"fees": 0.35,
-"pnl": -66.88,
-"ret": -0.04472
+"status": "cl\u00f4ture",
+"exit": 48.2345,
+"exit_time": "15:55",
+"last": 48.220001220703125,
+"fees": 0.7,
+"pnl": -56.65,
+"ret": -0.03761
 },
 {
 "sym": "CLS",
@@ -287,13 +295,13 @@
 "entry": 219.4641,
 "stop": 252.3838,
 "gap": 0.0759,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 229.7949981689453,
-"fees": 0.35,
-"pnl": -62.34,
-"ret": -0.04707
+"status": "cl\u00f4ture",
+"exit": 230.049,
+"exit_time": "15:55",
+"last": 229.97999572753906,
+"fees": 0.7,
+"pnl": -64.21,
+"ret": -0.04823
 },
 {
 "sym": "SANM",
@@ -302,13 +310,13 @@
 "entry": 172.5082,
 "stop": 198.3845,
 "gap": 0.0741,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 173.24000549316406,
-"fees": 0.35,
-"pnl": -6.2,
-"ret": -0.00424
+"status": "cl\u00f4ture",
+"exit": 172.5718,
+"exit_time": "15:55",
+"last": 172.52000427246094,
+"fees": 0.7,
+"pnl": -1.21,
+"ret": -0.00037
 },
 {
 "sym": "WOLF",
@@ -317,13 +325,13 @@
 "entry": 22.0934,
 "stop": 25.4074,
 "gap": 0.0711,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 21.829999923706055,
-"fees": 0.35,
-"pnl": 17.82,
-"ret": 0.01192
+"status": "cl\u00f4ture",
+"exit": 21.6165,
+"exit_time": "15:55",
+"last": 21.610000610351562,
+"fees": 0.7,
+"pnl": 32.21,
+"ret": 0.02159
 },
 {
 "sym": "SMTC",
@@ -332,13 +340,13 @@
 "entry": 115.3054,
 "stop": 132.6012,
 "gap": 0.0728,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 116.0999984741211,
-"fees": 0.35,
-"pnl": -10.68,
-"ret": -0.00689
+"status": "cl\u00f4ture",
+"exit": 115.5346,
+"exit_time": "15:55",
+"last": 115.5,
+"fees": 0.7,
+"pnl": -3.68,
+"ret": -0.00199
 },
 {
 "sym": "ONTO",
@@ -347,13 +355,13 @@
 "entry": 175.2474,
 "stop": 201.5345,
 "gap": 0.073,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 176.83999633789062,
-"fees": 0.35,
-"pnl": -13.09,
-"ret": -0.00909
+"status": "cl\u00f4ture",
+"exit": 175.5026,
+"exit_time": "15:55",
+"last": 175.4499969482422,
+"fees": 0.7,
+"pnl": -2.74,
+"ret": -0.00146
 }
 ],
 "skipped": [],
@@ -1042,7 +1050,7 @@
 "selected_at": "2026-12-16T20:55:02+00:00",
 "fetched": 1716
 },
-"pnl": -822.55
+"pnl": -759.54
 },
 "backtest": {
 "samples": {
@@ -3972,11 +3980,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 13,
-"live_rows": 499,
+"sessions": 14,
+"live_rows": 579,
 "model_rows": 34476,
 "last_train": "2026-12-11",
-"since_change": 13,
+"since_change": 14,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3987,51 +3995,51 @@
 "board": [
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.04944604233961636,
+"live_ret": -0.07033684588685563,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.052368508791671986,
+"live_ret": -0.07319508382033924,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
-"name": "N10_stop15_gap3_liq50",
-"live_ret": -0.06405109798014952,
-"hist_cagr": 0.5535713975835819,
-"hist_sharpe": 1.2834311040113835
-},
-{
-"name": "N10_stop25_gap3_liq50",
-"live_ret": -0.06475924825417623,
-"hist_cagr": 0.6654737114512672,
-"hist_sharpe": 1.4096240298101983
-},
-{
-"name": "N20_stop15_gap3_liq50",
-"live_ret": -0.06696978115783414,
-"hist_cagr": 0.3419440098413451,
-"hist_sharpe": 1.1196478052144387
-},
-{
 "name": "N20_stop25_gap3_liq50",
-"live_ret": -0.06731948234608998,
+"live_ret": -0.09363398335105078,
 "hist_cagr": 0.3964690961124526,
 "hist_sharpe": 1.2180285531858825
 },
 {
+"name": "N20_stop15_gap3_liq50",
+"live_ret": -0.09467779640226259,
+"hist_cagr": 0.3419440098413451,
+"hist_sharpe": 1.1196478052144387
+},
+{
+"name": "N15_stop25_gap3_liq50",
+"live_ret": -0.09854840572992385,
+"hist_cagr": 0.5008784616327875,
+"hist_sharpe": 1.3274363526504103
+},
+{
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.0681573439220936,
+"live_ret": -0.09991913531070118,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
-"name": "N15_stop25_gap3_liq50",
-"live_ret": -0.06864478040078748,
-"hist_cagr": 0.5008784616327875,
-"hist_sharpe": 1.3274363526504103
+"name": "N10_stop25_gap3_liq50",
+"live_ret": -0.10338480073903378,
+"hist_cagr": 0.6654737114512672,
+"hist_sharpe": 1.4096240298101983
+},
+{
+"name": "N20_stop15_gap3_liq100",
+"live_ret": -0.10344472116675407,
+"hist_cagr": 0.3179366166644584,
+"hist_sharpe": 1.0704025570730105
 }
 ],
 "model_top": [
