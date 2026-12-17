@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T17:48:49+00:00",
+"updated": "2026-12-17T21:32:41+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 22179.83,
-"equity_live": 21770.78,
+"equity": 21767.46,
+"equity_live": 21767.46,
 "history": [
 {
 "day": "2026-11-27",
@@ -132,11 +132,19 @@
 "ret": -0.03311,
 "equity": 22179.83,
 "stops": 1
+},
+{
+"day": "2026-12-17",
+"trades": 15,
+"pnl": -412.37,
+"ret": -0.01859,
+"equity": 21767.46,
+"stops": 0
 }
 ],
 "today": {
 "day": "2026-12-17",
-"closed": false,
+"closed": true,
 "positions": [
 {
 "sym": "WOLF",
@@ -145,13 +153,13 @@
 "entry": 27.8916,
 "stop": 32.0754,
 "gap": 0.3262,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 29.520000457763672,
-"fees": 0.35,
-"pnl": -85.03,
-"ret": -0.05838
+"status": "cl\u00f4ture",
+"exit": 29.5589,
+"exit_time": "15:55",
+"last": 29.549999237060547,
+"fees": 0.7,
+"pnl": -87.4,
+"ret": -0.05978
 },
 {
 "sym": "MRNA",
@@ -160,13 +168,13 @@
 "entry": 261.8964,
 "stop": 301.1809,
 "gap": 0.216,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 268.0,
-"fees": 0.35,
-"pnl": -30.87,
-"ret": -0.02331
+"status": "cl\u00f4ture",
+"exit": 242.1326,
+"exit_time": "15:55",
+"last": 242.05999755859375,
+"fees": 0.7,
+"pnl": 98.12,
+"ret": 0.07546
 },
 {
 "sym": "NVTS",
@@ -175,13 +183,13 @@
 "entry": 7.4977,
 "stop": 8.6224,
 "gap": 0.0838,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 7.629000186920166,
-"fees": 0.98,
-"pnl": -26.85,
-"ret": -0.01751
+"status": "cl\u00f4ture",
+"exit": 7.6673,
+"exit_time": "15:55",
+"last": 7.664999961853027,
+"fees": 1.97,
+"pnl": -35.38,
+"ret": -0.02262
 },
 {
 "sym": "APLD",
@@ -190,13 +198,13 @@
 "entry": 11.8964,
 "stop": 13.6809,
 "gap": 0.0845,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 11.845000267028809,
-"fees": 0.62,
-"pnl": 5.75,
-"ret": 0.00432
+"status": "cl\u00f4ture",
+"exit": 11.5985,
+"exit_time": "15:55",
+"last": 11.595000267028809,
+"fees": 1.24,
+"pnl": 35.7,
+"ret": 0.02504
 },
 {
 "sym": "WMS",
@@ -205,13 +213,13 @@
 "entry": 113.7659,
 "stop": 130.8307,
 "gap": 0.0843,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 113.94000244140625,
-"fees": 0.35,
-"pnl": -2.44,
-"ret": -0.00153
+"status": "cl\u00f4ture",
+"exit": 114.1642,
+"exit_time": "15:55",
+"last": 114.12999725341797,
+"fees": 0.7,
+"pnl": -5.48,
+"ret": -0.0035
 },
 {
 "sym": "GLXY",
@@ -220,13 +228,13 @@
 "entry": 9.6871,
 "stop": 11.1402,
 "gap": 0.0823,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 10.027700424194336,
-"fees": 0.76,
-"pnl": -52.53,
-"ret": -0.03516
+"status": "cl\u00f4ture",
+"exit": 10.4781,
+"exit_time": "15:55",
+"last": 10.475000381469727,
+"fees": 1.52,
+"pnl": -121.75,
+"ret": -0.08165
 },
 {
 "sym": "TEM",
@@ -235,13 +243,13 @@
 "entry": 63.0611,
 "stop": 72.5202,
 "gap": 0.0827,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 64.68000030517578,
-"fees": 0.35,
-"pnl": -37.58,
-"ret": -0.02567
+"status": "cl\u00f4ture",
+"exit": 65.8097,
+"exit_time": "15:55",
+"last": 65.79000091552734,
+"fees": 0.7,
+"pnl": -63.92,
+"ret": -0.04359
 },
 {
 "sym": "BMNR",
@@ -250,13 +258,13 @@
 "entry": 11.4516,
 "stop": 13.1693,
 "gap": 0.0788,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 12.265000343322754,
-"fees": 0.65,
-"pnl": -105.58,
-"ret": -0.07103
+"status": "cl\u00f4ture",
+"exit": 12.5538,
+"exit_time": "15:55",
+"last": 12.550000190734863,
+"fees": 1.29,
+"pnl": -143.47,
+"ret": -0.09625
 },
 {
 "sym": "IREN",
@@ -265,13 +273,13 @@
 "entry": 13.306,
 "stop": 15.3019,
 "gap": 0.0773,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 13.416999816894531,
-"fees": 0.56,
-"pnl": -12.88,
-"ret": -0.00834
+"status": "cl\u00f4ture",
+"exit": 13.2225,
+"exit_time": "15:55",
+"last": 13.218500137329102,
+"fees": 1.11,
+"pnl": 8.16,
+"ret": 0.00628
 },
 {
 "sym": "ARM",
@@ -280,13 +288,13 @@
 "entry": 182.0004,
 "stop": 209.3004,
 "gap": 0.0782,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 191.38499450683594,
-"fees": 0.35,
-"pnl": -75.43,
-"ret": -0.05156
+"status": "cl\u00f4ture",
+"exit": 192.6878,
+"exit_time": "15:55",
+"last": 192.6300048828125,
+"fees": 0.7,
+"pnl": -86.2,
+"ret": -0.05872
 },
 {
 "sym": "KMX",
@@ -295,13 +303,13 @@
 "entry": 52.9841,
 "stop": 60.9317,
 "gap": 0.072,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 56.880001068115234,
-"fees": 0.35,
-"pnl": -105.54,
-"ret": -0.07353
+"status": "cl\u00f4ture",
+"exit": 56.2369,
+"exit_time": "15:55",
+"last": 56.220001220703125,
+"fees": 0.7,
+"pnl": -88.53,
+"ret": -0.06139
 },
 {
 "sym": "TWST",
@@ -310,13 +318,13 @@
 "entry": 123.6529,
 "stop": 142.2008,
 "gap": 0.0698,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 121.61000061035156,
-"fees": 0.35,
-"pnl": 22.12,
-"ret": 0.01652
+"status": "cl\u00f4ture",
+"exit": 122.4267,
+"exit_time": "15:55",
+"last": 122.38999938964844,
+"fees": 0.7,
+"pnl": 12.79,
+"ret": 0.00992
 },
 {
 "sym": "HUT",
@@ -325,13 +333,13 @@
 "entry": 61.7615,
 "stop": 71.0257,
 "gap": 0.0679,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 60.65999984741211,
-"fees": 0.35,
-"pnl": 24.98,
-"ret": 0.01783
+"status": "cl\u00f4ture",
+"exit": 60.103,
+"exit_time": "15:55",
+"last": 60.084999084472656,
+"fees": 0.7,
+"pnl": 37.45,
+"ret": 0.02685
 },
 {
 "sym": "TXG",
@@ -340,13 +348,13 @@
 "entry": 75.8572,
 "stop": 87.2358,
 "gap": 0.0687,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 70.51499938964844,
-"fees": 0.35,
-"pnl": 101.15,
-"ret": 0.07042
+"status": "cl\u00f4ture",
+"exit": 70.2311,
+"exit_time": "15:55",
+"last": 70.20999908447266,
+"fees": 0.7,
+"pnl": 106.2,
+"ret": 0.07417
 },
 {
 "sym": "ASST",
@@ -355,13 +363,13 @@
 "entry": 8.7174,
 "stop": 10.025,
 "gap": 0.065,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 8.880000114440918,
-"fees": 0.84,
-"pnl": -28.32,
-"ret": -0.01865
+"status": "cl\u00f4ture",
+"exit": 9.1728,
+"exit_time": "15:55",
+"last": 9.170000076293945,
+"fees": 1.69,
+"pnl": -78.65,
+"ret": -0.05224
 }
 ],
 "skipped": [],
@@ -1058,7 +1066,7 @@
 "selected_at": "2026-12-17T17:48:49+00:00",
 "fetched": 1716
 },
-"pnl": -409.05
+"pnl": -412.36
 },
 "backtest": {
 "samples": {
@@ -3988,11 +3996,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 14,
-"live_rows": 579,
+"sessions": 15,
+"live_rows": 659,
 "model_rows": 34476,
 "last_train": "2026-12-11",
-"since_change": 14,
+"since_change": 15,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -4003,51 +4011,51 @@
 "board": [
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.07033684588685563,
+"live_ret": -0.08916548720405315,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.07319508382033924,
+"live_ret": -0.0919658367113787,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
 "name": "N20_stop25_gap3_liq50",
-"live_ret": -0.09363398335105078,
+"live_ret": -0.10363839775399664,
 "hist_cagr": 0.3964690961124526,
 "hist_sharpe": 1.2180285531858825
 },
 {
 "name": "N20_stop15_gap3_liq50",
-"live_ret": -0.09467779640226259,
+"live_ret": -0.1046706892585797,
 "hist_cagr": 0.3419440098413451,
 "hist_sharpe": 1.1196478052144387
 },
 {
+"name": "N20_stop15_gap3_liq100",
+"live_ret": -0.11042720868788136,
+"hist_cagr": 0.3179366166644584,
+"hist_sharpe": 1.0704025570730105
+},
+{
+"name": "N20_stop25_gap3_liq100",
+"live_ret": -0.11179555613873571,
+"hist_cagr": 0.34158136158279895,
+"hist_sharpe": 1.107493623463464
+},
+{
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.09854840572992385,
+"live_ret": -0.11487524023262718,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.09991913531070118,
+"live_ret": -0.11622114354968105,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
-},
-{
-"name": "N10_stop25_gap3_liq50",
-"live_ret": -0.10338480073903378,
-"hist_cagr": 0.6654737114512672,
-"hist_sharpe": 1.4096240298101983
-},
-{
-"name": "N20_stop15_gap3_liq100",
-"live_ret": -0.10344472116675407,
-"hist_cagr": 0.3179366166644584,
-"hist_sharpe": 1.0704025570730105
 }
 ],
 "model_top": [
