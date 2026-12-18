@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 21767.46,
+ "equity": 21902.61,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -9967,11 +9967,11 @@
      "entry": 45.3964,
      "stop": 52.2058,
      "gap": 0.0654,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 45.7400016784668,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 45.1735,
+     "exit_time": "15:55",
+     "last": 45.15999984741211,
+     "fees": 0.7
     },
     "BNAI": {
      "shares": 88,
@@ -9979,11 +9979,11 @@
      "entry": 16.3351,
      "stop": 18.7854,
      "gap": 0.0615,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 14.579999923706055,
-     "fees": 0.44
+     "status": "cl\u00f4ture",
+     "exit": 13.6941,
+     "exit_time": "15:55",
+     "last": 13.6899995803833,
+     "fees": 0.88
     },
     "BSY": {
      "shares": 37,
@@ -9991,11 +9991,11 @@
      "entry": 38.3535,
      "stop": 44.1065,
      "gap": 0.0482,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 38.40999984741211,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 38.7316,
+     "exit_time": "15:55",
+     "last": 38.720001220703125,
+     "fees": 0.7
     },
     "KMX": {
      "shares": 24,
@@ -10003,11 +10003,11 @@
      "entry": 58.4825,
      "stop": 67.2548,
      "gap": 0.0448,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 60.599998474121094,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 60.2831,
+     "exit_time": "15:55",
+     "last": 60.26499938964844,
+     "fees": 0.7
     },
     "DRI": {
      "shares": 5,
@@ -10015,11 +10015,11 @@
      "entry": 246.726,
      "stop": 283.7349,
      "gap": 0.041,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 248.43499755859375,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 245.4936,
+     "exit_time": "15:55",
+     "last": 245.4199981689453,
+     "fees": 0.7
     },
     "NTSK": {
      "shares": 38,
@@ -10027,11 +10027,11 @@
      "entry": 37.2038,
      "stop": 42.7844,
      "gap": 0.0377,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 39.244998931884766,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 39.2918,
+     "exit_time": "15:55",
+     "last": 39.279998779296875,
+     "fees": 0.7
     },
     "SMDS": {
      "shares": 143,
@@ -10039,14 +10039,15 @@
      "entry": 10.087,
      "stop": 11.6,
      "gap": 0.032,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 9.9399995803833,
-     "fees": 0.71
+     "status": "cl\u00f4ture",
+     "exit": 9.863,
+     "exit_time": "15:55",
+     "last": 9.859999656677246,
+     "fees": 1.43
     }
    },
-   "skipped": []
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -10169,17 +10170,25 @@
    "ret": -0.01859,
    "equity": 21767.46,
    "stops": 0
+  },
+  {
+   "day": "2026-12-18",
+   "trades": 7,
+   "pnl": 135.15,
+   "ret": 0.00621,
+   "equity": 21902.61,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-18T17:33:29+00:00",
+ "last_run": "2026-12-18T21:18:45+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 15,
+  "since_change": 16,
   "journal": [],
-  "last_train": "2026-12-11",
-  "trained_at_n": 11,
-  "model_rows": 34476,
-  "sessions": 15,
-  "live_rows": 659
+  "last_train": "2026-12-18",
+  "trained_at_n": 16,
+  "model_rows": 34689,
+  "sessions": 16,
+  "live_rows": 668
  }
 }
