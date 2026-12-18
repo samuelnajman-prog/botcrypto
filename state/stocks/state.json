@@ -9777,6 +9777,276 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-18": {
+   "selection": {
+    "scanned": 1708,
+    "candidates": 9,
+    "picked": [
+     {
+      "sym": "CBSH",
+      "gap": 0.0654,
+      "prev_close": 45.2400016784668,
+      "dvol20": 57770412,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "BNAI",
+      "gap": 0.0615,
+      "prev_close": 16.110000610351562,
+      "dvol20": 58571520,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-18T12:14+00:00",
+        "title": "BEN Co-Founder Dr. Patrick Nunally Elected to the Governing Board of the IEEE-HKN",
+        "link": "https://finance.yahoo.com/technology/ai/articles/ben-co-founder-dr-patrick-121400199.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "BSY",
+      "gap": 0.0482,
+      "prev_close": 38.15999984741211,
+      "dvol20": 89622854,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "KMX",
+      "gap": 0.0448,
+      "prev_close": 56.290000915527344,
+      "dvol20": 133179899,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-18T14:14+00:00",
+        "title": "Company News for Dec 18, 2026",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-18-2026-141400551.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-18T14:00+00:00",
+        "title": "KMX Q3 Earnings Call Takeaways Highlight Pricing and Loan Sales",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/kmx-q3-earnings-call-takeaways-140000022.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-18T11:46+00:00",
+        "title": "CarMax Stock Post Q3 Analysis: Is the Stock a Buy, Hold or Sell?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/carmax-stock-post-q3-analysis-114600481.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "DRI",
+      "gap": 0.041,
+      "prev_close": 231.50999450683594,
+      "dvol20": 255118370,
+      "pre_volume": 0,
+      "themes": [
+       "contrat",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-18T14:19+00:00",
+        "title": "Darden revenue tops $3.2B as restaurant sales continue to grow",
+        "link": "https://www.proactiveinvestors.com/companies/news/1103828/darden-revenue-tops-3-2b-as-restaurant-sales-continue-to-grow-1103828.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-18T14:18+00:00",
+        "title": "DRI Q2 Earnings Miss Estimates, Revenues Beat, Outlook Updated",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/dri-q2-earnings-miss-estimates-141800144.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-18T13:30+00:00",
+        "title": "Compared to Estimates, Darden Restaurants (DRI) Q2 Earnings: A Look at Key Metrics",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-darden-restaurants-dri-133002995.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "NTSK",
+      "gap": 0.0377,
+      "prev_close": 36.040000915527344,
+      "dvol20": 394822083,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "SMDS",
+      "gap": 0.032,
+      "prev_close": 9.699999809265137,
+      "dvol20": 291199649,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "NAMS",
+      "gap": 0.05415458606947965,
+      "why": "liquidit\u00e9 35 M$/j < 50 M$"
+     },
+     {
+      "sym": "RPD",
+      "gap": 0.034846855719754766,
+      "why": "liquidit\u00e9 31 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "CBSH",
+      0.06543
+     ],
+     [
+      "BNAI",
+      0.05948
+     ],
+     [
+      "NAMS",
+      0.05372
+     ],
+     [
+      "BSY",
+      0.04794
+     ],
+     [
+      "KMX",
+      0.04613
+     ],
+     [
+      "DRI",
+      0.03875
+     ],
+     [
+      "NTSK",
+      0.03774
+     ],
+     [
+      "RPD",
+      0.03376
+     ],
+     [
+      "SMDS",
+      0.03302
+     ]
+    ],
+    "selected_at": "2026-12-18T17:33:29+00:00",
+    "fetched": 1708
+   },
+   "positions": {
+    "CBSH": {
+     "shares": 31,
+     "open": 45.40999984741211,
+     "entry": 45.3964,
+     "stop": 52.2058,
+     "gap": 0.0654,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 45.7400016784668,
+     "fees": 0.35
+    },
+    "BNAI": {
+     "shares": 88,
+     "open": 16.34000015258789,
+     "entry": 16.3351,
+     "stop": 18.7854,
+     "gap": 0.0615,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 14.579999923706055,
+     "fees": 0.44
+    },
+    "BSY": {
+     "shares": 37,
+     "open": 38.3650016784668,
+     "entry": 38.3535,
+     "stop": 44.1065,
+     "gap": 0.0482,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 38.40999984741211,
+     "fees": 0.35
+    },
+    "KMX": {
+     "shares": 24,
+     "open": 58.5,
+     "entry": 58.4825,
+     "stop": 67.2548,
+     "gap": 0.0448,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 60.599998474121094,
+     "fees": 0.35
+    },
+    "DRI": {
+     "shares": 5,
+     "open": 246.8000030517578,
+     "entry": 246.726,
+     "stop": 283.7349,
+     "gap": 0.041,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 248.43499755859375,
+     "fees": 0.35
+    },
+    "NTSK": {
+     "shares": 38,
+     "open": 37.21500015258789,
+     "entry": 37.2038,
+     "stop": 42.7844,
+     "gap": 0.0377,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 39.244998931884766,
+     "fees": 0.35
+    },
+    "SMDS": {
+     "shares": 143,
+     "open": 10.09000015258789,
+     "entry": 10.087,
+     "stop": 11.6,
+     "gap": 0.032,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 9.9399995803833,
+     "fees": 0.71
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -9901,7 +10171,7 @@
    "stops": 0
   }
  ],
- "last_run": "2026-12-18T01:30:41+00:00",
+ "last_run": "2026-12-18T17:33:29+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 15,
