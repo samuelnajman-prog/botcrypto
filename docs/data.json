@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T22:27:18+00:00",
- "bar_date": "2026-12-19",
+ "generated_at": "2026-12-21T02:11:18+00:00",
+ "bar_date": "2026-12-20",
  "started_at": "2026-11-23T22:36:38+00:00",
  "initial": 10000.0,
  "cash": 10000.0,
@@ -429,15 +429,20 @@
    "equity": 10000.0,
    "btc": 46406.485,
    "exposure": 0.0
+  },
+  {
+   "ts": "2026-12-21T02:11:13+00:00",
+   "equity": 10000.0,
+   "btc": 46173.205,
+   "exposure": 0.0
   }
  ],
  "trades": [],
  "regime": {
   "risk_on": false,
-  "btc_close": 47076.66,
-  "ma200": 68956.19895,
+  "btc_close": 46442.97,
+  "ma200": 68867.70005,
   "btc_closes_199": [
-   63885.99,
    61056.47,
    60884.62,
    63332.01,
@@ -635,98 +640,99 @@
    44038.03,
    44843.37,
    45741.63,
-   47076.66
+   47076.66,
+   46442.97
   ]
  },
  "forecasts": [
   {
    "asset": "PEPE",
    "symbol": "PEPEUSDT",
-   "forecast": -0.073,
+   "forecast": -0.019,
    "buyable": false
   },
   {
    "asset": "LTC",
    "symbol": "LTCUSDT",
-   "forecast": -0.79,
+   "forecast": -0.738,
    "buyable": false
   },
   {
    "asset": "WLD",
    "symbol": "WLDUSDT",
-   "forecast": -1.153,
+   "forecast": -1.132,
    "buyable": false
   },
   {
    "asset": "UNI",
    "symbol": "UNIUSDT",
-   "forecast": -1.17,
+   "forecast": -1.14,
    "buyable": false
   },
   {
    "asset": "TRX",
    "symbol": "TRXUSDT",
-   "forecast": -1.183,
-   "buyable": false
-  },
-  {
-   "asset": "NEAR",
-   "symbol": "NEARUSDT",
-   "forecast": -1.46,
+   "forecast": -1.178,
    "buyable": false
   },
   {
    "asset": "ETH",
    "symbol": "ETHUSDT",
-   "forecast": -1.496,
+   "forecast": -1.472,
    "buyable": false
   },
   {
    "asset": "LINK",
    "symbol": "LINKUSDT",
-   "forecast": -1.525,
+   "forecast": -1.489,
+   "buyable": false
+  },
+  {
+   "asset": "NEAR",
+   "symbol": "NEARUSDT",
+   "forecast": -1.552,
    "buyable": false
   },
   {
    "asset": "SUI",
    "symbol": "SUIUSDT",
-   "forecast": -1.54,
+   "forecast": -1.553,
    "buyable": false
   },
   {
    "asset": "ADA",
    "symbol": "ADAUSDT",
-   "forecast": -1.74,
+   "forecast": -1.7,
    "buyable": false
   },
   {
    "asset": "DOGE",
    "symbol": "DOGEUSDT",
-   "forecast": -1.748,
+   "forecast": -1.734,
    "buyable": false
   },
   {
    "asset": "SOL",
    "symbol": "SOLUSDT",
-   "forecast": -1.814,
+   "forecast": -1.811,
    "buyable": false
   },
   {
    "asset": "BNB",
    "symbol": "BNBUSDT",
-   "forecast": -1.839,
+   "forecast": -1.841,
    "buyable": false
   },
   {
    "asset": "XRP",
    "symbol": "XRPUSDT",
-   "forecast": -1.882,
+   "forecast": -1.866,
    "buyable": false
   },
   {
    "asset": "BTC",
    "symbol": "BTCUSDT",
-   "forecast": -1.933,
+   "forecast": -1.952,
    "buyable": false
   }
  ],
