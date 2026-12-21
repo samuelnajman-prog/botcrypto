@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T01:22:57+00:00",
+"updated": "2026-12-21T21:00:20+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -19,7 +19,7 @@
 },
 "capital": 25000.0,
 "equity": 21902.61,
-"equity_live": 21902.61,
+"equity_live": 22246.29,
 "history": [
 {
 "day": "2026-11-27",
@@ -151,182 +151,463 @@
 }
 ],
 "today": {
-"day": "2026-12-18",
-"closed": true,
+"day": "2026-12-21",
+"closed": false,
 "positions": [
 {
-"sym": "CBSH",
-"shares": 31,
-"open": 45.40999984741211,
-"entry": 45.3964,
-"stop": 52.2058,
-"gap": 0.0654,
-"status": "cl\u00f4ture",
-"exit": 45.1735,
-"exit_time": "15:55",
-"last": 45.15999984741211,
-"fees": 0.7,
-"pnl": 6.21,
-"ret": 0.00491
+"sym": "XE",
+"shares": 138,
+"open": 10.569999694824219,
+"entry": 10.5668,
+"stop": 12.1519,
+"gap": 0.1388,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 10.380000114440918,
+"fees": 0.69,
+"pnl": 25.09,
+"ret": 0.01768
 },
 {
-"sym": "BNAI",
-"shares": 88,
-"open": 16.34000015258789,
-"entry": 16.3351,
-"stop": 18.7854,
-"gap": 0.0615,
-"status": "cl\u00f4ture",
-"exit": 13.6941,
-"exit_time": "15:55",
-"last": 13.6899995803833,
+"sym": "XPEV",
+"shares": 144,
+"open": 10.109999656677246,
+"entry": 10.107,
+"stop": 11.623,
+"gap": 0.089,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 10.104999542236328,
+"fees": 0.72,
+"pnl": -0.43,
+"ret": 0.0002
+},
+{
+"sym": "TWST",
+"shares": 10,
+"open": 139.0500030517578,
+"entry": 139.0083,
+"stop": 159.8595,
+"gap": 0.0883,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 139.0399932861328,
+"fees": 0.35,
+"pnl": -0.67,
+"ret": -0.00023
+},
+{
+"sym": "OKLO",
+"shares": 63,
+"open": 22.81999969482422,
+"entry": 22.8132,
+"stop": 26.2351,
+"gap": 0.0745,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 21.861499786376953,
+"fees": 0.35,
+"pnl": 59.61,
+"ret": 0.04172
+},
+{
+"sym": "TXG",
+"shares": 19,
+"open": 74.16000366210938,
+"entry": 74.1378,
+"stop": 85.2584,
+"gap": 0.0655,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 73.13999938964844,
+"fees": 0.35,
+"pnl": 18.61,
+"ret": 0.01346
+},
+{
+"sym": "GTES",
+"shares": 62,
+"open": 23.18000030517578,
+"entry": 23.173,
+"stop": 26.649,
+"gap": 0.0646,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 22.959999084472656,
+"fees": 0.35,
+"pnl": 12.86,
+"ret": 0.00919
+},
+{
+"sym": "ALM",
+"shares": 176,
+"open": 8.289999961853027,
+"entry": 8.2875,
+"stop": 9.5306,
+"gap": 0.0547,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 8.300000190734863,
 "fees": 0.88,
-"pnl": 231.53,
-"ret": 0.16168
+"pnl": -3.08,
+"ret": -0.00151
 },
 {
-"sym": "BSY",
-"shares": 37,
-"open": 38.3650016784668,
-"entry": 38.3535,
-"stop": 44.1065,
-"gap": 0.0482,
-"status": "cl\u00f4ture",
-"exit": 38.7316,
-"exit_time": "15:55",
-"last": 38.720001220703125,
-"fees": 0.7,
-"pnl": -14.69,
-"ret": -0.00986
+"sym": "VST",
+"shares": 9,
+"open": 146.48500061035156,
+"entry": 146.4411,
+"stop": 168.4072,
+"gap": 0.0539,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 148.88999938964844,
+"fees": 0.35,
+"pnl": -22.39,
+"ret": -0.01672
 },
 {
-"sym": "KMX",
-"shares": 24,
-"open": 58.5,
-"entry": 58.4825,
-"stop": 67.2548,
-"gap": 0.0448,
-"status": "cl\u00f4ture",
-"exit": 60.2831,
-"exit_time": "15:55",
-"last": 60.26499938964844,
-"fees": 0.7,
-"pnl": -43.91,
-"ret": -0.03079
+"sym": "SHAZ",
+"shares": 45,
+"open": 32.04999923706055,
+"entry": 32.0404,
+"stop": 36.8464,
+"gap": 0.0479,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 31.75,
+"fees": 0.35,
+"pnl": 12.72,
+"ret": 0.00906
 },
 {
-"sym": "DRI",
-"shares": 5,
-"open": 246.8000030517578,
-"entry": 246.726,
-"stop": 283.7349,
-"gap": 0.041,
-"status": "cl\u00f4ture",
-"exit": 245.4936,
-"exit_time": "15:55",
-"last": 245.4199981689453,
-"fees": 0.7,
-"pnl": 5.46,
-"ret": 0.005
+"sym": "LEU",
+"shares": 17,
+"open": 82.25,
+"entry": 82.2253,
+"stop": 94.5591,
+"gap": 0.0468,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 79.87760162353516,
+"fees": 0.35,
+"pnl": 39.56,
+"ret": 0.02855
 },
 {
-"sym": "NTSK",
-"shares": 38,
-"open": 37.21500015258789,
-"entry": 37.2038,
-"stop": 42.7844,
-"gap": 0.0377,
-"status": "cl\u00f4ture",
-"exit": 39.2918,
-"exit_time": "15:55",
-"last": 39.279998779296875,
-"fees": 0.7,
-"pnl": -80.04,
-"ret": -0.05612
+"sym": "RDW",
+"shares": 209,
+"open": 6.96999979019165,
+"entry": 6.9679,
+"stop": 8.0131,
+"gap": 0.042,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 6.829999923706055,
+"fees": 1.04,
+"pnl": 27.78,
+"ret": 0.01979
 },
 {
-"sym": "SMDS",
-"shares": 143,
-"open": 10.09000015258789,
-"entry": 10.087,
-"stop": 11.6,
-"gap": 0.032,
-"status": "cl\u00f4ture",
-"exit": 9.863,
-"exit_time": "15:55",
-"last": 9.859999656677246,
-"fees": 1.43,
-"pnl": 30.6,
-"ret": 0.02221
+"sym": "EQPT",
+"shares": 84,
+"open": 17.360000610351562,
+"entry": 17.3548,
+"stop": 19.958,
+"gap": 0.0422,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 17.799999237060547,
+"fees": 0.42,
+"pnl": -37.82,
+"ret": -0.02565
+},
+{
+"sym": "IREN",
+"shares": 99,
+"open": 14.649999618530273,
+"entry": 14.6456,
+"stop": 16.8424,
+"gap": 0.043,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 13.489999771118164,
+"fees": 0.49,
+"pnl": 113.91,
+"ret": 0.0789
+},
+{
+"sym": "ORCL",
+"shares": 11,
+"open": 124.51000213623047,
+"entry": 124.4726,
+"stop": 143.1435,
+"gap": 0.0411,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 120.98999786376953,
+"fees": 0.35,
+"pnl": 37.96,
+"ret": 0.02798
+},
+{
+"sym": "CRWV",
+"shares": 25,
+"open": 57.29499816894531,
+"entry": 57.2778,
+"stop": 65.8695,
+"gap": 0.0395,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 54.8650016784668,
+"fees": 0.35,
+"pnl": 59.97,
+"ret": 0.04212
 }
 ],
 "skipped": [],
 "selection": {
-"scanned": 1708,
-"candidates": 9,
+"scanned": 1736,
+"candidates": 46,
 "picked": [
 {
-"sym": "CBSH",
-"gap": 0.0654,
-"prev_close": 45.2400016784668,
-"dvol20": 57770412,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "BNAI",
-"gap": 0.0615,
-"prev_close": 16.110000610351562,
-"dvol20": 58571520,
+"sym": "XE",
+"gap": 0.1388,
+"prev_close": 9.510000228881836,
+"dvol20": 72467842,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-18T12:14+00:00",
-"title": "BEN Co-Founder Dr. Patrick Nunally Elected to the Governing Board of the IEEE-HKN",
-"link": "https://finance.yahoo.com/technology/ai/articles/ben-co-founder-dr-patrick-121400199.html?.tsrc=rss",
+"t": "2026-12-21T14:04+00:00",
+"title": "Amazon Stock Climbs on Major Nuclear Energy Deal",
+"link": "https://finance.yahoo.com/energy/articles/amazon-stock-climbs-major-nuclear-140430170.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T12:06+00:00",
+"title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+"link": "https://stocktwits.com/news-articles/markets/equity/xe-stock-rockets-after-x-energy-teams-up-with-vistra-amazon-for-960-mw-smr-nuclear-project-in-pennsylvania/cNdQIKLRa3M?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T11:38+00:00",
+"title": "Vistra and X-Energy Shares Rise Following Amazon Agreement to Explore 960 MW Nuclear Power Development at Beaver Valley",
+"link": "https://investorshub.advfn.com/market-news/article/42261/vistra-and-x-energy-shares-rise-following-amazon-agreement-to-explore-960-mw-nuclear-power-development-at-beaver-valley?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "BSY",
-"gap": 0.0482,
-"prev_close": 38.15999984741211,
-"dvol20": 89622854,
+"sym": "XPEV",
+"gap": 0.089,
+"prev_close": 9.350000381469727,
+"dvol20": 89848145,
+"pre_volume": 0,
+"themes": [
+"capital"
+],
+"news": [
+{
+"t": "2026-12-21T14:24+00:00",
+"title": "AI-Defined Vehicle (AIDV) OEM Deployment Strategies Report 2026: How 22 Automakers Invest in AI Chips, Foundation Models and Operating Systems, Profiling Li Aut",
+"link": "https://finance.yahoo.com/technology/ai/articles/ai-defined-vehicle-aidv-oem-142400653.html?.tsrc=rss",
+"tags": [
+"capital"
+]
+},
+{
+"t": "2026-12-21T14:19+00:00",
+"title": "China Autonomous Driving Domain Controller and CCU Industry Report 2026: One-Chip Solutions Forecast to Reach 3.6 Million Vehicles by 2030, Profiling Desay SV, ",
+"link": "https://finance.yahoo.com/technology/ai/articles/china-autonomous-driving-domain-controller-141900155.html?.tsrc=rss",
+"tags": [
+"capital"
+]
+},
+{
+"t": "2026-12-21T11:00+00:00",
+"title": "Humanoid robots can dance and work, but getting them into your homes presents more issues",
+"link": "https://financialpost.com/technology/humanoid-robots-can-work-dont-expect-homes/?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "TWST",
+"gap": 0.0883,
+"prev_close": 130.3800048828125,
+"dvol20": 254593515,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "KMX",
-"gap": 0.0448,
-"prev_close": 56.290000915527344,
-"dvol20": 133179899,
+"sym": "OKLO",
+"gap": 0.0745,
+"prev_close": 21.889999389648438,
+"dvol20": 179110064,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-21T13:30+00:00",
+"title": "Nuclear stocks rally as AI funding fears ease, Wedbush says",
+"link": "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T13:21+00:00",
+"title": "Can OKLO's Aurora Powerhouse Drive Its Next Phase of Growth?",
+"link": "https://finance.yahoo.com/energy/articles/oklos-aurora-powerhouse-drive-next-132100988.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T07:42+00:00",
+"title": "Oil\u2019s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 \u2014 BDCO, CNEY, ECO Are Among The Standouts",
+"link": "https://stocktwits.com/news-articles/markets/equity/energy-stocks-2026-xle-oil-nuclear-clean-energy-performance-smr-oklo-cney-bdco/cNdQGWgRa3B?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "TXG",
+"gap": 0.0655,
+"prev_close": 71.33000183105469,
+"dvol20": 148872258,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "GTES",
+"gap": 0.0646,
+"prev_close": 22.989999771118164,
+"dvol20": 64531338,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-21T13:06+00:00",
+"title": "Gates Industrial (GTES) Stock Looks Reasonable With Cash Flow Support",
+"link": "https://finance.yahoo.com/markets/stocks/articles/gates-industrial-gtes-stock-looks-130629945.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "ALM",
+"gap": 0.0547,
+"prev_close": 7.900000095367432,
+"dvol20": 52648217,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-21T11:30+00:00",
+"title": "Almonty\u2019s Sangdong Processing Plant Achieves Continuous 24/7 Operation, Reaching Steady State as Commissioning Concludes",
+"link": "https://finance.yahoo.com/markets/commodities/articles/almonty-sangdong-processing-plant-achieves-113000141.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "VST",
+"gap": 0.0539,
+"prev_close": 139.86000061035156,
+"dvol20": 625802735,
+"pre_volume": 0,
+"themes": [
+"contrat"
+],
+"news": [
+{
+"t": "2026-12-21T14:04+00:00",
+"title": "Amazon Stock Climbs on Major Nuclear Energy Deal",
+"link": "https://finance.yahoo.com/energy/articles/amazon-stock-climbs-major-nuclear-140430170.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T12:06+00:00",
+"title": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
+"link": "https://stocktwits.com/news-articles/markets/equity/xe-stock-rockets-after-x-energy-teams-up-with-vistra-amazon-for-960-mw-smr-nuclear-project-in-pennsylvania/cNdQIKLRa3M?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T11:40+00:00",
+"title": "Amazon Backs 960 MW Nuclear Expansion in Pennsylvania",
+"link": "https://finance.yahoo.com/energy/articles/amazon-backs-960-mw-nuclear-114000618.html?.tsrc=rss",
+"tags": [
+"contrat"
+]
+}
+]
+},
+{
+"sym": "SHAZ",
+"gap": 0.0479,
+"prev_close": 31.299999237060547,
+"dvol20": 85016246,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "LEU",
+"gap": 0.0468,
+"prev_close": 79.69000244140625,
+"dvol20": 72513095,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-21T13:21+00:00",
+"title": "Can OKLO's Aurora Powerhouse Drive Its Next Phase of Growth?",
+"link": "https://finance.yahoo.com/energy/articles/oklos-aurora-powerhouse-drive-next-132100988.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T11:37+00:00",
+"title": "BWX Technologies Just Gained 15% in a Month on New Nuclear Contracts. Did November Mark the Bottom?",
+"link": "https://www.tikr.com/blog/bwx-technologies-just-gained-12-in-a-month-on-new-nuclear-contracts-did-november-mark-the-bottom?ref=yahoofinance&tlnk=yf-261221-vpxr6q3r&.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "RDW",
+"gap": 0.042,
+"prev_close": 6.659999847412109,
+"dvol20": 75755155,
 "pre_volume": 0,
 "themes": [
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-18T14:14+00:00",
-"title": "Company News for Dec 18, 2026",
-"link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-18-2026-141400551.html?.tsrc=rss",
+"t": "2026-12-21T12:00+00:00",
+"title": "SpaceMD Achieves Vascular Tissue Bioprint in Space to Advance New Treatments for Premature Aging",
+"link": "https://finance.yahoo.com/healthcare/articles/spacemd-achieves-vascular-tissue-bioprint-120000127.html?.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-12-18T14:00+00:00",
-"title": "KMX Q3 Earnings Call Takeaways Highlight Pricing and Loan Sales",
-"link": "https://finance.yahoo.com/markets/stocks/articles/kmx-q3-earnings-call-takeaways-140000022.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-18T11:46+00:00",
-"title": "CarMax Stock Post Q3 Analysis: Is the Stock a Buy, Hold or Sell?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/carmax-stock-post-q3-analysis-114600481.html?.tsrc=rss",
+"t": "2026-12-20T20:36+00:00",
+"title": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
+"link": "https://www.tikr.com/blog/redwire-is-down-77-from-its-may-high-despite-a-record-620-million-backlog-time-to-buy?ref=yahoofinance&tlnk=yf-261220-v696hmxc&.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
@@ -334,115 +615,369 @@
 ]
 },
 {
-"sym": "DRI",
-"gap": 0.041,
-"prev_close": 231.50999450683594,
-"dvol20": 255118370,
+"sym": "EQPT",
+"gap": 0.0422,
+"prev_close": 17.540000915527344,
+"dvol20": 58161523,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "IREN",
+"gap": 0.043,
+"prev_close": 14.180000305175781,
+"dvol20": 1121527708,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-21T14:24+00:00",
+"title": "\u2018Big Short\u2019 Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
+"link": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T14:14+00:00",
+"title": "IREN vs. CIFR: Which Stock Could Lead the 2027 AI Infrastructure Race?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/iren-vs-cifr-stock-could-141400151.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T13:11+00:00",
+"title": "CRWV vs. IREN: Which Neocloud Stock Has Greater Upside Potential?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/crwv-vs-iren-neocloud-stock-131100423.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "ORCL",
+"gap": 0.0411,
+"prev_close": 120.45999908447266,
+"dvol20": 4316862844,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "CRWV",
+"gap": 0.0395,
+"prev_close": 55.5099983215332,
+"dvol20": 2801240205,
 "pre_volume": 0,
 "themes": [
-"contrat",
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-18T14:19+00:00",
-"title": "Darden revenue tops $3.2B as restaurant sales continue to grow",
-"link": "https://www.proactiveinvestors.com/companies/news/1103828/darden-revenue-tops-3-2b-as-restaurant-sales-continue-to-grow-1103828.html?.tsrc=rss",
+"t": "2026-12-21T14:24+00:00",
+"title": "\u2018Big Short\u2019 Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
+"link": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T14:22+00:00",
+"title": "\u2018As NVIDIA Goes, Goes the Market,\u2019 Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan",
+"link": "https://247wallst.com/investing/2026/12/21/as-nvidia-goes-goes-the-market-says-suze-orman-nvda-stock-surged-11-last-week-as-bernstein-touted-its-chip-rental-plan/?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
 },
 {
-"t": "2026-12-18T14:18+00:00",
-"title": "DRI Q2 Earnings Miss Estimates, Revenues Beat, Outlook Updated",
-"link": "https://finance.yahoo.com/markets/stocks/articles/dri-q2-earnings-miss-estimates-141800144.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-18T13:30+00:00",
-"title": "Compared to Estimates, Darden Restaurants (DRI) Q2 Earnings: A Look at Key Metrics",
-"link": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-darden-restaurants-dri-133002995.html?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
+"t": "2026-12-21T14:20+00:00",
+"title": "AI\u2019s Build-Out \u201cReally Comes Down to a Financing Question.\u201d Micron\u2019s Neocloud Buyers Feel It First",
+"link": "https://www.tikr.com/blog/ais-build-out-really-comes-down-to-a-financing-question-microns-neocloud-buyers-feel-it-first?ref=yahoofinance&tlnk=yf-261221-3fvc4h69&.tsrc=rss",
+"tags": []
 }
 ]
-},
-{
-"sym": "NTSK",
-"gap": 0.0377,
-"prev_close": 36.040000915527344,
-"dvol20": 394822083,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "SMDS",
-"gap": 0.032,
-"prev_close": 9.699999809265137,
-"dvol20": 291199649,
-"pre_volume": 0,
-"themes": [],
-"news": []
 }
 ],
 "rejected": [
 {
-"sym": "NAMS",
-"gap": 0.05415458606947965,
+"sym": "ASTS",
+"gap": 0.1651,
+"prev_close": 28.1200008392334,
+"dvol20": 414259158,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"rachat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-21T14:05+00:00",
+"title": "Musk Calls Starship\u2019s Launch Push \u201cPrudent\u201d and Eyes Monday for the First Double Catch. SpaceX\u2019s Reuse Math Rides on It",
+"link": "https://www.tikr.com/blog/musk-calls-starships-launch-push-prudent-and-eyes-monday-for-the-first-double-catch-spacexs-reuse-math-rides-on-it?ref=yahoofinance&tlnk=yf-261221-77q78jj3&.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T14:00+00:00",
+"title": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-Device Satellite Partner to Help End Dead Zones",
+"link": "https://finance.yahoo.com/technology/articles/t-t-mobile-verizon-joint-140000400.html?.tsrc=rss",
+"tags": [
+"contrat"
+]
+},
+{
+"t": "2026-12-21T12:25+00:00",
+"title": "Rocket Lab Shed More Than 45% of Its Value Over 6 Months: Here\u2019s Why One Respected Wall Street Pro Predicts 80% Gains From Here",
+"link": "https://247wallst.com/investing/2026/12/21/rocket-lab-shed-more-than-45-of-its-value-over-6-months-heres-why-one-respected-wall-street-pro-predicts-80-gains-from-here/?.tsrc=rss",
+"tags": []
+}
+],
+"why": "annonce de rachat / fusion : pas de reflux attendu"
+},
+{
+"sym": "BETA",
+"gap": 0.06619987010360928,
 "why": "liquidit\u00e9 35 M$/j < 50 M$"
 },
 {
-"sym": "RPD",
-"gap": 0.034846855719754766,
-"why": "liquidit\u00e9 31 M$/j < 50 M$"
+"sym": "AGLT",
+"gap": 0.07116384322979585,
+"why": "liquidit\u00e9 43 M$/j < 50 M$"
+},
+{
+"sym": "UUUU",
+"gap": 0.0558,
+"prev_close": 5.909999847412109,
+"dvol20": 62371845,
+"pre_volume": 0,
+"themes": [
+"rachat"
+],
+"news": [
+{
+"t": "2026-12-21T13:29+00:00",
+"title": "UUUU Stock Gains After Energy Fuels Lands Australian Supply Deal For 1,048 Tonnes Of Rare Earth Feedstock",
+"link": "https://stocktwits.com/news-articles/markets/equity/uuuu-stock-gains-after-energy-fuels-lands-australian-supply-deal-for-1-048-tonnes-of-rare-earth-feedstock/cNdQJ81Ra3U?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-21T11:15+00:00",
+"title": "Energy Fuels Inc. (NYSE American: UUUU) Expands Rare Earth Feedstock Supply with Additional Australian Monazite Purchase",
+"link": "https://canadianmarkets.news/energy-fuels-inc-nyse-american-uuuu-expands-rare-earth-feedstock-supply-with-additional-australian-monazite-purchase/?.tsrc=rss",
+"tags": [
+"rachat"
+]
+},
+{
+"t": "2026-12-21T11:15+00:00",
+"title": "Energy Fuels Announces Australian Monazite Purchase Agreement to Support Rare Earth Magnet Supply Chain",
+"link": "https://finance.yahoo.com/news/energy-fuels-announces-australian-monazite-111500780.html?.tsrc=rss",
+"tags": []
+}
+],
+"why": "annonce de rachat / fusion : pas de reflux attendu"
+},
+{
+"sym": "PS",
+"gap": 0.050691207298904306,
+"why": "liquidit\u00e9 38 M$/j < 50 M$"
+},
+{
+"sym": "WGS",
+"gap": 0.04777124065184113,
+"why": "liquidit\u00e9 47 M$/j < 50 M$"
+},
+{
+"sym": "GGAL",
+"gap": 0.042187500000000044,
+"why": "liquidit\u00e9 44 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"CBSH",
-0.06543
+"ASTS",
+0.16464
 ],
 [
-"BNAI",
-0.05948
+"XE",
+0.1394
 ],
 [
-"NAMS",
-0.05372
+"XPEV",
+0.08842
+],
+[
+"TWST",
+0.08838
+],
+[
+"OKLO",
+0.07495
+],
+[
+"BETA",
+0.06552
+],
+[
+"TXG",
+0.06532
+],
+[
+"AGLT",
+0.06406
+],
+[
+"GTES",
+0.06348
+],
+[
+"UUUU",
+0.05763
+],
+[
+"ALM",
+0.05668
+],
+[
+"VST",
+0.05399
+],
+[
+"PS",
+0.0513
+],
+[
+"SHAZ",
+0.04759
+],
+[
+"LEU",
+0.04615
+],
+[
+"WGS",
+0.04591
+],
+[
+"RDW",
+0.04518
+],
+[
+"EQPT",
+0.04278
+],
+[
+"IREN",
+0.04228
+],
+[
+"GGAL",
+0.04219
+],
+[
+"ORCL",
+0.04083
+],
+[
+"CRWV",
+0.03945
+],
+[
+"SMG",
+0.03862
+],
+[
+"GOOG",
+0.03855
+],
+[
+"QBTS",
+0.03835
+],
+[
+"KRMN",
+0.03773
+],
+[
+"GOOGL",
+0.03768
+],
+[
+"SLF",
+0.03757
+],
+[
+"RKLB",
+0.03753
+],
+[
+"BILI",
+0.03672
+],
+[
+"LUNR",
+0.03618
+],
+[
+"MTZ",
+0.03588
+],
+[
+"U",
+0.03584
+],
+[
+"BIDU",
+0.0345
+],
+[
+"USAR",
+0.03441
+],
+[
+"WH",
+0.03416
+],
+[
+"CGON",
+0.03399
+],
+[
+"TEM",
+0.03382
+],
+[
+"NHP",
+0.03353
 ],
 [
 "BSY",
-0.04794
+0.03306
 ],
 [
-"KMX",
-0.04613
+"LI",
+0.03253
 ],
 [
-"DRI",
-0.03875
+"NSIT",
+0.03137
 ],
 [
-"NTSK",
-0.03774
+"BNAI",
+0.03121
 ],
 [
-"RPD",
-0.03376
+"UEC",
+0.03078
 ],
 [
-"SMDS",
-0.03302
+"MP",
+0.03076
+],
+[
+"MT",
+0.03019
 ]
 ],
-"selected_at": "2026-12-18T17:33:29+00:00",
-"fetched": 1708
+"selected_at": "2026-12-21T21:00:20+00:00",
+"fetched": 1736
 },
-"pnl": 135.16
+"pnl": 343.68
 },
 "backtest": {
 "samples": {
