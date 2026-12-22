@@ -10830,6 +10830,227 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-22": {
+   "selection": {
+    "scanned": 1736,
+    "candidates": 8,
+    "picked": [
+     {
+      "sym": "MP",
+      "gap": 0.0659,
+      "prev_close": 35.83000183105469,
+      "dvol20": 254155218,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-22T11:00+00:00",
+        "title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
+        "link": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "AMRZ",
+      "gap": 0.0491,
+      "prev_close": 43.34000015258789,
+      "dvol20": 188083398,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-22T09:18+00:00",
+        "title": "Amrize shares up 4% after Elliott sees room for sharper focus",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/amrize-shares-4-elliott-sees-091826554.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-22T06:30+00:00",
+        "title": "Elliott Management Statement on Amrize Ltd",
+        "link": "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "GTES",
+      "gap": 0.0453,
+      "prev_close": 22.959999084472656,
+      "dvol20": 61729285,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "CSGP",
+      "gap": 0.0411,
+      "prev_close": 33.130001068115234,
+      "dvol20": 163734456,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-22T04:30+00:00",
+        "title": "CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here\u2019s What You Need to Know",
+        "link": "https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "GILD",
+      "gap": 0.0341,
+      "prev_close": 155.66000366210938,
+      "dvol20": 1372793535,
+      "pre_volume": 0,
+      "themes": [
+       "sant\u00e9/FDA"
+      ],
+      "news": [
+       {
+        "t": "2026-12-22T14:22+00:00",
+        "title": "Sector Update: Healthcare Stocks Advance Premarket Tuesday",
+        "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-premarket-142237340.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-22T13:50+00:00",
+        "title": "How Low Could Gilead Stock Go If Markets Turn?",
+        "link": "https://www.trefis.com/stock/gild/articles/637463/how-low-could-gilead-stock-go-if-markets-turn/2026-12-22?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-22T13:37+00:00",
+        "title": "Nvidia, ASML ADRs drop premarket; Gilead Sciences jumps",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-asml-adrs-drop-premarket-133727367.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "UTI",
+      "gap": 0.033295096332788265,
+      "why": "liquidit\u00e9 33 M$/j < 50 M$"
+     },
+     {
+      "sym": "TALO",
+      "gap": 0.03260868138011053,
+      "why": "liquidit\u00e9 34 M$/j < 50 M$"
+     },
+     {
+      "sym": "NOG",
+      "gap": 0.032338288865382925,
+      "why": "liquidit\u00e9 41 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "MP",
+      0.06527
+     ],
+     [
+      "AMRZ",
+      0.04963
+     ],
+     [
+      "GTES",
+      0.04507
+     ],
+     [
+      "CSGP",
+      0.04105
+     ],
+     [
+      "GILD",
+      0.03438
+     ],
+     [
+      "UTI",
+      0.0329
+     ],
+     [
+      "TALO",
+      0.03261
+     ],
+     [
+      "NOG",
+      0.0326
+     ]
+    ],
+    "selected_at": "2026-12-22T18:58:20+00:00",
+    "fetched": 1736
+   },
+   "positions": {
+    "MP": {
+     "shares": 38,
+     "open": 38.34000015258789,
+     "entry": 38.3285,
+     "stop": 44.0778,
+     "gap": 0.0659,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 41.63850021362305,
+     "fees": 0.35
+    },
+    "AMRZ": {
+     "shares": 32,
+     "open": 45.435001373291016,
+     "entry": 45.4214,
+     "stop": 52.2346,
+     "gap": 0.0491,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 45.224998474121094,
+     "fees": 0.35
+    },
+    "GTES": {
+     "shares": 65,
+     "open": 22.700000762939453,
+     "entry": 22.6932,
+     "stop": 26.0972,
+     "gap": 0.0453,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 22.844999313354492,
+     "fees": 0.35
+    },
+    "CSGP": {
+     "shares": 44,
+     "open": 33.56999969482422,
+     "entry": 33.5599,
+     "stop": 38.5939,
+     "gap": 0.0411,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 32.41999816894531,
+     "fees": 0.35
+    },
+    "GILD": {
+     "shares": 9,
+     "open": 160.60499572753906,
+     "entry": 160.5568,
+     "stop": 184.6403,
+     "gap": 0.0341,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 161.5850067138672,
+     "fees": 0.35
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -10970,7 +11191,7 @@
    "stops": 0
   }
  ],
- "last_run": "2026-12-22T03:22:20+00:00",
+ "last_run": "2026-12-22T18:58:20+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 17,
