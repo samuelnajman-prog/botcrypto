@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 22237.35,
+ "equity": 22179.12,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -10995,11 +10995,11 @@
      "entry": 38.3285,
      "stop": 44.0778,
      "gap": 0.0659,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 41.63850021362305,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 40.8523,
+     "exit_time": "15:55",
+     "last": 40.84000015258789,
+     "fees": 0.7
     },
     "AMRZ": {
      "shares": 32,
@@ -11007,11 +11007,11 @@
      "entry": 45.4214,
      "stop": 52.2346,
      "gap": 0.0491,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 45.224998474121094,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 45.2436,
+     "exit_time": "15:55",
+     "last": 45.22999954223633,
+     "fees": 0.7
     },
     "GTES": {
      "shares": 65,
@@ -11019,11 +11019,11 @@
      "entry": 22.6932,
      "stop": 26.0972,
      "gap": 0.0453,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 22.844999313354492,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 22.9469,
+     "exit_time": "15:55",
+     "last": 22.940000534057617,
+     "fees": 0.7
     },
     "CSGP": {
      "shares": 44,
@@ -11031,11 +11031,11 @@
      "entry": 33.5599,
      "stop": 38.5939,
      "gap": 0.0411,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 32.41999816894531,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 32.1696,
+     "exit_time": "15:55",
+     "last": 32.15999984741211,
+     "fees": 0.7
     },
     "GILD": {
      "shares": 9,
@@ -11043,14 +11043,15 @@
      "entry": 160.5568,
      "stop": 184.6403,
      "gap": 0.0341,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 161.5850067138672,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 161.5785,
+     "exit_time": "15:55",
+     "last": 161.52999877929688,
+     "fees": 0.7
     }
    },
-   "skipped": []
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -11189,17 +11190,25 @@
    "ret": 0.01528,
    "equity": 22237.35,
    "stops": 0
+  },
+  {
+   "day": "2026-12-22",
+   "trades": 5,
+   "pnl": -58.23,
+   "ret": -0.00262,
+   "equity": 22179.12,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-22T18:58:20+00:00",
+ "last_run": "2026-12-22T23:46:46+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 17,
+  "since_change": 18,
   "journal": [],
   "last_train": "2026-12-18",
   "trained_at_n": 16,
   "model_rows": 34689,
-  "sessions": 17,
-  "live_rows": 714
+  "sessions": 18,
+  "live_rows": 722
  }
 }
