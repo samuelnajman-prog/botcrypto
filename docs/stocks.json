@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T21:00:20+00:00",
+"updated": "2026-12-22T02:36:50+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 21902.61,
-"equity_live": 22246.29,
+"equity": 22237.35,
+"equity_live": 22237.35,
 "history": [
 {
 "day": "2026-11-27",
@@ -148,11 +148,19 @@
 "ret": 0.00621,
 "equity": 21902.61,
 "stops": 0
+},
+{
+"day": "2026-12-21",
+"trades": 15,
+"pnl": 334.74,
+"ret": 0.01528,
+"equity": 22237.35,
+"stops": 0
 }
 ],
 "today": {
 "day": "2026-12-21",
-"closed": false,
+"closed": true,
 "positions": [
 {
 "sym": "XE",
@@ -161,13 +169,13 @@
 "entry": 10.5668,
 "stop": 12.1519,
 "gap": 0.1388,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 10.3831,
+"exit_time": "15:55",
 "last": 10.380000114440918,
-"fees": 0.69,
-"pnl": 25.09,
-"ret": 0.01768
+"fees": 1.38,
+"pnl": 23.97,
+"ret": 0.01738
 },
 {
 "sym": "XPEV",
@@ -176,13 +184,13 @@
 "entry": 10.107,
 "stop": 11.623,
 "gap": 0.089,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 10.104999542236328,
-"fees": 0.72,
-"pnl": -0.43,
-"ret": 0.0002
+"status": "cl\u00f4ture",
+"exit": 10.078,
+"exit_time": "15:55",
+"last": 10.074999809265137,
+"fees": 1.44,
+"pnl": 2.74,
+"ret": 0.00287
 },
 {
 "sym": "TWST",
@@ -191,13 +199,13 @@
 "entry": 139.0083,
 "stop": 159.8595,
 "gap": 0.0883,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 139.0817,
+"exit_time": "15:55",
 "last": 139.0399932861328,
-"fees": 0.35,
-"pnl": -0.67,
-"ret": -0.00023
+"fees": 0.7,
+"pnl": -1.43,
+"ret": -0.00053
 },
 {
 "sym": "OKLO",
@@ -206,13 +214,13 @@
 "entry": 22.8132,
 "stop": 26.2351,
 "gap": 0.0745,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 21.861499786376953,
-"fees": 0.35,
-"pnl": 59.61,
-"ret": 0.04172
+"status": "cl\u00f4ture",
+"exit": 21.8766,
+"exit_time": "15:55",
+"last": 21.8700008392334,
+"fees": 0.7,
+"pnl": 58.31,
+"ret": 0.04106
 },
 {
 "sym": "TXG",
@@ -221,13 +229,13 @@
 "entry": 74.1378,
 "stop": 85.2584,
 "gap": 0.0655,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 73.1619,
+"exit_time": "15:55",
 "last": 73.13999938964844,
-"fees": 0.35,
-"pnl": 18.61,
-"ret": 0.01346
+"fees": 0.7,
+"pnl": 17.84,
+"ret": 0.01316
 },
 {
 "sym": "GTES",
@@ -236,13 +244,13 @@
 "entry": 23.173,
 "stop": 26.649,
 "gap": 0.0646,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 22.959999084472656,
-"fees": 0.35,
-"pnl": 12.86,
-"ret": 0.00919
+"status": "cl\u00f4ture",
+"exit": 22.9719,
+"exit_time": "15:55",
+"last": 22.96500015258789,
+"fees": 0.7,
+"pnl": 11.77,
+"ret": 0.00868
 },
 {
 "sym": "ALM",
@@ -251,13 +259,13 @@
 "entry": 8.2875,
 "stop": 9.5306,
 "gap": 0.0547,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 8.3025,
+"exit_time": "15:55",
 "last": 8.300000190734863,
-"fees": 0.88,
-"pnl": -3.08,
-"ret": -0.00151
+"fees": 1.76,
+"pnl": -4.4,
+"ret": -0.00181
 },
 {
 "sym": "VST",
@@ -266,13 +274,13 @@
 "entry": 146.4411,
 "stop": 168.4072,
 "gap": 0.0539,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 148.88999938964844,
-"fees": 0.35,
-"pnl": -22.39,
-"ret": -0.01672
+"status": "cl\u00f4ture",
+"exit": 148.9197,
+"exit_time": "15:55",
+"last": 148.875,
+"fees": 0.7,
+"pnl": -23.01,
+"ret": -0.01693
 },
 {
 "sym": "SHAZ",
@@ -281,13 +289,13 @@
 "entry": 32.0404,
 "stop": 36.8464,
 "gap": 0.0479,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 31.7595,
+"exit_time": "15:55",
 "last": 31.75,
-"fees": 0.35,
-"pnl": 12.72,
-"ret": 0.00906
+"fees": 0.7,
+"pnl": 11.94,
+"ret": 0.00877
 },
 {
 "sym": "LEU",
@@ -296,13 +304,13 @@
 "entry": 82.2253,
 "stop": 94.5591,
 "gap": 0.0468,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 79.87760162353516,
-"fees": 0.35,
-"pnl": 39.56,
-"ret": 0.02855
+"status": "cl\u00f4ture",
+"exit": 79.8339,
+"exit_time": "15:55",
+"last": 79.80999755859375,
+"fees": 0.7,
+"pnl": 39.95,
+"ret": 0.02908
 },
 {
 "sym": "RDW",
@@ -311,13 +319,13 @@
 "entry": 6.9679,
 "stop": 8.0131,
 "gap": 0.042,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 6.832,
+"exit_time": "15:55",
 "last": 6.829999923706055,
-"fees": 1.04,
-"pnl": 27.78,
-"ret": 0.01979
+"fees": 2.09,
+"pnl": 26.31,
+"ret": 0.0195
 },
 {
 "sym": "EQPT",
@@ -326,13 +334,13 @@
 "entry": 17.3548,
 "stop": 19.958,
 "gap": 0.0422,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 17.8053,
+"exit_time": "15:55",
 "last": 17.799999237060547,
-"fees": 0.42,
-"pnl": -37.82,
-"ret": -0.02565
+"fees": 0.84,
+"pnl": -38.68,
+"ret": -0.02596
 },
 {
 "sym": "IREN",
@@ -341,13 +349,13 @@
 "entry": 14.6456,
 "stop": 16.8424,
 "gap": 0.043,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 13.494,
+"exit_time": "15:55",
 "last": 13.489999771118164,
-"fees": 0.49,
-"pnl": 113.91,
-"ret": 0.0789
+"fees": 0.99,
+"pnl": 113.02,
+"ret": 0.07863
 },
 {
 "sym": "ORCL",
@@ -356,13 +364,13 @@
 "entry": 124.4726,
 "stop": 143.1435,
 "gap": 0.0411,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 121.0263,
+"exit_time": "15:55",
 "last": 120.98999786376953,
-"fees": 0.35,
-"pnl": 37.96,
-"ret": 0.02798
+"fees": 0.7,
+"pnl": 37.21,
+"ret": 0.02769
 },
 {
 "sym": "CRWV",
@@ -371,13 +379,13 @@
 "entry": 57.2778,
 "stop": 65.8695,
 "gap": 0.0395,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 54.8815,
+"exit_time": "15:55",
 "last": 54.8650016784668,
-"fees": 0.35,
-"pnl": 59.97,
-"ret": 0.04212
+"fees": 0.7,
+"pnl": 59.21,
+"ret": 0.04184
 }
 ],
 "skipped": [],
@@ -977,7 +985,7 @@
 "selected_at": "2026-12-21T21:00:20+00:00",
 "fetched": 1736
 },
-"pnl": 343.68
+"pnl": 334.75
 },
 "backtest": {
 "samples": {
@@ -3907,11 +3915,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 16,
-"live_rows": 668,
+"sessions": 17,
+"live_rows": 714,
 "model_rows": 34689,
 "last_train": "2026-12-18",
-"since_change": 16,
+"since_change": 17,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3922,51 +3930,51 @@
 "board": [
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.09474962033422618,
+"live_ret": -0.07538138158971841,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.09753280149292176,
+"live_ret": -0.07822411016022579,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
 "name": "N20_stop25_gap3_liq50",
-"live_ret": -0.09941574639580286,
+"live_ret": -0.08425112985916416,
 "hist_cagr": 0.3964690961124526,
 "hist_sharpe": 1.2180285531858825
 },
 {
 "name": "N20_stop15_gap3_liq50",
-"live_ret": -0.10045290090111347,
+"live_ret": -0.08530574863869378,
 "hist_cagr": 0.3419440098413451,
 "hist_sharpe": 1.1196478052144387
 },
 {
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.10931561896722508,
+"live_ret": -0.09617948838547652,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.11066997613512897,
+"live_ret": -0.0975538200954188,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
-"name": "N20_stop25_gap5_liq50",
-"live_ret": -0.1111135184671943,
-"hist_cagr": 0.49431352209363144,
-"hist_sharpe": 1.6041402192099223
+"name": "N20_stop15_gap3_liq100",
+"live_ret": -0.10379670179756639,
+"hist_cagr": 0.3179366166644584,
+"hist_sharpe": 1.0704025570730105
 },
 {
-"name": "N20_stop15_gap5_liq50",
-"live_ret": -0.1121294473373996,
-"hist_cagr": 0.44680425310355054,
-"hist_sharpe": 1.5310354364480623
+"name": "N20_stop25_gap3_liq100",
+"live_ret": -0.10517524834318837,
+"hist_cagr": 0.34158136158279895,
+"hist_sharpe": 1.107493623463464
 }
 ],
 "model_top": [
