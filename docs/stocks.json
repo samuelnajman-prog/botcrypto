@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T02:30:11+00:00",
+"updated": "2026-12-23T18:51:13+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -19,7 +19,7 @@
 },
 "capital": 25000.0,
 "equity": 22179.12,
-"equity_live": 22179.12,
+"equity_live": 21691.25,
 "history": [
 {
 "day": "2026-11-27",
@@ -167,243 +167,352 @@
 }
 ],
 "today": {
-"day": "2026-12-22",
-"closed": true,
+"day": "2026-12-23",
+"closed": false,
 "positions": [
 {
+"sym": "USAR",
+"shares": 247,
+"open": 5.980000019073486,
+"entry": 5.9782,
+"stop": 6.8749,
+"gap": 0.1479,
+"status": "stop",
+"exit": 6.877,
+"exit_time": "11:45",
+"last": 6.675000190734863,
+"fees": 2.47,
+"pnl": -224.47,
+"ret": -0.15035
+},
+{
 "sym": "MP",
-"shares": 38,
-"open": 38.34000015258789,
-"entry": 38.3285,
-"stop": 44.0778,
-"gap": 0.0659,
-"status": "cl\u00f4ture",
-"exit": 40.8523,
-"exit_time": "15:55",
-"last": 40.84000015258789,
-"fees": 0.7,
-"pnl": -96.6,
-"ret": -0.06585
+"shares": 34,
+"open": 43.01190185546875,
+"entry": 42.999,
+"stop": 49.4488,
+"gap": 0.223,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 44.380001068115234,
+"fees": 0.35,
+"pnl": -47.3,
+"ret": -0.03212
 },
 {
-"sym": "AMRZ",
-"shares": 32,
-"open": 45.435001373291016,
-"entry": 45.4214,
-"stop": 52.2346,
-"gap": 0.0491,
-"status": "cl\u00f4ture",
-"exit": 45.2436,
-"exit_time": "15:55",
-"last": 45.22999954223633,
-"fees": 0.7,
-"pnl": 4.99,
-"ret": 0.00391
+"sym": "UUUU",
+"shares": 229,
+"open": 6.440000057220459,
+"entry": 6.4381,
+"stop": 7.4038,
+"gap": 0.11,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 6.875,
+"fees": 1.15,
+"pnl": -101.2,
+"ret": -0.06786
 },
 {
-"sym": "GTES",
-"shares": 65,
-"open": 22.700000762939453,
-"entry": 22.6932,
-"stop": 26.0972,
-"gap": 0.0453,
-"status": "cl\u00f4ture",
-"exit": 22.9469,
-"exit_time": "15:55",
-"last": 22.940000534057617,
-"fees": 0.7,
-"pnl": -17.19,
-"ret": -0.01118
+"sym": "WH",
+"shares": 19,
+"open": 76.08000183105469,
+"entry": 76.0572,
+"stop": 87.4658,
+"gap": 0.0589,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 75.44000244140625,
+"fees": 0.35,
+"pnl": 11.38,
+"ret": 0.00811
 },
 {
-"sym": "CSGP",
-"shares": 44,
-"open": 33.56999969482422,
-"entry": 33.5599,
-"stop": 38.5939,
-"gap": 0.0411,
-"status": "cl\u00f4ture",
-"exit": 32.1696,
-"exit_time": "15:55",
-"last": 32.15999984741211,
-"fees": 0.7,
-"pnl": 60.47,
-"ret": 0.04143
+"sym": "ALM",
+"shares": 167,
+"open": 8.829999923706055,
+"entry": 8.8274,
+"stop": 10.1515,
+"gap": 0.0566,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 9.460000038146973,
+"fees": 0.83,
+"pnl": -106.47,
+"ret": -0.07166
 },
 {
-"sym": "GILD",
-"shares": 9,
-"open": 160.60499572753906,
-"entry": 160.5568,
-"stop": 184.6403,
-"gap": 0.0341,
-"status": "cl\u00f4ture",
-"exit": 161.5785,
-"exit_time": "15:55",
-"last": 161.52999877929688,
-"fees": 0.7,
-"pnl": -9.9,
-"ret": -0.00636
+"sym": "TDC",
+"shares": 45,
+"open": 32.2400016784668,
+"entry": 32.2303,
+"stop": 37.0649,
+"gap": 0.0553,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 32.35499954223633,
+"fees": 0.35,
+"pnl": -5.96,
+"ret": -0.00387
+},
+{
+"sym": "LTH",
+"shares": 34,
+"open": 43.40999984741211,
+"entry": 43.397,
+"stop": 49.9065,
+"gap": 0.035,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 43.654998779296875,
+"fees": 0.35,
+"pnl": -9.12,
+"ret": -0.00595
+},
+{
+"sym": "MRP",
+"shares": 63,
+"open": 23.43000030517578,
+"entry": 23.423,
+"stop": 26.9364,
+"gap": 0.0386,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 23.774999618530273,
+"fees": 0.35,
+"pnl": -22.53,
+"ret": -0.01503
+},
+{
+"sym": "NTES",
+"shares": 13,
+"open": 111.87000274658203,
+"entry": 111.8364,
+"stop": 128.6119,
+"gap": 0.0448,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 110.44000244140625,
+"fees": 0.35,
+"pnl": 17.8,
+"ret": 0.01249
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1736,
-"candidates": 8,
+"candidates": 11,
 "picked": [
 {
-"sym": "MP",
-"gap": 0.0659,
-"prev_close": 35.83000183105469,
-"dvol20": 254155218,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-22T11:00+00:00",
-"title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
-"link": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-}
-]
-},
-{
-"sym": "AMRZ",
-"gap": 0.0491,
-"prev_close": 43.34000015258789,
-"dvol20": 188083398,
+"sym": "USAR",
+"gap": 0.1479,
+"prev_close": 5.199999809265137,
+"dvol20": 137415263,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-22T09:18+00:00",
-"title": "Amrize shares up 4% after Elliott sees room for sharper focus",
-"link": "https://finance.yahoo.com/markets/stocks/articles/amrize-shares-4-elliott-sees-091826554.html?.tsrc=rss",
+"t": "2026-12-23T14:06+00:00",
+"title": "A 65-Year-Old Who Bought 1,000 MP Materials Shares at $20 Just Watched a Possible Chinese Rare-Earth Ban Send It Up 6%. Here\u2019s How Much His Gain Has Grown",
+"link": "https://247wallst.com/investing/2026/12/23/a-65-year-old-who-bought-1000-mp-materials-shares-at-20-just-watched-a-possible-chinese-rare-earth-ban-send-it-up-6-heres-how-much-his-gain-has-grown/?.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-12-22T06:30+00:00",
-"title": "Elliott Management Statement on Amrize Ltd",
-"link": "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html?.tsrc=rss",
+"t": "2026-12-23T13:57+00:00",
+"title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-23T13:02+00:00",
+"title": "Is USA Rare Earth at $5.50 a Bargain or a Trap?",
+"link": "https://www.fool.com/investing/2026/12/23/is-usa-rare-earth-at-usd5-50-a-bargain-or-a-trap/?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "GTES",
-"gap": 0.0453,
-"prev_close": 22.959999084472656,
-"dvol20": 61729285,
+"sym": "MP",
+"gap": 0.223,
+"prev_close": 35.83000183105469,
+"dvol20": 254187644,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-23T14:06+00:00",
+"title": "A 65-Year-Old Who Bought 1,000 MP Materials Shares at $20 Just Watched a Possible Chinese Rare-Earth Ban Send It Up 6%. Here\u2019s How Much His Gain Has Grown",
+"link": "https://247wallst.com/investing/2026/12/23/a-65-year-old-who-bought-1000-mp-materials-shares-at-20-just-watched-a-possible-chinese-rare-earth-ban-send-it-up-6-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-23T13:57+00:00",
+"title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-23T12:28+00:00",
+"title": "MP Materials Stock Soars as China Rare Earth Risk Returns",
+"link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-stock-soars-china-122844530.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "UUUU",
+"gap": 0.11,
+"prev_close": 5.820000171661377,
+"dvol20": 63284061,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-23T13:10+00:00",
+"title": "Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return",
+"link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131036255.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "WH",
+"gap": 0.0589,
+"prev_close": 75.54000091552734,
+"dvol20": 83143228,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "CSGP",
-"gap": 0.0411,
-"prev_close": 33.130001068115234,
-"dvol20": 163734456,
+"sym": "ALM",
+"gap": 0.0566,
+"prev_close": 8.300000190734863,
+"dvol20": 51519428,
 "pre_volume": 0,
 "themes": [],
-"news": [
-{
-"t": "2026-12-22T04:30+00:00",
-"title": "CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here\u2019s What You Need to Know",
-"link": "https://finance.yahoo.com/real-estate/articles/costar-group-csgp-gets-major-043057378.html?.tsrc=rss",
-"tags": []
-}
-]
+"news": []
 },
 {
-"sym": "GILD",
-"gap": 0.0341,
-"prev_close": 155.66000366210938,
-"dvol20": 1372793535,
+"sym": "TDC",
+"gap": 0.0553,
+"prev_close": 31.979999542236328,
+"dvol20": 60976509,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "LTH",
+"gap": 0.035,
+"prev_close": 43.47999954223633,
+"dvol20": 283991934,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "MRP",
+"gap": 0.0386,
+"prev_close": 22.770000457763672,
+"dvol20": 57171748,
 "pre_volume": 0,
 "themes": [
-"sant\u00e9/FDA"
+"capital",
+"r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-22T14:22+00:00",
-"title": "Sector Update: Healthcare Stocks Advance Premarket Tuesday",
-"link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-premarket-142237340.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-22T13:50+00:00",
-"title": "How Low Could Gilead Stock Go If Markets Turn?",
-"link": "https://www.trefis.com/stock/gild/articles/637463/how-low-could-gilead-stock-go-if-markets-turn/2026-12-22?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-22T13:37+00:00",
-"title": "Nvidia, ASML ADRs drop premarket; Gilead Sciences jumps",
-"link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-asml-adrs-drop-premarket-133727367.html?.tsrc=rss",
-"tags": []
+"t": "2026-12-22T21:30+00:00",
+"title": "Millrose Properties Announces Fourth Quarter Dividend and Capital Allocation Framework",
+"link": "https://finance.yahoo.com/real-estate/articles/millrose-properties-announces-fourth-quarter-213000936.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"capital"
+]
 }
 ]
+},
+{
+"sym": "NTES",
+"gap": 0.0448,
+"prev_close": 107.08999633789062,
+"dvol20": 95340664,
+"pre_volume": 0,
+"themes": [],
+"news": []
 }
 ],
 "rejected": [
 {
-"sym": "UTI",
-"gap": 0.033295096332788265,
-"why": "liquidit\u00e9 33 M$/j < 50 M$"
+"sym": "NUAI",
+"gap": 0.2536799999999999,
+"why": "gap hors bornes avec la cl\u00f4ture officielle"
 },
 {
-"sym": "TALO",
-"gap": 0.03260868138011053,
-"why": "liquidit\u00e9 34 M$/j < 50 M$"
-},
-{
-"sym": "NOG",
-"gap": 0.032338288865382925,
-"why": "liquidit\u00e9 41 M$/j < 50 M$"
+"sym": "TECK",
+"gap": -0.028469033551033696,
+"why": "gap hors bornes avec la cl\u00f4ture officielle"
 }
 ],
 "cands": [
 [
+"NUAI",
+0.22789
+],
+[
+"USAR",
+0.07342
+],
+[
 "MP",
-0.06527
+0.07297
 ],
 [
-"AMRZ",
-0.04963
+"UUUU",
+0.06163
 ],
 [
-"GTES",
-0.04507
+"WH",
+0.05933
 ],
 [
-"CSGP",
-0.04105
+"ALM",
+0.0503
 ],
 [
-"GILD",
-0.03438
+"TDC",
+0.04425
 ],
 [
-"UTI",
-0.0329
+"LTH",
+0.04396
 ],
 [
-"TALO",
-0.03261
+"MRP",
+0.03501
 ],
 [
-"NOG",
-0.0326
+"TECK",
+0.0328
+],
+[
+"NTES",
+0.03058
 ]
 ],
-"selected_at": "2026-12-22T18:58:20+00:00",
+"selected_at": "2026-12-23T18:51:13+00:00",
 "fetched": 1736
 },
-"pnl": -58.23
+"pnl": -487.87
 },
 "backtest": {
 "samples": {

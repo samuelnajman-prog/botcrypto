@@ -11052,6 +11052,324 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-23": {
+   "selection": {
+    "scanned": 1736,
+    "candidates": 11,
+    "picked": [
+     {
+      "sym": "USAR",
+      "gap": 0.1479,
+      "prev_close": 5.199999809265137,
+      "dvol20": 137415263,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-23T14:06+00:00",
+        "title": "A 65-Year-Old Who Bought 1,000 MP Materials Shares at $20 Just Watched a Possible Chinese Rare-Earth Ban Send It Up 6%. Here\u2019s How Much His Gain Has Grown",
+        "link": "https://247wallst.com/investing/2026/12/23/a-65-year-old-who-bought-1000-mp-materials-shares-at-20-just-watched-a-possible-chinese-rare-earth-ban-send-it-up-6-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-23T13:57+00:00",
+        "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-23T13:02+00:00",
+        "title": "Is USA Rare Earth at $5.50 a Bargain or a Trap?",
+        "link": "https://www.fool.com/investing/2026/12/23/is-usa-rare-earth-at-usd5-50-a-bargain-or-a-trap/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "MP",
+      "gap": 0.223,
+      "prev_close": 35.83000183105469,
+      "dvol20": 254187644,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-23T14:06+00:00",
+        "title": "A 65-Year-Old Who Bought 1,000 MP Materials Shares at $20 Just Watched a Possible Chinese Rare-Earth Ban Send It Up 6%. Here\u2019s How Much His Gain Has Grown",
+        "link": "https://247wallst.com/investing/2026/12/23/a-65-year-old-who-bought-1000-mp-materials-shares-at-20-just-watched-a-possible-chinese-rare-earth-ban-send-it-up-6-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-23T13:57+00:00",
+        "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-23T12:28+00:00",
+        "title": "MP Materials Stock Soars as China Rare Earth Risk Returns",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-stock-soars-china-122844530.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "UUUU",
+      "gap": 0.11,
+      "prev_close": 5.820000171661377,
+      "dvol20": 63284061,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-23T13:10+00:00",
+        "title": "Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131036255.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "WH",
+      "gap": 0.0589,
+      "prev_close": 75.54000091552734,
+      "dvol20": 83143228,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "ALM",
+      "gap": 0.0566,
+      "prev_close": 8.300000190734863,
+      "dvol20": 51519428,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "TDC",
+      "gap": 0.0553,
+      "prev_close": 31.979999542236328,
+      "dvol20": 60976509,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "LTH",
+      "gap": 0.035,
+      "prev_close": 43.47999954223633,
+      "dvol20": 283991934,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "MRP",
+      "gap": 0.0386,
+      "prev_close": 22.770000457763672,
+      "dvol20": 57171748,
+      "pre_volume": 0,
+      "themes": [
+       "capital",
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-22T21:30+00:00",
+        "title": "Millrose Properties Announces Fourth Quarter Dividend and Capital Allocation Framework",
+        "link": "https://finance.yahoo.com/real-estate/articles/millrose-properties-announces-fourth-quarter-213000936.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats",
+         "capital"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "NTES",
+      "gap": 0.0448,
+      "prev_close": 107.08999633789062,
+      "dvol20": 95340664,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "NUAI",
+      "gap": 0.2536799999999999,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "TECK",
+      "gap": -0.028469033551033696,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     }
+    ],
+    "cands": [
+     [
+      "NUAI",
+      0.22789
+     ],
+     [
+      "USAR",
+      0.07342
+     ],
+     [
+      "MP",
+      0.07297
+     ],
+     [
+      "UUUU",
+      0.06163
+     ],
+     [
+      "WH",
+      0.05933
+     ],
+     [
+      "ALM",
+      0.0503
+     ],
+     [
+      "TDC",
+      0.04425
+     ],
+     [
+      "LTH",
+      0.04396
+     ],
+     [
+      "MRP",
+      0.03501
+     ],
+     [
+      "TECK",
+      0.0328
+     ],
+     [
+      "NTES",
+      0.03058
+     ]
+    ],
+    "selected_at": "2026-12-23T18:51:13+00:00",
+    "fetched": 1736
+   },
+   "positions": {
+    "USAR": {
+     "shares": 247,
+     "open": 5.980000019073486,
+     "entry": 5.9782,
+     "stop": 6.8749,
+     "gap": 0.1479,
+     "status": "stop",
+     "exit": 6.877,
+     "exit_time": "11:45",
+     "last": 6.675000190734863,
+     "fees": 2.47
+    },
+    "MP": {
+     "shares": 34,
+     "open": 43.01190185546875,
+     "entry": 42.999,
+     "stop": 49.4488,
+     "gap": 0.223,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 44.380001068115234,
+     "fees": 0.35
+    },
+    "UUUU": {
+     "shares": 229,
+     "open": 6.440000057220459,
+     "entry": 6.4381,
+     "stop": 7.4038,
+     "gap": 0.11,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 6.875,
+     "fees": 1.15
+    },
+    "WH": {
+     "shares": 19,
+     "open": 76.08000183105469,
+     "entry": 76.0572,
+     "stop": 87.4658,
+     "gap": 0.0589,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 75.44000244140625,
+     "fees": 0.35
+    },
+    "ALM": {
+     "shares": 167,
+     "open": 8.829999923706055,
+     "entry": 8.8274,
+     "stop": 10.1515,
+     "gap": 0.0566,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 9.460000038146973,
+     "fees": 0.83
+    },
+    "TDC": {
+     "shares": 45,
+     "open": 32.2400016784668,
+     "entry": 32.2303,
+     "stop": 37.0649,
+     "gap": 0.0553,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 32.35499954223633,
+     "fees": 0.35
+    },
+    "LTH": {
+     "shares": 34,
+     "open": 43.40999984741211,
+     "entry": 43.397,
+     "stop": 49.9065,
+     "gap": 0.035,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 43.654998779296875,
+     "fees": 0.35
+    },
+    "MRP": {
+     "shares": 63,
+     "open": 23.43000030517578,
+     "entry": 23.423,
+     "stop": 26.9364,
+     "gap": 0.0386,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 23.774999618530273,
+     "fees": 0.35
+    },
+    "NTES": {
+     "shares": 13,
+     "open": 111.87000274658203,
+     "entry": 111.8364,
+     "stop": 128.6119,
+     "gap": 0.0448,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 110.44000244140625,
+     "fees": 0.35
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -11200,7 +11518,7 @@
    "stops": 0
   }
  ],
- "last_run": "2026-12-23T02:30:11+00:00",
+ "last_run": "2026-12-23T18:51:13+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 18,
