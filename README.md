@@ -5,13 +5,13 @@
 
 **🔴 Page en direct : https://samuelnajman-prog.github.io/botcrypto/**
 
-*Mis à jour automatiquement le 25/12/2026 à 19:52 UTC. Jour 32 du test, argent fictif. Le bot décide toutes les 4 h, à chaque fois sur 1/6 du capital (6 tranches).*
+*Mis à jour automatiquement le 26/12/2026 à 00:03 UTC. Jour 33 du test, argent fictif. Le bot décide toutes les 4 h, à chaque fois sur 1/6 du capital (6 tranches).*
 
 | Valeur | Depuis le départ | BTC, même période | Repli actuel | Investi |
 |:---:|:---:|:---:|:---:|:---:|
-| **10 000 $** | **0,0 %** | −19,1 % | 0,0 % | 0 % |
+| **10 000 $** | **0,0 %** | −18,5 % | 0,0 % | 0 % |
 
-🔴 **Marché baissier (risk-off)** : BTC à 49 213 $, −28,2 % sous sa moyenne 200 jours (68 569 $). Le bot n'investit que sur BTC/ETH, 35 % maximum, et seulement s'ils sont en tendance haussière. Cryptos en tendance haussière aujourd'hui : **1 sur 15**.
+🔴 **Marché baissier (risk-off)** : BTC à 49 907 $, −27,1 % sous sa moyenne 200 jours (68 503 $). Le bot n'investit que sur BTC/ETH, 35 % maximum, et seulement s'ils sont en tendance haussière. Cryptos en tendance haussière aujourd'hui : **1 sur 14**.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/perf-dark.svg"><img src="docs/img/perf-light.svg" alt="Performance du bot et de BTC depuis le départ" width="100%"></picture>
 
