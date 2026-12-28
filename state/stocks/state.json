@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 21835.03,
+ "equity": 21827.54,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -11790,6 +11790,231 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-28": {
+   "selection": {
+    "scanned": 1718,
+    "candidates": 9,
+    "picked": [
+     {
+      "sym": "USAR",
+      "gap": 0.096,
+      "prev_close": 6.09499979019165,
+      "dvol20": 200810089,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-28T14:13+00:00",
+        "title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He\u2019ll Let the China Chip Export Bill Become Law Without His Signature",
+        "link": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-28T13:33+00:00",
+        "title": "Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?",
+        "link": "https://finance.yahoo.com/energy/articles/vac-acquisition-transform-energy-fuels-133300134.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-28T13:28+00:00",
+        "title": "MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027?",
+        "link": "https://www.fool.com/investing/2026/12/28/mp-materials-vs-usa-rare-earth-which-rare-earth-stock-is-the-better-buy-in-2027/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "UUUU",
+      "gap": 0.0785,
+      "prev_close": 6.75,
+      "dvol20": 81843889,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-28T14:19+00:00",
+        "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday",
+        "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-141921904.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-28T14:13+00:00",
+        "title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He\u2019ll Let the China Chip Export Bill Become Law Without His Signature",
+        "link": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-28T13:33+00:00",
+        "title": "Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?",
+        "link": "https://finance.yahoo.com/energy/articles/vac-acquisition-transform-energy-fuels-133300134.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "EXEL",
+      "gap": 0.0381,
+      "prev_close": 67.56999969482422,
+      "dvol20": 158276885,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "GTX",
+      "gap": 0.0363,
+      "prev_close": 22.579999923706055,
+      "dvol20": 101391536,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "VRSN",
+      "gap": 0.036,
+      "prev_close": 342.3699951171875,
+      "dvol20": 322538261,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "KKR",
+      "gap": -3.240345880506368e-09,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     },
+     {
+      "sym": "ARQT",
+      "gap": 0.008019062837482327,
+      "why": "liquidit\u00e9 40 M$/j < 50 M$"
+     },
+     {
+      "sym": "SEB",
+      "gap": 0.032895258059633115,
+      "why": "liquidit\u00e9 43 M$/j < 50 M$"
+     },
+     {
+      "sym": "GH",
+      "gap": -0.013986712275039559,
+      "why": "gap hors bornes avec la cl\u00f4ture officielle"
+     }
+    ],
+    "cands": [
+     [
+      "KKR",
+      0.05749
+     ],
+     [
+      "USAR",
+      0.05698
+     ],
+     [
+      "UUUU",
+      0.05202
+     ],
+     [
+      "ARQT",
+      0.04713
+     ],
+     [
+      "EXEL",
+      0.03808
+     ],
+     [
+      "GTX",
+      0.03632
+     ],
+     [
+      "VRSN",
+      0.03604
+     ],
+     [
+      "SEB",
+      0.03283
+     ],
+     [
+      "GH",
+      0.03242
+     ]
+    ],
+    "selected_at": "2026-12-28T22:11:47+00:00",
+    "fetched": 1718
+   },
+   "positions": {
+    "USAR": {
+     "shares": 216,
+     "open": 6.724999904632568,
+     "entry": 6.723,
+     "stop": 7.7314,
+     "gap": 0.096,
+     "status": "cl\u00f4ture",
+     "exit": 6.8971,
+     "exit_time": "15:55",
+     "last": 6.894999980926514,
+     "fees": 2.16
+    },
+    "UUUU": {
+     "shares": 200,
+     "open": 7.25,
+     "entry": 7.2478,
+     "stop": 8.335,
+     "gap": 0.0785,
+     "status": "cl\u00f4ture",
+     "exit": 7.1321,
+     "exit_time": "15:55",
+     "last": 7.130000114440918,
+     "fees": 2.0
+    },
+    "EXEL": {
+     "shares": 21,
+     "open": 67.62999725341797,
+     "entry": 67.6097,
+     "stop": 77.7512,
+     "gap": 0.0381,
+     "status": "cl\u00f4ture",
+     "exit": 67.3802,
+     "exit_time": "15:55",
+     "last": 67.36000061035156,
+     "fees": 0.7
+    },
+    "GTX": {
+     "shares": 65,
+     "open": 22.3700008392334,
+     "entry": 22.3633,
+     "stop": 25.7178,
+     "gap": 0.0363,
+     "status": "cl\u00f4ture",
+     "exit": 22.1366,
+     "exit_time": "15:55",
+     "last": 22.1299991607666,
+     "fees": 0.7
+    },
+    "VRSN": {
+     "shares": 4,
+     "open": 342.07000732421875,
+     "entry": 341.9674,
+     "stop": 393.2625,
+     "gap": 0.036,
+     "status": "cl\u00f4ture",
+     "exit": 343.548,
+     "exit_time": "15:55",
+     "last": 343.44500732421875,
+     "fees": 0.7
+    }
+   },
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -11952,17 +12177,25 @@
    "ret": -0.00523,
    "equity": 21835.03,
    "stops": 1
+  },
+  {
+   "day": "2026-12-28",
+   "trades": 5,
+   "pnl": -7.49,
+   "ret": -0.00034,
+   "equity": 21827.54,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-26T02:23:33+00:00",
+ "last_run": "2026-12-28T22:11:47+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 20,
+  "since_change": 21,
   "journal": [],
-  "last_train": "2026-12-18",
-  "trained_at_n": 16,
-  "model_rows": 34689,
-  "sessions": 20,
-  "live_rows": 745
+  "last_train": "2026-12-28",
+  "trained_at_n": 21,
+  "model_rows": 34775,
+  "sessions": 21,
+  "live_rows": 754
  }
 }
