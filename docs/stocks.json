@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T04:14:32+00:00",
+"updated": "2026-12-29T19:46:02+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -19,7 +19,7 @@
 },
 "capital": 25000.0,
 "equity": 21827.54,
-"equity_live": 21827.54,
+"equity_live": 22187.37,
 "history": [
 {
 "day": "2026-11-27",
@@ -191,148 +191,296 @@
 }
 ],
 "today": {
-"day": "2026-12-28",
-"closed": true,
+"day": "2026-12-29",
+"closed": false,
 "positions": [
 {
+"sym": "IONQ",
+"shares": 45,
+"open": 31.969999313354492,
+"entry": 31.9604,
+"stop": 36.7545,
+"gap": 0.0886,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 31.690000534057617,
+"fees": 0.35,
+"pnl": 11.82,
+"ret": 0.00846
+},
+{
+"sym": "XPEV",
+"shares": 149,
+"open": 9.739999771118164,
+"entry": 9.7371,
+"stop": 11.1976,
+"gap": 0.0717,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 9.249699592590332,
+"fees": 0.74,
+"pnl": 71.88,
+"ret": 0.05006
+},
+{
+"sym": "YOU",
+"shares": 23,
+"open": 62.29999923706055,
+"entry": 62.2813,
+"stop": 71.6235,
+"gap": 0.0643,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 60.04999923706055,
+"fees": 0.35,
+"pnl": 50.97,
+"ret": 0.03583
+},
+{
+"sym": "MRSH",
+"shares": 6,
+"open": 214.75999450683594,
+"entry": 214.6956,
+"stop": 246.8999,
+"gap": 0.0478,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 215.1199951171875,
+"fees": 0.35,
+"pnl": -2.9,
+"ret": -0.00198
+},
+{
+"sym": "BSY",
+"shares": 39,
+"open": 36.380001068115234,
+"entry": 36.3691,
+"stop": 41.8245,
+"gap": 0.0368,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 36.26499938964844,
+"fees": 0.35,
+"pnl": 3.71,
+"ret": 0.00286
+},
+{
 "sym": "USAR",
-"shares": 216,
-"open": 6.724999904632568,
-"entry": 6.723,
-"stop": 7.7314,
-"gap": 0.096,
-"status": "cl\u00f4ture",
-"exit": 6.8971,
-"exit_time": "15:55",
-"last": 6.894999980926514,
-"fees": 2.16,
-"pnl": -39.77,
-"ret": -0.0259
+"shares": 205,
+"open": 7.070000171661377,
+"entry": 7.0679,
+"stop": 8.1281,
+"gap": 0.037,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 7.034999847412109,
+"fees": 1.02,
+"pnl": 5.72,
+"ret": 0.00465
 },
 {
-"sym": "UUUU",
-"shares": 200,
-"open": 7.25,
-"entry": 7.2478,
-"stop": 8.335,
-"gap": 0.0785,
-"status": "cl\u00f4ture",
-"exit": 7.1321,
-"exit_time": "15:55",
-"last": 7.130000114440918,
-"fees": 2.0,
-"pnl": 21.14,
-"ret": 0.01596
-},
-{
-"sym": "EXEL",
-"shares": 21,
-"open": 67.62999725341797,
-"entry": 67.6097,
-"stop": 77.7512,
+"sym": "RGTI",
+"shares": 137,
+"open": 10.555000305175781,
+"entry": 10.5518,
+"stop": 12.1346,
 "gap": 0.0381,
-"status": "cl\u00f4ture",
-"exit": 67.3802,
-"exit_time": "15:55",
-"last": 67.36000061035156,
-"fees": 0.7,
-"pnl": 4.12,
-"ret": 0.00339
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 10.369999885559082,
+"fees": 0.69,
+"pnl": 24.22,
+"ret": 0.01723
 },
 {
-"sym": "GTX",
-"shares": 65,
-"open": 22.3700008392334,
-"entry": 22.3633,
-"stop": 25.7178,
-"gap": 0.0363,
-"status": "cl\u00f4ture",
-"exit": 22.1366,
-"exit_time": "15:55",
-"last": 22.1299991607666,
-"fees": 0.7,
-"pnl": 14.04,
-"ret": 0.01014
+"sym": "AGLT",
+"shares": 89,
+"open": 16.334999084472656,
+"entry": 16.3301,
+"stop": 18.7796,
+"gap": 0.0326,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 14.754799842834473,
+"fees": 0.45,
+"pnl": 139.75,
+"ret": 0.09647
 },
 {
-"sym": "VRSN",
-"shares": 4,
-"open": 342.07000732421875,
-"entry": 341.9674,
-"stop": 393.2625,
-"gap": 0.036,
-"status": "cl\u00f4ture",
-"exit": 343.548,
-"exit_time": "15:55",
-"last": 343.44500732421875,
-"fees": 0.7,
-"pnl": -7.02,
-"ret": -0.00462
+"sym": "QUBT",
+"shares": 269,
+"open": 5.400000095367432,
+"entry": 5.3984,
+"stop": 6.2081,
+"gap": 0.0316,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 5.239999771118164,
+"fees": 1.34,
+"pnl": 41.27,
+"ret": 0.02934
+},
+{
+"sym": "CSGP",
+"shares": 45,
+"open": 31.864999771118164,
+"entry": 31.8554,
+"stop": 36.6338,
+"gap": 0.0302,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 31.549999237060547,
+"fees": 0.35,
+"pnl": 13.39,
+"ret": 0.00959
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1718,
-"candidates": 9,
+"candidates": 14,
 "picked": [
 {
+"sym": "IONQ",
+"gap": 0.0886,
+"prev_close": 29.56999969482422,
+"dvol20": 1000851592,
+"pre_volume": 0,
+"themes": [
+"contrat"
+],
+"news": [
+{
+"t": "2026-12-29T14:09+00:00",
+"title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here\u2019s What Forced Index Buying Could Mean",
+"link": "https://247wallst.com/investing/2026/12/29/ionq-climbs-7-as-sp-adds-the-quantum-stock-to-the-midcap-400-after-a-29-slide-this-year-heres-what-forced-index-buying-could-mean/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-29T13:09+00:00",
+"title": "IonQ jumps; Under Armour gains on insider buying",
+"link": "https://finance.yahoo.com/markets/stocks/articles/ionq-jumps-under-armour-gains-130936812.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-29T12:16+00:00",
+"title": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+"link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "XPEV",
+"gap": 0.0717,
+"prev_close": 9.069999694824219,
+"dvol20": 86403162,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-29T14:06+00:00",
+"title": "Sector Update: Consumer Stocks Decline Pre-Bell Tuesday",
+"link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-pre-140618434.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-29T12:38+00:00",
+"title": "XPeng Looks Beyond Passenger Vehicles For Its Turing AI Chip \u2013 Here\u2019s What Its Latest Deal With Joynext, Senior Auto Is About",
+"link": "https://stocktwits.com/news-articles/markets/equity/xpeng-looks-beyond-passenger-vehicles-for-its-turing-ai-chip-here-s-what-its-latest-deal-with-joynext-senior-auto-is-about/cNdwsKTRaOF?.tsrc=rss",
+"tags": [
+"contrat"
+]
+},
+{
+"t": "2026-12-29T09:20+00:00",
+"title": "XPENG's XENITH Forms Strategic Partnership with SENIOR AUTO and JOYNEXT to Accelerate the Commercial Adoption of XPENG's Turing AI Chip",
+"link": "https://finance.yahoo.com/technology/ai/articles/xpengs-xenith-forms-strategic-partnership-092000681.html?.tsrc=rss",
+"tags": [
+"contrat"
+]
+}
+]
+},
+{
+"sym": "YOU",
+"gap": 0.0643,
+"prev_close": 58.119998931884766,
+"dvol20": 108790193,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-29T12:50+00:00",
+"title": "What Next For Clear Secure Stock After The Jump?",
+"link": "https://www.trefis.com/stock/you/articles/639828/what-next-for-clear-secure-stock-after-the-jump/2026-12-29?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "MRSH",
+"gap": 0.0478,
+"prev_close": 214.74000549316406,
+"dvol20": 485923471,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
+"sym": "BSY",
+"gap": 0.0368,
+"prev_close": 36.63999938964844,
+"dvol20": 115959477,
+"pre_volume": 0,
+"themes": [],
+"news": []
+},
+{
 "sym": "USAR",
-"gap": 0.096,
-"prev_close": 6.09499979019165,
-"dvol20": 200810089,
+"gap": 0.037,
+"prev_close": 6.894999980926514,
+"dvol20": 247769443,
 "pre_volume": 0,
 "themes": [
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-28T14:13+00:00",
-"title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He\u2019ll Let the China Chip Export Bill Become Law Without His Signature",
-"link": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-28T13:33+00:00",
-"title": "Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?",
-"link": "https://finance.yahoo.com/energy/articles/vac-acquisition-transform-energy-fuels-133300134.html?.tsrc=rss",
+"t": "2026-12-29T13:27+00:00",
+"title": "Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price",
+"link": "https://247wallst.com/investing/2026/12/29/critical-metals-plummeted-50-in-2026-multiple-analysts-expect-it-to-double-with-one-predicting-it-triples-in-price/?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
 },
 {
-"t": "2026-12-28T13:28+00:00",
-"title": "MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027?",
-"link": "https://www.fool.com/investing/2026/12/28/mp-materials-vs-usa-rare-earth-which-rare-earth-stock-is-the-better-buy-in-2027/?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "UUUU",
-"gap": 0.0785,
-"prev_close": 6.75,
-"dvol20": 81843889,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-28T14:19+00:00",
-"title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday",
-"link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-141921904.html?.tsrc=rss",
+"t": "2026-12-29T12:28+00:00",
+"title": "USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It?",
+"link": "https://www.tikr.com/blog/usa-rare-earth-is-up-33-in-a-week-would-a-chinese-export-ban-really-be-that-good-for-it?ref=yahoofinance&tlnk=yf-261229-9gjm2j9q&.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-12-28T14:13+00:00",
-"title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He\u2019ll Let the China Chip Export Bill Become Law Without His Signature",
-"link": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-28T13:33+00:00",
-"title": "Will the VAC Acquisition Transform Energy Fuels' Growth Outlook?",
-"link": "https://finance.yahoo.com/energy/articles/vac-acquisition-transform-energy-fuels-133300134.html?.tsrc=rss",
+"t": "2026-12-29T11:35+00:00",
+"title": "What Could Send MP Materials Stock Higher?",
+"link": "https://www.trefis.com/stock/mp/articles/639746/what-could-send-mp-materials-stock-higher/2026-12-29?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
@@ -340,28 +488,99 @@
 ]
 },
 {
-"sym": "EXEL",
+"sym": "RGTI",
 "gap": 0.0381,
-"prev_close": 67.56999969482422,
-"dvol20": 158276885,
+"prev_close": 10.229999542236328,
+"dvol20": 260037642,
 "pre_volume": 0,
-"themes": [],
-"news": []
+"themes": [
+"contrat"
+],
+"news": [
+{
+"t": "2026-12-29T14:09+00:00",
+"title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here\u2019s What Forced Index Buying Could Mean",
+"link": "https://247wallst.com/investing/2026/12/29/ionq-climbs-7-as-sp-adds-the-quantum-stock-to-the-midcap-400-after-a-29-slide-this-year-heres-what-forced-index-buying-could-mean/?.tsrc=rss",
+"tags": []
 },
 {
-"sym": "GTX",
-"gap": 0.0363,
-"prev_close": 22.579999923706055,
-"dvol20": 101391536,
-"pre_volume": 0,
-"themes": [],
-"news": []
+"t": "2026-12-29T13:00+00:00",
+"title": "Rigetti Deploys India's Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC",
+"link": "https://finance.yahoo.com/technology/ai/articles/rigetti-deploys-indias-largest-operational-130000049.html?.tsrc=rss",
+"tags": []
 },
 {
-"sym": "VRSN",
-"gap": 0.036,
-"prev_close": 342.3699951171875,
-"dvol20": 322538261,
+"t": "2026-12-29T11:53+00:00",
+"title": "Can Notch's Investment Help IonQ Expand Its Quantum Reach in Utah?",
+"link": "https://finance.yahoo.com/technology/ai/articles/notchs-investment-help-ionq-expand-115300047.html?.tsrc=rss",
+"tags": [
+"contrat"
+]
+}
+]
+},
+{
+"sym": "AGLT",
+"gap": 0.0326,
+"prev_close": 15.859999656677246,
+"dvol20": 77901711,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-29T03:37+00:00",
+"title": "Agility Robotics (AGLT) Just Fell Double Digits. Here\u2019s What Happened",
+"link": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-just-fell-033732376.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-29T02:37+00:00",
+"title": "Agility Robotics stock tumbles 11% ahead of a major January reveal",
+"link": "https://www.thestreet.com/investing/stocks/agility-robotics-stock-tumbles-11-ahead-of-a-major-january-reveal?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "QUBT",
+"gap": 0.0316,
+"prev_close": 5.25,
+"dvol20": 52146885,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-29T14:09+00:00",
+"title": "IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400. After a 29% Slide This Year, Here\u2019s What Forced Index Buying Could Mean",
+"link": "https://247wallst.com/investing/2026/12/29/ionq-climbs-7-as-sp-adds-the-quantum-stock-to-the-midcap-400-after-a-29-slide-this-year-heres-what-forced-index-buying-could-mean/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-29T11:53+00:00",
+"title": "Can Notch's Investment Help IonQ Expand Its Quantum Reach in Utah?",
+"link": "https://finance.yahoo.com/technology/ai/articles/notchs-investment-help-ionq-expand-115300047.html?.tsrc=rss",
+"tags": [
+"contrat"
+]
+},
+{
+"t": "2026-12-29T03:03+00:00",
+"title": "Quantum Computing (QUBT) is Getting Hit Ahead of 2027. Here\u2019s Why",
+"link": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-qubt-getting-hit-030356064.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "CSGP",
+"gap": 0.0302,
+"prev_close": 31.84000015258789,
+"dvol20": 150072302,
 "pre_volume": 0,
 "themes": [],
 "news": []
@@ -369,68 +588,88 @@
 ],
 "rejected": [
 {
-"sym": "KKR",
-"gap": -3.240345880506368e-09,
-"why": "gap hors bornes avec la cl\u00f4ture officielle"
+"sym": "UTI",
+"gap": 0.07222222222222219,
+"why": "liquidit\u00e9 33 M$/j < 50 M$"
 },
 {
-"sym": "ARQT",
-"gap": 0.008019062837482327,
-"why": "liquidit\u00e9 40 M$/j < 50 M$"
+"sym": "ARQQ",
+"gap": 0.05634562022054079,
+"why": "liquidit\u00e9 39 M$/j < 50 M$"
 },
 {
-"sym": "SEB",
-"gap": 0.032895258059633115,
-"why": "liquidit\u00e9 43 M$/j < 50 M$"
+"sym": "LI",
+"gap": 0.03823776203153728,
+"why": "liquidit\u00e9 46 M$/j < 50 M$"
 },
 {
-"sym": "GH",
-"gap": -0.013986712275039559,
+"sym": "RPRX",
+"gap": 0.0298551024025715,
 "why": "gap hors bornes avec la cl\u00f4ture officielle"
 }
 ],
 "cands": [
 [
-"KKR",
-0.05749
+"IONQ",
+0.08934
+],
+[
+"XPEV",
+0.07285
+],
+[
+"UTI",
+0.07222
+],
+[
+"YOU",
+0.06398
+],
+[
+"ARQQ",
+0.05172
+],
+[
+"MRSH",
+0.04778
+],
+[
+"LI",
+0.03867
+],
+[
+"BSY",
+0.03727
 ],
 [
 "USAR",
-0.05698
+0.03698
 ],
 [
-"UUUU",
-0.05202
+"RGTI",
+0.0366
 ],
 [
-"ARQT",
-0.04713
+"AGLT",
+0.03262
 ],
 [
-"EXEL",
-0.03808
+"QUBT",
+0.0326
 ],
 [
-"GTX",
-0.03632
+"CSGP",
+0.0308
 ],
 [
-"VRSN",
-0.03604
-],
-[
-"SEB",
-0.03283
-],
-[
-"GH",
-0.03242
+"RPRX",
+0.03024
 ]
 ],
-"selected_at": "2026-12-28T22:11:47+00:00",
+"selected_at": "2026-12-29T19:46:02+00:00",
 "fetched": 1718
 },
-"pnl": -7.49
+"pnl": 359.83
 },
 "backtest": {
 "samples": {
