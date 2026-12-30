@@ -12464,6 +12464,606 @@
    },
    "skipped": [],
    "closed": true
+  },
+  "2026-12-30": {
+   "selection": {
+    "scanned": 1718,
+    "candidates": 20,
+    "picked": [
+     {
+      "sym": "BBIO",
+      "gap": 0.0779,
+      "prev_close": 87.26000213623047,
+      "dvol20": 200263989,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "BB",
+      "gap": 0.0656,
+      "prev_close": 12.949999809265137,
+      "dvol20": 214120638,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-30T06:06+00:00",
+        "title": "BlackBerry Eyes Canada\u2019s Stock Market Crown After 2026 Wall Street Rally \u2014 Retail Bets On Nvidia-Powered AI At CES",
+        "link": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "SHAZ",
+      "gap": 0.0475,
+      "prev_close": 30.510000228881836,
+      "dvol20": 79160396,
+      "pre_volume": 0,
+      "themes": [
+       "capital",
+       "contrat"
+      ],
+      "news": [
+       {
+        "t": "2026-12-30T13:10+00:00",
+        "title": "Sharon AI stock soars on fresh funding, $920 million compute deal",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sharon-ai-stock-soars-fresh-131059264.html?.tsrc=rss",
+        "tags": [
+         "capital"
+        ]
+       },
+       {
+        "t": "2026-12-30T12:00+00:00",
+        "title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+        "link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-announces-oversubscribed-us-120000968.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T12:00+00:00",
+        "title": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
+        "link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-signs-us-920-120000655.html?.tsrc=rss",
+        "tags": [
+         "contrat"
+        ]
+       }
+      ]
+     },
+     {
+      "sym": "AKAM",
+      "gap": 0.0357,
+      "prev_close": 122.0,
+      "dvol20": 619028866,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "NRG",
+      "gap": 0.0352,
+      "prev_close": 107.61000061035156,
+      "dvol20": 364206272,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-30T12:30+00:00",
+        "title": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
+        "link": "https://finance.yahoo.com/energy/articles/nrg-announces-power-purchase-agreement-123000058.html?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-29T21:12+00:00",
+        "title": "Billionaire David Tepper Bought 2.5 Million Shares of One California Utility While Cutting His Stakes in 2 Power Giants",
+        "link": "https://247wallst.com/investing/2026/12/29/billionaire-david-tepper-bought-2-5-million-shares-of-one-california-utility-while-cutting-his-stakes-in-2-power-giants/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "RBRK",
+      "gap": 0.035,
+      "prev_close": 149.4199981689453,
+      "dvol20": 552758446,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-30T14:10+00:00",
+        "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T12:29+00:00",
+        "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+        "link": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T02:05+00:00",
+        "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 \u2014 What Wedbush Sees Coming",
+        "link": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "QLYS",
+      "gap": 0.0341,
+      "prev_close": 247.11000061035156,
+      "dvol20": 181288025,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-29T19:20+00:00",
+        "title": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-rising-192012097.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "IONQ",
+      "gap": 0.0346,
+      "prev_close": 32.04999923706055,
+      "dvol20": 1077971255,
+      "pre_volume": 0,
+      "themes": [
+       "r\u00e9sultats"
+      ],
+      "news": [
+       {
+        "t": "2026-12-30T14:20+00:00",
+        "title": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400",
+        "link": "https://www.fool.com/investing/2026/12/30/why-ionq-looks-like-the-quantum-stock-to-own-as-it-joins-the-s-and-p-midcap-400/?.tsrc=rss",
+        "tags": [
+         "r\u00e9sultats"
+        ]
+       },
+       {
+        "t": "2026-12-30T13:35+00:00",
+        "title": "What IonQ to Joinning the S&P MidCap 400 Means for the Stock",
+        "link": "https://247wallst.com/investing/2026/12/30/what-ionq-to-joinning-the-sp-midcap-400-means-for-the-stock/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T13:00+00:00",
+        "title": "How Low Can D-Wave Stock Go?",
+        "link": "https://www.trefis.com/stock/qbts/articles/640162/how-low-can-d-wave-stock-go/2026-12-30?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "BMNR",
+      "gap": 0.0323,
+      "prev_close": 12.75,
+      "dvol20": 491820953,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "FROG",
+      "gap": 0.0327,
+      "prev_close": 120.58000183105469,
+      "dvol20": 315281233,
+      "pre_volume": 0,
+      "themes": [],
+      "news": []
+     },
+     {
+      "sym": "S",
+      "gap": 0.0317,
+      "prev_close": 36.58000183105469,
+      "dvol20": 440390874,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-30T12:52+00:00",
+        "title": "4 cybersecurity stocks to buy in the sector\u2019s new golden age",
+        "link": "https://finance.yahoo.com/technology/articles/4-cybersecurity-stocks-buy-sector-125207861.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T11:45+00:00",
+        "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
+        "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T07:08+00:00",
+        "title": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-gaining-attention-070836647.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "TENB",
+      "gap": 0.0322,
+      "prev_close": 59.5099983215332,
+      "dvol20": 179671169,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-30T14:10+00:00",
+        "title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T13:15+00:00",
+        "title": "Tenable Holdings, Inc. (TENB) Hit a 52 Week High, Can the Run Continue?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/tenable-holdings-inc-tenb-hit-131501969.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "POWL",
+      "gap": 0.0317,
+      "prev_close": 161.6199951171875,
+      "dvol20": 98204010,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-29T21:45+00:00",
+        "title": "Powell Industries (POWL) Registers a Bigger Fall Than the Market: Important Facts to Note",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/powell-industries-powl-registers-bigger-214503755.html?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     },
+     {
+      "sym": "IREN",
+      "gap": 0.0318,
+      "prev_close": 14.119999885559082,
+      "dvol20": 999681041,
+      "pre_volume": 0,
+      "themes": [],
+      "news": [
+       {
+        "t": "2026-12-29T22:06+00:00",
+        "title": "IREN challenges ERCOT over 150 MW Childress expansion",
+        "link": "https://blockspace.media/short/iren-challenges-ercot-over-150-mw-childress-expansion/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-29T22:02+00:00",
+        "title": "IREN Pushes Back on 150 MW Batch Zero Decision, SpaceX\u2019s Lunarlink, Ranking 2026\u2019s Top AI Models",
+        "link": "https://blockspace.media/podcast/iren-pushes-back-on-150-mw-batch-zero-decision-spacexs-lunarlink-ranking-2026s-top-ai-models/?.tsrc=rss",
+        "tags": []
+       }
+      ]
+     }
+    ],
+    "rejected": [
+     {
+      "sym": "KRC",
+      "gap": 0.07119735810623129,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     },
+     {
+      "sym": "ZS",
+      "gap": 0.035,
+      "prev_close": 293.7099914550781,
+      "dvol20": 606106866,
+      "pre_volume": 0,
+      "themes": [
+       "rachat"
+      ],
+      "news": [
+       {
+        "t": "2026-12-30T14:22+00:00",
+        "title": "CrowdStrike\u2019s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot",
+        "link": "https://247wallst.com/investing/2026/12/30/crowdstrikes-ceo-sold-61-million-of-stock-in-december-as-cyber-stocks-ran-hot/?.tsrc=rss",
+        "tags": []
+       },
+       {
+        "t": "2026-12-30T12:56+00:00",
+        "title": "Cybersecurity stocks\u2019 2027 upside potential: Biggest names compared",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-2027-upside-potential-125645088.html?.tsrc=rss",
+        "tags": [
+         "rachat"
+        ]
+       },
+       {
+        "t": "2026-12-30T12:24+00:00",
+        "title": "Cybersecurity stocks surge as AI-driven attacks escalate",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html?.tsrc=rss",
+        "tags": []
+       }
+      ],
+      "why": "annonce de rachat / fusion : pas de reflux attendu"
+     },
+     {
+      "sym": "AVPT",
+      "gap": 0.03390833785371017,
+      "why": "liquidit\u00e9 40 M$/j < 50 M$"
+     },
+     {
+      "sym": "DYN",
+      "gap": 0.032957746478873284,
+      "why": "liquidit\u00e9 48 M$/j < 50 M$"
+     },
+     {
+      "sym": "BILI",
+      "gap": 0.033505124155856825,
+      "why": "liquidit\u00e9 49 M$/j < 50 M$"
+     },
+     {
+      "sym": "RPD",
+      "gap": 0.030518443063842104,
+      "why": "liquidit\u00e9 46 M$/j < 50 M$"
+     }
+    ],
+    "cands": [
+     [
+      "BBIO",
+      0.07814
+     ],
+     [
+      "KRC",
+      0.07088
+     ],
+     [
+      "BB",
+      0.06481
+     ],
+     [
+      "SHAZ",
+      0.04787
+     ],
+     [
+      "AKAM",
+      0.03574
+     ],
+     [
+      "NRG",
+      0.03522
+     ],
+     [
+      "ZS",
+      0.03493
+     ],
+     [
+      "AVPT",
+      0.03471
+     ],
+     [
+      "RBRK",
+      0.03469
+     ],
+     [
+      "QLYS",
+      0.03424
+     ],
+     [
+      "IONQ",
+      0.03334
+     ],
+     [
+      "DYN",
+      0.03267
+     ],
+     [
+      "BILI",
+      0.03262
+     ],
+     [
+      "BMNR",
+      0.03192
+     ],
+     [
+      "FROG",
+      0.03182
+     ],
+     [
+      "S",
+      0.03171
+     ],
+     [
+      "TENB",
+      0.0317
+     ],
+     [
+      "POWL",
+      0.03158
+     ],
+     [
+      "RPD",
+      0.03097
+     ],
+     [
+      "IREN",
+      0.0303
+     ]
+    ],
+    "selected_at": "2026-12-30T19:14:58+00:00",
+    "fetched": 1718
+   },
+   "positions": {
+    "BBIO": {
+     "shares": 16,
+     "open": 87.45999908447266,
+     "entry": 87.4338,
+     "stop": 100.5488,
+     "gap": 0.0779,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 86.23999786376953,
+     "fees": 0.35
+    },
+    "BB": {
+     "shares": 107,
+     "open": 13.670000076293945,
+     "entry": 13.6659,
+     "stop": 15.7158,
+     "gap": 0.0656,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 14.46500015258789,
+     "fees": 0.54
+    },
+    "SHAZ": {
+     "shares": 47,
+     "open": 31.049999237060547,
+     "entry": 31.0407,
+     "stop": 35.6968,
+     "gap": 0.0475,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 28.864999771118164,
+     "fees": 0.35
+    },
+    "AKAM": {
+     "shares": 11,
+     "open": 125.83000183105469,
+     "entry": 125.7923,
+     "stop": 144.6611,
+     "gap": 0.0357,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 126.08000183105469,
+     "fees": 0.35
+    },
+    "NRG": {
+     "shares": 13,
+     "open": 110.6500015258789,
+     "entry": 110.6168,
+     "stop": 127.2093,
+     "gap": 0.0352,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 106.68000030517578,
+     "fees": 0.35
+    },
+    "RBRK": {
+     "shares": 9,
+     "open": 153.0,
+     "entry": 152.9541,
+     "stop": 175.8972,
+     "gap": 0.035,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 164.8300018310547,
+     "fees": 0.35
+    },
+    "QLYS": {
+     "shares": 5,
+     "open": 252.11000061035156,
+     "entry": 252.0344,
+     "stop": 289.8395,
+     "gap": 0.0341,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 259.3125915527344,
+     "fees": 0.35
+    },
+    "IONQ": {
+     "shares": 44,
+     "open": 33.04999923706055,
+     "entry": 33.0401,
+     "stop": 37.9961,
+     "gap": 0.0346,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 34.1505012512207,
+     "fees": 0.35
+    },
+    "BMNR": {
+     "shares": 111,
+     "open": 13.220000267028809,
+     "entry": 13.216,
+     "stop": 15.1984,
+     "gap": 0.0323,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 12.600000381469727,
+     "fees": 0.56
+    },
+    "FROG": {
+     "shares": 11,
+     "open": 123.0999984741211,
+     "entry": 123.0631,
+     "stop": 141.5225,
+     "gap": 0.0327,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 123.75,
+     "fees": 0.35
+    },
+    "S": {
+     "shares": 39,
+     "open": 37.66999816894531,
+     "entry": 37.6587,
+     "stop": 43.3075,
+     "gap": 0.0317,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 39.86000061035156,
+     "fees": 0.35
+    },
+    "TENB": {
+     "shares": 23,
+     "open": 61.36000061035156,
+     "entry": 61.3416,
+     "stop": 70.5428,
+     "gap": 0.0322,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 63.057701110839844,
+     "fees": 0.35
+    },
+    "POWL": {
+     "shares": 9,
+     "open": 162.8800048828125,
+     "entry": 162.8311,
+     "stop": 187.2558,
+     "gap": 0.0317,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 155.9600067138672,
+     "fees": 0.35
+    },
+    "IREN": {
+     "shares": 101,
+     "open": 14.479999542236328,
+     "entry": 14.4757,
+     "stop": 16.647,
+     "gap": 0.0318,
+     "status": "ouverte",
+     "exit": null,
+     "exit_time": null,
+     "last": 13.148699760437012,
+     "fees": 0.51
+    }
+   },
+   "skipped": []
   }
  },
  "history": [
@@ -12644,7 +13244,7 @@
    "stops": 0
   }
  ],
- "last_run": "2026-12-30T02:45:15+00:00",
+ "last_run": "2026-12-30T19:14:58+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
   "since_change": 22,
