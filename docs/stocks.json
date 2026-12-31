@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T02:49:05+00:00",
+"updated": "2026-12-31T19:40:42+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -19,7 +19,7 @@
 },
 "capital": 25000.0,
 "equity": 22149.31,
-"equity_live": 22149.31,
+"equity_live": 22579.26,
 "history": [
 {
 "day": "2026-11-27",
@@ -207,649 +207,707 @@
 }
 ],
 "today": {
-"day": "2026-12-30",
-"closed": true,
+"day": "2026-12-31",
+"closed": false,
 "positions": [
 {
-"sym": "BBIO",
-"shares": 16,
-"open": 87.45999908447266,
-"entry": 87.4338,
-"stop": 100.5488,
-"gap": 0.0779,
-"status": "cl\u00f4ture",
-"exit": 85.6957,
-"exit_time": "15:55",
-"last": 85.66999816894531,
-"fees": 0.7,
-"pnl": 27.11,
-"ret": 0.01988
+"sym": "FCX",
+"shares": 26,
+"open": 55.79999923706055,
+"entry": 55.7833,
+"stop": 64.1507,
+"gap": 0.1183,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 56.10499954223633,
+"fees": 0.35,
+"pnl": -8.71,
+"ret": -0.00577
 },
 {
-"sym": "BB",
-"shares": 107,
-"open": 13.670000076293945,
-"entry": 13.6659,
-"stop": 15.7158,
-"gap": 0.0656,
-"status": "cl\u00f4ture",
-"exit": 14.4793,
-"exit_time": "15:55",
-"last": 14.475000381469727,
-"fees": 1.07,
-"pnl": -88.1,
-"ret": -0.05952
+"sym": "HBM",
+"shares": 74,
+"open": 19.950000762939453,
+"entry": 19.944,
+"stop": 22.9356,
+"gap": 0.1112,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 20.29010009765625,
+"fees": 0.37,
+"pnl": -25.98,
+"ret": -0.01735
 },
 {
-"sym": "SHAZ",
-"shares": 47,
-"open": 31.049999237060547,
-"entry": 31.0407,
-"stop": 35.6968,
-"gap": 0.0475,
-"status": "cl\u00f4ture",
-"exit": 28.3585,
-"exit_time": "15:55",
-"last": 28.350000381469727,
-"fees": 0.7,
-"pnl": 125.36,
-"ret": 0.08641
-},
-{
-"sym": "AKAM",
-"shares": 11,
-"open": 125.83000183105469,
-"entry": 125.7923,
-"stop": 144.6611,
-"gap": 0.0357,
-"status": "cl\u00f4ture",
-"exit": 125.3176,
-"exit_time": "15:55",
-"last": 125.27999877929688,
-"fees": 0.7,
-"pnl": 4.52,
-"ret": 0.00377
-},
-{
-"sym": "NRG",
-"shares": 13,
-"open": 110.6500015258789,
-"entry": 110.6168,
-"stop": 127.2093,
-"gap": 0.0352,
-"status": "cl\u00f4ture",
-"exit": 106.762,
-"exit_time": "15:55",
-"last": 106.7300033569336,
-"fees": 0.7,
-"pnl": 49.41,
-"ret": 0.03485
-},
-{
-"sym": "RBRK",
+"sym": "SCCO",
 "shares": 9,
-"open": 153.0,
-"entry": 152.9541,
-"stop": 175.8972,
-"gap": 0.035,
-"status": "cl\u00f4ture",
-"exit": 164.6444,
-"exit_time": "15:55",
-"last": 164.59500122070312,
-"fees": 0.7,
-"pnl": -105.91,
-"ret": -0.07643
+"open": 148.00999450683594,
+"entry": 147.9656,
+"stop": 170.1604,
+"gap": 0.0673,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 146.27999877929688,
+"fees": 0.35,
+"pnl": 14.82,
+"ret": 0.01139
 },
 {
-"sym": "QLYS",
-"shares": 5,
-"open": 252.11000061035156,
-"entry": 252.0344,
-"stop": 289.8395,
-"gap": 0.0341,
-"status": "cl\u00f4ture",
-"exit": 257.1871,
-"exit_time": "15:55",
-"last": 257.1099853515625,
-"fees": 0.7,
-"pnl": -26.46,
-"ret": -0.02044
+"sym": "PURR",
+"shares": 182,
+"open": 8.109999656677246,
+"entry": 8.1076,
+"stop": 9.3237,
+"gap": 0.0682,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 7.940000057220459,
+"fees": 0.91,
+"pnl": 29.59,
+"ret": 0.02067
 },
 {
-"sym": "IONQ",
-"shares": 44,
-"open": 33.04999923706055,
-"entry": 33.0401,
-"stop": 37.9961,
-"gap": 0.0346,
-"status": "cl\u00f4ture",
-"exit": 33.9302,
-"exit_time": "15:55",
-"last": 33.91999816894531,
-"fees": 0.7,
-"pnl": -39.86,
-"ret": -0.02694
+"sym": "MSTR",
+"shares": 22,
+"open": 66.24199676513672,
+"entry": 66.2221,
+"stop": 76.1554,
+"gap": 0.0593,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 63.45000076293945,
+"fees": 0.35,
+"pnl": 60.64,
+"ret": 0.04186
 },
 {
 "sym": "BMNR",
 "shares": 111,
-"open": 13.220000267028809,
-"entry": 13.216,
-"stop": 15.1984,
-"gap": 0.0323,
-"status": "cl\u00f4ture",
-"exit": 12.5638,
-"exit_time": "15:55",
-"last": 12.5600004196167,
-"fees": 1.11,
-"pnl": 71.28,
-"ret": 0.04935
+"open": 13.210000038146973,
+"entry": 13.206,
+"stop": 15.1869,
+"gap": 0.0582,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 12.504400253295898,
+"fees": 0.56,
+"pnl": 77.32,
+"ret": 0.05313
 },
 {
-"sym": "FROG",
-"shares": 11,
-"open": 123.0999984741211,
-"entry": 123.0631,
-"stop": 141.5225,
-"gap": 0.0327,
-"status": "cl\u00f4ture",
-"exit": 124.6674,
-"exit_time": "15:55",
-"last": 124.62999725341797,
-"fees": 0.7,
-"pnl": -18.35,
-"ret": -0.01304
+"sym": "TECK",
+"shares": 28,
+"open": 50.97999954223633,
+"entry": 50.9647,
+"stop": 58.6094,
+"gap": 0.055,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 50.560001373291016,
+"fees": 0.35,
+"pnl": 10.98,
+"ret": 0.00794
 },
 {
-"sym": "S",
-"shares": 39,
-"open": 37.66999816894531,
-"entry": 37.6587,
-"stop": 43.3075,
-"gap": 0.0317,
-"status": "cl\u00f4ture",
-"exit": 39.4418,
-"exit_time": "15:55",
-"last": 39.43000030517578,
-"fees": 0.7,
-"pnl": -70.24,
-"ret": -0.04735
+"sym": "ASST",
+"shares": 118,
+"open": 12.479999542236328,
+"entry": 12.4763,
+"stop": 14.3477,
+"gap": 0.0514,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 11.947600364685059,
+"fees": 0.59,
+"pnl": 61.8,
+"ret": 0.04238
 },
 {
-"sym": "TENB",
-"shares": 23,
-"open": 61.36000061035156,
-"entry": 61.3416,
-"stop": 70.5428,
-"gap": 0.0322,
-"status": "cl\u00f4ture",
-"exit": 62.3137,
-"exit_time": "15:55",
-"last": 62.29499816894531,
-"fees": 0.7,
-"pnl": -23.06,
-"ret": -0.01585
+"sym": "BHP",
+"shares": 19,
+"open": 77.25,
+"entry": 77.2268,
+"stop": 88.8108,
+"gap": 0.0511,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 75.73999786376953,
+"fees": 0.35,
+"pnl": 27.9,
+"ret": 0.01925
 },
 {
-"sym": "POWL",
+"sym": "CRCL",
+"shares": 32,
+"open": 45.0,
+"entry": 44.9865,
+"stop": 51.7345,
+"gap": 0.0477,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 43.63999938964844,
+"fees": 0.35,
+"pnl": 42.74,
+"ret": 0.02993
+},
+{
+"sym": "CAI",
+"shares": 85,
+"open": 17.329999923706055,
+"entry": 17.3248,
+"stop": 19.9235,
+"gap": 0.0489,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 16.440000534057617,
+"fees": 0.42,
+"pnl": 74.79,
+"ret": 0.05107
+},
+{
+"sym": "EOG",
 "shares": 9,
-"open": 162.8800048828125,
-"entry": 162.8311,
-"stop": 187.2558,
-"gap": 0.0317,
-"status": "cl\u00f4ture",
-"exit": 157.1371,
-"exit_time": "15:55",
-"last": 157.08999633789062,
-"fees": 0.7,
-"pnl": 50.55,
-"ret": 0.03497
+"open": 151.36000061035156,
+"entry": 151.3146,
+"stop": 174.0118,
+"gap": 0.0453,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 149.4600067138672,
+"fees": 0.35,
+"pnl": 16.34,
+"ret": 0.01226
 },
 {
-"sym": "IREN",
-"shares": 101,
-"open": 14.479999542236328,
-"entry": 14.4757,
-"stop": 16.647,
-"gap": 0.0318,
-"status": "cl\u00f4ture",
-"exit": 13.0539,
-"exit_time": "15:55",
-"last": 13.050000190734863,
-"fees": 1.01,
-"pnl": 142.59,
-"ret": 0.09822
+"sym": "GEO",
+"shares": 45,
+"open": 32.56999969482422,
+"entry": 32.5602,
+"stop": 37.4443,
+"gap": 0.0432,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 32.5099983215332,
+"fees": 0.35,
+"pnl": 1.91,
+"ret": 0.00154
+},
+{
+"sym": "RBRK",
+"shares": 8,
+"open": 169.75999450683594,
+"entry": 169.7091,
+"stop": 195.1654,
+"gap": 0.0428,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 166.26499938964844,
+"fees": 0.35,
+"pnl": 27.2,
+"ret": 0.02029
+},
+{
+"sym": "HMY",
+"shares": 103,
+"open": 14.25,
+"entry": 14.2457,
+"stop": 16.3826,
+"gap": 0.0377,
+"status": "ouverte",
+"exit": null,
+"exit_time": null,
+"last": 14.0600004196167,
+"fees": 0.52,
+"pnl": 18.61,
+"ret": 0.01304
 }
 ],
 "skipped": [],
 "selection": {
 "scanned": 1718,
-"candidates": 20,
+"candidates": 32,
 "picked": [
 {
-"sym": "BBIO",
-"gap": 0.0779,
-"prev_close": 87.26000213623047,
-"dvol20": 200263989,
+"sym": "FCX",
+"gap": 0.1183,
+"prev_close": 50.029998779296875,
+"dvol20": 616719691,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-31T14:08+00:00",
+"title": "Geopolitical Strains Lower Pre-Markets on New Year's Eve",
+"link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T13:25+00:00",
+"title": "What's The One Risk Freeport-McMoRan Investors Should Know?",
+"link": "https://www.trefis.com/stock/fcx/articles/640692/what-s-the-one-risk-freeport-mcmoran-investors-should-know/2026-12-31?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T13:10+00:00",
+"title": "A Calmer Year Can Still Hurt Barrick Holders",
+"link": "https://www.trefis.com/stock/b/articles/640745/a-calmer-year-can-still-hurt-barrick-holders/2026-12-31?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "HBM",
+"gap": 0.1112,
+"prev_close": 18.079999923706055,
+"dvol20": 71320968,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-31T06:02+00:00",
+"title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+"link": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "SCCO",
+"gap": 0.0673,
+"prev_close": 139.60000610351562,
+"dvol20": 219261863,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-31T14:08+00:00",
+"title": "Geopolitical Strains Lower Pre-Markets on New Year's Eve",
+"link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T13:25+00:00",
+"title": "What's The One Risk Freeport-McMoRan Investors Should Know?",
+"link": "https://www.trefis.com/stock/fcx/articles/640692/what-s-the-one-risk-freeport-mcmoran-investors-should-know/2026-12-31?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T06:02+00:00",
+"title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+"link": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "PURR",
+"gap": 0.0682,
+"prev_close": 7.650000095367432,
+"dvol20": 98932775,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "BB",
-"gap": 0.0656,
-"prev_close": 12.949999809265137,
-"dvol20": 214120638,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-30T06:06+00:00",
-"title": "BlackBerry Eyes Canada\u2019s Stock Market Crown After 2026 Wall Street Rally \u2014 Retail Bets On Nvidia-Powered AI At CES",
-"link": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "SHAZ",
-"gap": 0.0475,
-"prev_close": 30.510000228881836,
-"dvol20": 79160396,
-"pre_volume": 0,
-"themes": [
-"capital",
-"contrat"
-],
-"news": [
-{
-"t": "2026-12-30T13:10+00:00",
-"title": "Sharon AI stock soars on fresh funding, $920 million compute deal",
-"link": "https://finance.yahoo.com/markets/stocks/articles/sharon-ai-stock-soars-fresh-131059264.html?.tsrc=rss",
-"tags": [
-"capital"
-]
-},
-{
-"t": "2026-12-30T12:00+00:00",
-"title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
-"link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-announces-oversubscribed-us-120000968.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-30T12:00+00:00",
-"title": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
-"link": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-signs-us-920-120000655.html?.tsrc=rss",
-"tags": [
-"contrat"
-]
-}
-]
-},
-{
-"sym": "AKAM",
-"gap": 0.0357,
-"prev_close": 122.0,
-"dvol20": 619028866,
-"pre_volume": 0,
-"themes": [],
-"news": []
-},
-{
-"sym": "NRG",
-"gap": 0.0352,
-"prev_close": 107.61000061035156,
-"dvol20": 364206272,
+"sym": "MSTR",
+"gap": 0.0593,
+"prev_close": 62.41999816894531,
+"dvol20": 2396215122,
 "pre_volume": 0,
 "themes": [
 "r\u00e9sultats"
 ],
 "news": [
 {
-"t": "2026-12-30T12:30+00:00",
-"title": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
-"link": "https://finance.yahoo.com/energy/articles/nrg-announces-power-purchase-agreement-123000058.html?.tsrc=rss",
+"t": "2026-12-31T12:22+00:00",
+"title": "Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/strategy-vs-riot-platforms-bitcoin-122200947.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-30T22:15+00:00",
+"title": "Why Strategy\u2019s Stretch Stock Could Be \u2018Borderline Worse Than Debt\u2019",
+"link": "https://unchainedcrypto.com/why-strategys-stretch-stock-could-be-borderline-worse-than-debt/?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-30T19:42+00:00",
+"title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
+"link": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss",
 "tags": [
 "r\u00e9sultats"
 ]
-},
-{
-"t": "2026-12-29T21:12+00:00",
-"title": "Billionaire David Tepper Bought 2.5 Million Shares of One California Utility While Cutting His Stakes in 2 Power Giants",
-"link": "https://247wallst.com/investing/2026/12/29/billionaire-david-tepper-bought-2-5-million-shares-of-one-california-utility-while-cutting-his-stakes-in-2-power-giants/?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "RBRK",
-"gap": 0.035,
-"prev_close": 149.4199981689453,
-"dvol20": 552758446,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-30T14:10+00:00",
-"title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
-"link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-30T12:29+00:00",
-"title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
-"link": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-30T02:05+00:00",
-"title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 \u2014 What Wedbush Sees Coming",
-"link": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "QLYS",
-"gap": 0.0341,
-"prev_close": 247.11000061035156,
-"dvol20": 181288025,
-"pre_volume": 0,
-"themes": [],
-"news": [
-{
-"t": "2026-12-29T19:20+00:00",
-"title": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
-"link": "https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-rising-192012097.html?.tsrc=rss",
-"tags": []
-}
-]
-},
-{
-"sym": "IONQ",
-"gap": 0.0346,
-"prev_close": 32.04999923706055,
-"dvol20": 1077971255,
-"pre_volume": 0,
-"themes": [
-"r\u00e9sultats"
-],
-"news": [
-{
-"t": "2026-12-30T14:20+00:00",
-"title": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400",
-"link": "https://www.fool.com/investing/2026/12/30/why-ionq-looks-like-the-quantum-stock-to-own-as-it-joins-the-s-and-p-midcap-400/?.tsrc=rss",
-"tags": [
-"r\u00e9sultats"
-]
-},
-{
-"t": "2026-12-30T13:35+00:00",
-"title": "What IonQ to Joinning the S&P MidCap 400 Means for the Stock",
-"link": "https://247wallst.com/investing/2026/12/30/what-ionq-to-joinning-the-sp-midcap-400-means-for-the-stock/?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-30T13:00+00:00",
-"title": "How Low Can D-Wave Stock Go?",
-"link": "https://www.trefis.com/stock/qbts/articles/640162/how-low-can-d-wave-stock-go/2026-12-30?.tsrc=rss",
-"tags": []
 }
 ]
 },
 {
 "sym": "BMNR",
-"gap": 0.0323,
-"prev_close": 12.75,
-"dvol20": 491820953,
+"gap": 0.0582,
+"prev_close": 12.550000190734863,
+"dvol20": 484432691,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "FROG",
-"gap": 0.0327,
-"prev_close": 120.58000183105469,
-"dvol20": 315281233,
+"sym": "TECK",
+"gap": 0.055,
+"prev_close": 48.33000183105469,
+"dvol20": 144067804,
+"pre_volume": 0,
+"themes": [],
+"news": [
+{
+"t": "2026-12-31T13:25+00:00",
+"title": "What's The One Risk Freeport-McMoRan Investors Should Know?",
+"link": "https://www.trefis.com/stock/fcx/articles/640692/what-s-the-one-risk-freeport-mcmoran-investors-should-know/2026-12-31?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T11:00+00:00",
+"title": "Snowline Gold Strengthens Mangement Team with Appointment of VP Business Development and Investor Relations",
+"link": "https://finance.yahoo.com/markets/stocks/articles/snowline-gold-strengthens-mangement-team-110000734.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T06:02+00:00",
+"title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+"link": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html?.tsrc=rss",
+"tags": []
+}
+]
+},
+{
+"sym": "ASST",
+"gap": 0.0514,
+"prev_close": 11.859999656677246,
+"dvol20": 136376814,
 "pre_volume": 0,
 "themes": [],
 "news": []
 },
 {
-"sym": "S",
-"gap": 0.0317,
-"prev_close": 36.58000183105469,
-"dvol20": 440390874,
+"sym": "BHP",
+"gap": 0.0511,
+"prev_close": 74.19000244140625,
+"dvol20": 208711637,
 "pre_volume": 0,
 "themes": [],
 "news": [
 {
-"t": "2026-12-30T12:52+00:00",
-"title": "4 cybersecurity stocks to buy in the sector\u2019s new golden age",
-"link": "https://finance.yahoo.com/technology/articles/4-cybersecurity-stocks-buy-sector-125207861.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-30T11:45+00:00",
-"title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
-"link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-30T07:08+00:00",
-"title": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
-"link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-gaining-attention-070836647.html?.tsrc=rss",
+"t": "2026-12-31T13:33+00:00",
+"title": "This Mining Stock Announced an $831 Million Deal and Then Fell 6%. Here\u2019s the Danger of Investing on Headlines",
+"link": "https://247wallst.com/investing/2026/12/31/this-mining-stock-announced-an-831-million-deal-and-then-fell-6-heres-the-danger-of-investing-on-headlines/?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "TENB",
-"gap": 0.0322,
-"prev_close": 59.5099983215332,
-"dvol20": 179671169,
+"sym": "CRCL",
+"gap": 0.0477,
+"prev_close": 43.380001068115234,
+"dvol20": 454231659,
 "pre_volume": 0,
-"themes": [],
+"themes": [
+"r\u00e9sultats"
+],
 "news": [
 {
-"t": "2026-12-30T14:10+00:00",
-"title": "3 Cybersecurity Stocks To Watch After AI Attacks Exposed Critical Infrastructure Risks",
-"link": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-watch-ai-141033929.html?.tsrc=rss",
+"t": "2026-12-30T19:42+00:00",
+"title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
+"link": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+}
+]
+},
+{
+"sym": "CAI",
+"gap": 0.0489,
+"prev_close": 16.56999969482422,
+"dvol20": 66215511,
+"pre_volume": 0,
+"themes": [
+"capital"
+],
+"news": [
+{
+"t": "2026-12-31T12:30+00:00",
+"title": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session",
+"link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html?.tsrc=rss",
 "tags": []
 },
 {
-"t": "2026-12-30T13:15+00:00",
-"title": "Tenable Holdings, Inc. (TENB) Hit a 52 Week High, Can the Run Continue?",
-"link": "https://finance.yahoo.com/markets/stocks/articles/tenable-holdings-inc-tenb-hit-131501969.html?.tsrc=rss",
+"t": "2026-12-31T00:04+00:00",
+"title": "CAI Stock Gains After Hours On S&P SmallCap 600 Inclusion While PZZA Stock Slips On Ouster",
+"link": "https://stocktwits.com/news-articles/markets/equity/cai-stock-gains-after-hours-on-s-and-p-small-cap-600-inclusion-while-pzza-stock-slips-on-ouster/cN3GFFjRaX5?.tsrc=rss",
+"tags": [
+"capital"
+]
+},
+{
+"t": "2026-12-30T22:57+00:00",
+"title": "Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600",
+"link": "https://finance.yahoo.com/markets/stocks/articles/trinzic-caris-life-sciences-set-225700763.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "POWL",
-"gap": 0.0317,
-"prev_close": 161.6199951171875,
-"dvol20": 98204010,
+"sym": "EOG",
+"gap": 0.0453,
+"prev_close": 149.4600067138672,
+"dvol20": 488779542,
 "pre_volume": 0,
 "themes": [],
+"news": []
+},
+{
+"sym": "GEO",
+"gap": 0.0432,
+"prev_close": 32.400001525878906,
+"dvol20": 70250759,
+"pre_volume": 0,
+"themes": [
+"contrat",
+"r\u00e9sultats"
+],
 "news": [
 {
-"t": "2026-12-29T21:45+00:00",
-"title": "Powell Industries (POWL) Registers a Bigger Fall Than the Market: Important Facts to Note",
-"link": "https://finance.yahoo.com/markets/stocks/articles/powell-industries-powl-registers-bigger-214503755.html?.tsrc=rss",
+"t": "2026-12-31T13:31+00:00",
+"title": "Franklin County Sheriff A.J. Smith Names Jack Brewer Special Deputy Captain",
+"link": "https://finance.yahoo.com/small-business/articles/franklin-county-sheriff-j-smith-133100790.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T10:07+00:00",
+"title": "Is GEO Group (GEO) Fully Priced On Current Earnings?",
+"link": "https://finance.yahoo.com/markets/stocks/articles/geo-group-geo-fully-priced-100733246.html?.tsrc=rss",
+"tags": [
+"r\u00e9sultats",
+"contrat"
+]
+}
+]
+},
+{
+"sym": "RBRK",
+"gap": 0.0428,
+"prev_close": 164.6199951171875,
+"dvol20": 537942136,
+"pre_volume": 0,
+"themes": [
+"r\u00e9sultats"
+],
+"news": [
+{
+"t": "2026-12-31T13:20+00:00",
+"title": "Can AvePoint Stock Keep Surging Before Margins Catch Up?",
+"link": "https://www.trefis.com/stock/avpt/articles/640666/can-avepoint-stock-keep-surging-before-margins-catch-up/2026-12-31?.tsrc=rss",
+"tags": [
+"r\u00e9sultats"
+]
+},
+{
+"t": "2026-12-31T13:07+00:00",
+"title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
+"link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130752277.html?.tsrc=rss",
+"tags": []
+},
+{
+"t": "2026-12-31T12:09+00:00",
+"title": "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
+"link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html?.tsrc=rss",
 "tags": []
 }
 ]
 },
 {
-"sym": "IREN",
-"gap": 0.0318,
-"prev_close": 14.119999885559082,
-"dvol20": 999681041,
+"sym": "HMY",
+"gap": 0.0377,
+"prev_close": 13.779999732971191,
+"dvol20": 52693329,
 "pre_volume": 0,
 "themes": [],
-"news": [
-{
-"t": "2026-12-29T22:06+00:00",
-"title": "IREN challenges ERCOT over 150 MW Childress expansion",
-"link": "https://blockspace.media/short/iren-challenges-ercot-over-150-mw-childress-expansion/?.tsrc=rss",
-"tags": []
-},
-{
-"t": "2026-12-29T22:02+00:00",
-"title": "IREN Pushes Back on 150 MW Batch Zero Decision, SpaceX\u2019s Lunarlink, Ranking 2026\u2019s Top AI Models",
-"link": "https://blockspace.media/podcast/iren-pushes-back-on-150-mw-batch-zero-decision-spacexs-lunarlink-ranking-2026s-top-ai-models/?.tsrc=rss",
-"tags": []
-}
-]
+"news": []
 }
 ],
 "rejected": [
 {
-"sym": "KRC",
-"gap": 0.07119735810623129,
-"why": "liquidit\u00e9 46 M$/j < 50 M$"
+"sym": "ERO",
+"gap": 0.07403538698150713,
+"why": "liquidit\u00e9 28 M$/j < 50 M$"
 },
 {
-"sym": "ZS",
-"gap": 0.035,
-"prev_close": 293.7099914550781,
-"dvol20": 606106866,
-"pre_volume": 0,
-"themes": [
-"rachat"
-],
-"news": [
-{
-"t": "2026-12-30T14:22+00:00",
-"title": "CrowdStrike\u2019s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot",
-"link": "https://247wallst.com/investing/2026/12/30/crowdstrikes-ceo-sold-61-million-of-stock-in-december-as-cyber-stocks-ran-hot/?.tsrc=rss",
-"tags": []
+"sym": "WGS",
+"gap": 0.06611232074462636,
+"why": "liquidit\u00e9 43 M$/j < 50 M$"
 },
 {
-"t": "2026-12-30T12:56+00:00",
-"title": "Cybersecurity stocks\u2019 2027 upside potential: Biggest names compared",
-"link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-2027-upside-potential-125645088.html?.tsrc=rss",
-"tags": [
-"rachat"
-]
+"sym": "HYMC",
+"gap": 0.05028643920654052,
+"why": "liquidit\u00e9 32 M$/j < 50 M$"
 },
 {
-"t": "2026-12-30T12:24+00:00",
-"title": "Cybersecurity stocks surge as AI-driven attacks escalate",
-"link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html?.tsrc=rss",
-"tags": []
-}
-],
-"why": "annonce de rachat / fusion : pas de reflux attendu"
+"sym": "SBSW",
+"gap": 0.04353563055612808,
+"why": "liquidit\u00e9 45 M$/j < 50 M$"
 },
 {
-"sym": "AVPT",
-"gap": 0.03390833785371017,
-"why": "liquidit\u00e9 40 M$/j < 50 M$"
-},
-{
-"sym": "DYN",
-"gap": 0.032957746478873284,
-"why": "liquidit\u00e9 48 M$/j < 50 M$"
-},
-{
-"sym": "BILI",
-"gap": 0.033505124155856825,
-"why": "liquidit\u00e9 49 M$/j < 50 M$"
-},
-{
-"sym": "RPD",
-"gap": 0.030518443063842104,
-"why": "liquidit\u00e9 46 M$/j < 50 M$"
+"sym": "HUBG",
+"gap": 0.040268505202912364,
+"why": "liquidit\u00e9 32 M$/j < 50 M$"
 }
 ],
 "cands": [
 [
-"BBIO",
-0.07814
+"FCX",
+0.11855
 ],
 [
-"KRC",
-0.07088
+"HBM",
+0.11179
 ],
 [
-"BB",
-0.06481
+"ERO",
+0.07348
 ],
 [
-"SHAZ",
-0.04787
+"SCCO",
+0.06764
 ],
 [
-"AKAM",
-0.03574
+"PURR",
+0.06683
 ],
 [
-"NRG",
-0.03522
+"WGS",
+0.06633
 ],
 [
-"ZS",
-0.03493
-],
-[
-"AVPT",
-0.03471
-],
-[
-"RBRK",
-0.03469
-],
-[
-"QLYS",
-0.03424
-],
-[
-"IONQ",
-0.03334
-],
-[
-"DYN",
-0.03267
-],
-[
-"BILI",
-0.03262
+"MSTR",
+0.05911
 ],
 [
 "BMNR",
-0.03192
+0.05738
 ],
 [
-"FROG",
-0.03182
+"TECK",
+0.05537
 ],
 [
-"S",
-0.03171
+"ASST",
+0.05276
 ],
 [
-"TENB",
-0.0317
+"BHP",
+0.05109
 ],
 [
-"POWL",
-0.03158
+"HYMC",
+0.04962
 ],
 [
-"RPD",
-0.03097
+"CRCL",
+0.04868
 ],
 [
-"IREN",
-0.0303
+"CAI",
+0.04825
+],
+[
+"EOG",
+0.04516
+],
+[
+"SBSW",
+0.04491
+],
+[
+"GEO",
+0.04321
+],
+[
+"RBRK",
+0.04298
+],
+[
+"HUBG",
+0.04085
+],
+[
+"HMY",
+0.03811
+],
+[
+"HL",
+0.03536
+],
+[
+"COIN",
+0.03426
+],
+[
+"FSLY",
+0.03372
+],
+[
+"AG",
+0.03332
+],
+[
+"LBRT",
+0.0329
+],
+[
+"SM",
+0.03289
+],
+[
+"CDE",
+0.03229
+],
+[
+"AA",
+0.03228
+],
+[
+"IMO",
+0.03221
+],
+[
+"SSRM",
+0.03179
+],
+[
+"EXTR",
+0.03142
+],
+[
+"CVLT",
+0.03021
 ]
 ],
-"selected_at": "2026-12-30T19:14:58+00:00",
+"selected_at": "2026-12-31T19:40:42+00:00",
 "fetched": 1718
 },
-"pnl": 98.84
+"pnl": 429.95
 },
 "backtest": {
 "samples": {
