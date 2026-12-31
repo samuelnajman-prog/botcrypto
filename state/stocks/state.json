@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 22050.47,
+ "equity": 22149.31,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -12900,11 +12900,11 @@
      "entry": 87.4338,
      "stop": 100.5488,
      "gap": 0.0779,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 86.23999786376953,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 85.6957,
+     "exit_time": "15:55",
+     "last": 85.66999816894531,
+     "fees": 0.7
     },
     "BB": {
      "shares": 107,
@@ -12912,11 +12912,11 @@
      "entry": 13.6659,
      "stop": 15.7158,
      "gap": 0.0656,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 14.46500015258789,
-     "fees": 0.54
+     "status": "cl\u00f4ture",
+     "exit": 14.4793,
+     "exit_time": "15:55",
+     "last": 14.475000381469727,
+     "fees": 1.07
     },
     "SHAZ": {
      "shares": 47,
@@ -12924,11 +12924,11 @@
      "entry": 31.0407,
      "stop": 35.6968,
      "gap": 0.0475,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 28.864999771118164,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 28.3585,
+     "exit_time": "15:55",
+     "last": 28.350000381469727,
+     "fees": 0.7
     },
     "AKAM": {
      "shares": 11,
@@ -12936,11 +12936,11 @@
      "entry": 125.7923,
      "stop": 144.6611,
      "gap": 0.0357,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 126.08000183105469,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 125.3176,
+     "exit_time": "15:55",
+     "last": 125.27999877929688,
+     "fees": 0.7
     },
     "NRG": {
      "shares": 13,
@@ -12948,11 +12948,11 @@
      "entry": 110.6168,
      "stop": 127.2093,
      "gap": 0.0352,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 106.68000030517578,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 106.762,
+     "exit_time": "15:55",
+     "last": 106.7300033569336,
+     "fees": 0.7
     },
     "RBRK": {
      "shares": 9,
@@ -12960,11 +12960,11 @@
      "entry": 152.9541,
      "stop": 175.8972,
      "gap": 0.035,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 164.8300018310547,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 164.6444,
+     "exit_time": "15:55",
+     "last": 164.59500122070312,
+     "fees": 0.7
     },
     "QLYS": {
      "shares": 5,
@@ -12972,11 +12972,11 @@
      "entry": 252.0344,
      "stop": 289.8395,
      "gap": 0.0341,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 259.3125915527344,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 257.1871,
+     "exit_time": "15:55",
+     "last": 257.1099853515625,
+     "fees": 0.7
     },
     "IONQ": {
      "shares": 44,
@@ -12984,11 +12984,11 @@
      "entry": 33.0401,
      "stop": 37.9961,
      "gap": 0.0346,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 34.1505012512207,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 33.9302,
+     "exit_time": "15:55",
+     "last": 33.91999816894531,
+     "fees": 0.7
     },
     "BMNR": {
      "shares": 111,
@@ -12996,11 +12996,11 @@
      "entry": 13.216,
      "stop": 15.1984,
      "gap": 0.0323,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 12.600000381469727,
-     "fees": 0.56
+     "status": "cl\u00f4ture",
+     "exit": 12.5638,
+     "exit_time": "15:55",
+     "last": 12.5600004196167,
+     "fees": 1.11
     },
     "FROG": {
      "shares": 11,
@@ -13008,11 +13008,11 @@
      "entry": 123.0631,
      "stop": 141.5225,
      "gap": 0.0327,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 123.75,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 124.6674,
+     "exit_time": "15:55",
+     "last": 124.62999725341797,
+     "fees": 0.7
     },
     "S": {
      "shares": 39,
@@ -13020,11 +13020,11 @@
      "entry": 37.6587,
      "stop": 43.3075,
      "gap": 0.0317,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 39.86000061035156,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 39.4418,
+     "exit_time": "15:55",
+     "last": 39.43000030517578,
+     "fees": 0.7
     },
     "TENB": {
      "shares": 23,
@@ -13032,11 +13032,11 @@
      "entry": 61.3416,
      "stop": 70.5428,
      "gap": 0.0322,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 63.057701110839844,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 62.3137,
+     "exit_time": "15:55",
+     "last": 62.29499816894531,
+     "fees": 0.7
     },
     "POWL": {
      "shares": 9,
@@ -13044,11 +13044,11 @@
      "entry": 162.8311,
      "stop": 187.2558,
      "gap": 0.0317,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 155.9600067138672,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 157.1371,
+     "exit_time": "15:55",
+     "last": 157.08999633789062,
+     "fees": 0.7
     },
     "IREN": {
      "shares": 101,
@@ -13056,14 +13056,15 @@
      "entry": 14.4757,
      "stop": 16.647,
      "gap": 0.0318,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 13.148699760437012,
-     "fees": 0.51
+     "status": "cl\u00f4ture",
+     "exit": 13.0539,
+     "exit_time": "15:55",
+     "last": 13.050000190734863,
+     "fees": 1.01
     }
    },
-   "skipped": []
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -13242,17 +13243,25 @@
    "ret": 0.01021,
    "equity": 22050.47,
    "stops": 0
+  },
+  {
+   "day": "2026-12-30",
+   "trades": 14,
+   "pnl": 98.84,
+   "ret": 0.00448,
+   "equity": 22149.31,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-30T19:14:58+00:00",
+ "last_run": "2026-12-31T00:31:14+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 22,
+  "since_change": 23,
   "journal": [],
   "last_train": "2026-12-28",
   "trained_at_n": 21,
   "model_rows": 34775,
-  "sessions": 22,
-  "live_rows": 768
+  "sessions": 23,
+  "live_rows": 788
  }
 }
