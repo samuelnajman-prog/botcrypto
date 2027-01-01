@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:40:42+00:00",
+"updated": "2027-01-01T00:59:43+00:00",
 "started_at": "2026-11-27T08:28:08+00:00",
 "config": {
 "capital": 25000.0,
@@ -18,8 +18,8 @@
 "model": false
 },
 "capital": 25000.0,
-"equity": 22149.31,
-"equity_live": 22579.26,
+"equity": 22499.04,
+"equity_live": 22499.04,
 "history": [
 {
 "day": "2026-11-27",
@@ -204,11 +204,19 @@
 "ret": 0.00448,
 "equity": 22149.31,
 "stops": 0
+},
+{
+"day": "2026-12-31",
+"trades": 15,
+"pnl": 349.73,
+"ret": 0.01579,
+"equity": 22499.04,
+"stops": 0
 }
 ],
 "today": {
 "day": "2026-12-31",
-"closed": false,
+"closed": true,
 "positions": [
 {
 "sym": "FCX",
@@ -217,13 +225,13 @@
 "entry": 55.7833,
 "stop": 64.1507,
 "gap": 0.1183,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 56.10499954223633,
-"fees": 0.35,
-"pnl": -8.71,
-"ret": -0.00577
+"status": "cl\u00f4ture",
+"exit": 56.2969,
+"exit_time": "15:55",
+"last": 56.279998779296875,
+"fees": 0.7,
+"pnl": -14.05,
+"ret": -0.00921
 },
 {
 "sym": "HBM",
@@ -232,13 +240,13 @@
 "entry": 19.944,
 "stop": 22.9356,
 "gap": 0.1112,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 20.29010009765625,
-"fees": 0.37,
-"pnl": -25.98,
-"ret": -0.01735
+"status": "cl\u00f4ture",
+"exit": 20.4461,
+"exit_time": "15:55",
+"last": 20.440000534057617,
+"fees": 0.74,
+"pnl": -37.9,
+"ret": -0.02518
 },
 {
 "sym": "SCCO",
@@ -247,13 +255,13 @@
 "entry": 147.9656,
 "stop": 170.1604,
 "gap": 0.0673,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 146.27999877929688,
-"fees": 0.35,
-"pnl": 14.82,
-"ret": 0.01139
+"status": "cl\u00f4ture",
+"exit": 145.9788,
+"exit_time": "15:55",
+"last": 145.93499755859375,
+"fees": 0.7,
+"pnl": 17.18,
+"ret": 0.01343
 },
 {
 "sym": "PURR",
@@ -262,13 +270,13 @@
 "entry": 8.1076,
 "stop": 9.3237,
 "gap": 0.0682,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 7.940000057220459,
-"fees": 0.91,
-"pnl": 29.59,
-"ret": 0.02067
+"status": "cl\u00f4ture",
+"exit": 7.9824,
+"exit_time": "15:55",
+"last": 7.980000019073486,
+"fees": 1.82,
+"pnl": 20.97,
+"ret": 0.01544
 },
 {
 "sym": "MSTR",
@@ -277,13 +285,13 @@
 "entry": 66.2221,
 "stop": 76.1554,
 "gap": 0.0593,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 63.45000076293945,
-"fees": 0.35,
-"pnl": 60.64,
-"ret": 0.04186
+"status": "cl\u00f4ture",
+"exit": 64.0342,
+"exit_time": "15:55",
+"last": 64.01499938964844,
+"fees": 0.7,
+"pnl": 47.43,
+"ret": 0.03304
 },
 {
 "sym": "BMNR",
@@ -292,13 +300,13 @@
 "entry": 13.206,
 "stop": 15.1869,
 "gap": 0.0582,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 12.504400253295898,
-"fees": 0.56,
-"pnl": 77.32,
-"ret": 0.05313
+"status": "cl\u00f4ture",
+"exit": 12.7088,
+"exit_time": "15:55",
+"last": 12.704999923706055,
+"fees": 1.11,
+"pnl": 54.08,
+"ret": 0.03765
 },
 {
 "sym": "TECK",
@@ -307,13 +315,13 @@
 "entry": 50.9647,
 "stop": 58.6094,
 "gap": 0.055,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 50.560001373291016,
-"fees": 0.35,
-"pnl": 10.98,
-"ret": 0.00794
+"status": "cl\u00f4ture",
+"exit": 50.4451,
+"exit_time": "15:55",
+"last": 50.43000030517578,
+"fees": 0.7,
+"pnl": 13.85,
+"ret": 0.0102
 },
 {
 "sym": "ASST",
@@ -322,13 +330,13 @@
 "entry": 12.4763,
 "stop": 14.3477,
 "gap": 0.0514,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 11.947600364685059,
-"fees": 0.59,
-"pnl": 61.8,
-"ret": 0.04238
+"status": "cl\u00f4ture",
+"exit": 11.9736,
+"exit_time": "15:55",
+"last": 11.970000267028809,
+"fees": 1.18,
+"pnl": 58.14,
+"ret": 0.04029
 },
 {
 "sym": "BHP",
@@ -337,13 +345,13 @@
 "entry": 77.2268,
 "stop": 88.8108,
 "gap": 0.0511,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 75.73999786376953,
-"fees": 0.35,
-"pnl": 27.9,
-"ret": 0.01925
+"status": "cl\u00f4ture",
+"exit": 75.6927,
+"exit_time": "15:55",
+"last": 75.66999816894531,
+"fees": 0.7,
+"pnl": 28.45,
+"ret": 0.01986
 },
 {
 "sym": "CRCL",
@@ -352,13 +360,13 @@
 "entry": 44.9865,
 "stop": 51.7345,
 "gap": 0.0477,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 43.63999938964844,
-"fees": 0.35,
-"pnl": 42.74,
-"ret": 0.02993
+"status": "cl\u00f4ture",
+"exit": 43.9082,
+"exit_time": "15:55",
+"last": 43.89500045776367,
+"fees": 0.7,
+"pnl": 33.81,
+"ret": 0.02397
 },
 {
 "sym": "CAI",
@@ -367,13 +375,13 @@
 "entry": 17.3248,
 "stop": 19.9235,
 "gap": 0.0489,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 16.440000534057617,
-"fees": 0.42,
-"pnl": 74.79,
-"ret": 0.05107
+"status": "cl\u00f4ture",
+"exit": 16.4949,
+"exit_time": "15:55",
+"last": 16.489999771118164,
+"fees": 0.85,
+"pnl": 69.69,
+"ret": 0.0479
 },
 {
 "sym": "EOG",
@@ -382,13 +390,13 @@
 "entry": 151.3146,
 "stop": 174.0118,
 "gap": 0.0453,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 149.4600067138672,
-"fees": 0.35,
-"pnl": 16.34,
-"ret": 0.01226
+"status": "cl\u00f4ture",
+"exit": 149.3348,
+"exit_time": "15:55",
+"last": 149.2899932861328,
+"fees": 0.7,
+"pnl": 17.12,
+"ret": 0.01308
 },
 {
 "sym": "GEO",
@@ -397,13 +405,13 @@
 "entry": 32.5602,
 "stop": 37.4443,
 "gap": 0.0432,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 32.5099983215332,
-"fees": 0.35,
-"pnl": 1.91,
-"ret": 0.00154
+"status": "cl\u00f4ture",
+"exit": 32.3097,
+"exit_time": "15:55",
+"last": 32.29999923706055,
+"fees": 0.7,
+"pnl": 10.57,
+"ret": 0.00769
 },
 {
 "sym": "RBRK",
@@ -412,13 +420,13 @@
 "entry": 169.7091,
 "stop": 195.1654,
 "gap": 0.0428,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
-"last": 166.26499938964844,
-"fees": 0.35,
-"pnl": 27.2,
-"ret": 0.02029
+"status": "cl\u00f4ture",
+"exit": 168.0304,
+"exit_time": "15:55",
+"last": 167.97999572753906,
+"fees": 0.7,
+"pnl": 12.73,
+"ret": 0.00989
 },
 {
 "sym": "HMY",
@@ -427,13 +435,13 @@
 "entry": 14.2457,
 "stop": 16.3826,
 "gap": 0.0377,
-"status": "ouverte",
-"exit": null,
-"exit_time": null,
+"status": "cl\u00f4ture",
+"exit": 14.0642,
+"exit_time": "15:55",
 "last": 14.0600004196167,
-"fees": 0.52,
-"pnl": 18.61,
-"ret": 0.01304
+"fees": 1.03,
+"pnl": 17.66,
+"ret": 0.01274
 }
 ],
 "skipped": [],
@@ -907,7 +915,7 @@
 "selected_at": "2026-12-31T19:40:42+00:00",
 "fetched": 1718
 },
-"pnl": 429.95
+"pnl": 349.73
 },
 "backtest": {
 "samples": {
@@ -3837,11 +3845,11 @@
 "preview": null,
 "learn": {
 "champion": "N15_stop15_gap3_liq50",
-"sessions": 23,
-"live_rows": 788,
+"sessions": 24,
+"live_rows": 820,
 "model_rows": 34775,
 "last_train": "2026-12-28",
-"since_change": 23,
+"since_change": 24,
 "rules": {
 "min_live": 60,
 "cooldown": 40,
@@ -3852,49 +3860,49 @@
 "board": [
 {
 "name": "N20_stop25_gap3_liq50",
-"live_ret": -0.07787157455013394,
+"live_ret": -0.05839563574300921,
 "hist_cagr": 0.3964690961124526,
 "hist_sharpe": 1.2180285531858825
 },
 {
 "name": "N10_stop25_gap3_liq100",
-"live_ret": -0.08024982357199173,
+"live_ret": -0.06307926433912936,
 "hist_cagr": 0.5170037116117652,
 "hist_sharpe": 1.2432539596334542
 },
 {
 "name": "N20_stop15_gap3_liq50",
-"live_ret": -0.08713615452763379,
+"live_ret": -0.06785588954178567,
 "hist_cagr": 0.3419440098413451,
 "hist_sharpe": 1.1196478052144387
 },
 {
 "name": "N15_stop25_gap3_liq50",
-"live_ret": -0.08779326149154709,
+"live_ret": -0.07299815376165009,
 "hist_cagr": 0.5008784616327875,
 "hist_sharpe": 1.3274363526504103
 },
 {
 "name": "N10_stop15_gap3_liq100",
-"live_ret": -0.09363737869014921,
+"live_ret": -0.07671674798574046,
 "hist_cagr": 0.47516891438350584,
 "hist_sharpe": 1.200692701086956
 },
 {
 "name": "N15_stop15_gap3_liq50",
-"live_ret": -0.0999828232648089,
+"live_ret": -0.08538541839326896,
 "hist_cagr": 0.45682580436730325,
 "hist_sharpe": 1.2761852095780628
 },
 {
 "name": "N10_stop25_gap3_liq50",
-"live_ret": -0.10310417087378343,
+"live_ret": -0.08915806626874889,
 "hist_cagr": 0.6654737114512672,
 "hist_sharpe": 1.4096240298101983
 },
 {
 "name": "N20_stop25_gap3_liq100",
-"live_ret": -0.10461141998582857,
+"live_ret": -0.09305701655349718,
 "hist_cagr": 0.34158136158279895,
 "hist_sharpe": 1.107493623463464
 }

@@ -2,7 +2,7 @@
  "version": 1,
  "started_at": "2026-11-27T08:28:08+00:00",
  "capital": 25000.0,
- "equity": 22149.31,
+ "equity": 22499.04,
  "sessions": {
   "2026-11-27": {
    "selection": {
@@ -13544,11 +13544,11 @@
      "entry": 55.7833,
      "stop": 64.1507,
      "gap": 0.1183,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 56.10499954223633,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 56.2969,
+     "exit_time": "15:55",
+     "last": 56.279998779296875,
+     "fees": 0.7
     },
     "HBM": {
      "shares": 74,
@@ -13556,11 +13556,11 @@
      "entry": 19.944,
      "stop": 22.9356,
      "gap": 0.1112,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 20.29010009765625,
-     "fees": 0.37
+     "status": "cl\u00f4ture",
+     "exit": 20.4461,
+     "exit_time": "15:55",
+     "last": 20.440000534057617,
+     "fees": 0.74
     },
     "SCCO": {
      "shares": 9,
@@ -13568,11 +13568,11 @@
      "entry": 147.9656,
      "stop": 170.1604,
      "gap": 0.0673,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 146.27999877929688,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 145.9788,
+     "exit_time": "15:55",
+     "last": 145.93499755859375,
+     "fees": 0.7
     },
     "PURR": {
      "shares": 182,
@@ -13580,11 +13580,11 @@
      "entry": 8.1076,
      "stop": 9.3237,
      "gap": 0.0682,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 7.940000057220459,
-     "fees": 0.91
+     "status": "cl\u00f4ture",
+     "exit": 7.9824,
+     "exit_time": "15:55",
+     "last": 7.980000019073486,
+     "fees": 1.82
     },
     "MSTR": {
      "shares": 22,
@@ -13592,11 +13592,11 @@
      "entry": 66.2221,
      "stop": 76.1554,
      "gap": 0.0593,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 63.45000076293945,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 64.0342,
+     "exit_time": "15:55",
+     "last": 64.01499938964844,
+     "fees": 0.7
     },
     "BMNR": {
      "shares": 111,
@@ -13604,11 +13604,11 @@
      "entry": 13.206,
      "stop": 15.1869,
      "gap": 0.0582,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 12.504400253295898,
-     "fees": 0.56
+     "status": "cl\u00f4ture",
+     "exit": 12.7088,
+     "exit_time": "15:55",
+     "last": 12.704999923706055,
+     "fees": 1.11
     },
     "TECK": {
      "shares": 28,
@@ -13616,11 +13616,11 @@
      "entry": 50.9647,
      "stop": 58.6094,
      "gap": 0.055,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 50.560001373291016,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 50.4451,
+     "exit_time": "15:55",
+     "last": 50.43000030517578,
+     "fees": 0.7
     },
     "ASST": {
      "shares": 118,
@@ -13628,11 +13628,11 @@
      "entry": 12.4763,
      "stop": 14.3477,
      "gap": 0.0514,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 11.947600364685059,
-     "fees": 0.59
+     "status": "cl\u00f4ture",
+     "exit": 11.9736,
+     "exit_time": "15:55",
+     "last": 11.970000267028809,
+     "fees": 1.18
     },
     "BHP": {
      "shares": 19,
@@ -13640,11 +13640,11 @@
      "entry": 77.2268,
      "stop": 88.8108,
      "gap": 0.0511,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 75.73999786376953,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 75.6927,
+     "exit_time": "15:55",
+     "last": 75.66999816894531,
+     "fees": 0.7
     },
     "CRCL": {
      "shares": 32,
@@ -13652,11 +13652,11 @@
      "entry": 44.9865,
      "stop": 51.7345,
      "gap": 0.0477,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 43.63999938964844,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 43.9082,
+     "exit_time": "15:55",
+     "last": 43.89500045776367,
+     "fees": 0.7
     },
     "CAI": {
      "shares": 85,
@@ -13664,11 +13664,11 @@
      "entry": 17.3248,
      "stop": 19.9235,
      "gap": 0.0489,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 16.440000534057617,
-     "fees": 0.42
+     "status": "cl\u00f4ture",
+     "exit": 16.4949,
+     "exit_time": "15:55",
+     "last": 16.489999771118164,
+     "fees": 0.85
     },
     "EOG": {
      "shares": 9,
@@ -13676,11 +13676,11 @@
      "entry": 151.3146,
      "stop": 174.0118,
      "gap": 0.0453,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 149.4600067138672,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 149.3348,
+     "exit_time": "15:55",
+     "last": 149.2899932861328,
+     "fees": 0.7
     },
     "GEO": {
      "shares": 45,
@@ -13688,11 +13688,11 @@
      "entry": 32.5602,
      "stop": 37.4443,
      "gap": 0.0432,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 32.5099983215332,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 32.3097,
+     "exit_time": "15:55",
+     "last": 32.29999923706055,
+     "fees": 0.7
     },
     "RBRK": {
      "shares": 8,
@@ -13700,11 +13700,11 @@
      "entry": 169.7091,
      "stop": 195.1654,
      "gap": 0.0428,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
-     "last": 166.26499938964844,
-     "fees": 0.35
+     "status": "cl\u00f4ture",
+     "exit": 168.0304,
+     "exit_time": "15:55",
+     "last": 167.97999572753906,
+     "fees": 0.7
     },
     "HMY": {
      "shares": 103,
@@ -13712,14 +13712,15 @@
      "entry": 14.2457,
      "stop": 16.3826,
      "gap": 0.0377,
-     "status": "ouverte",
-     "exit": null,
-     "exit_time": null,
+     "status": "cl\u00f4ture",
+     "exit": 14.0642,
+     "exit_time": "15:55",
      "last": 14.0600004196167,
-     "fees": 0.52
+     "fees": 1.03
     }
    },
-   "skipped": []
+   "skipped": [],
+   "closed": true
   }
  },
  "history": [
@@ -13906,17 +13907,25 @@
    "ret": 0.00448,
    "equity": 22149.31,
    "stops": 0
+  },
+  {
+   "day": "2026-12-31",
+   "trades": 15,
+   "pnl": 349.73,
+   "ret": 0.01579,
+   "equity": 22499.04,
+   "stops": 0
   }
  ],
- "last_run": "2026-12-31T19:40:42+00:00",
+ "last_run": "2027-01-01T00:59:43+00:00",
  "learn": {
   "champion": "N15_stop15_gap3_liq50",
-  "since_change": 23,
+  "since_change": 24,
   "journal": [],
   "last_train": "2026-12-28",
   "trained_at_n": 21,
   "model_rows": 34775,
-  "sessions": 23,
-  "live_rows": 788
+  "sessions": 24,
+  "live_rows": 820
  }
 }
